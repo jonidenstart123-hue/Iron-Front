@@ -1,0 +1,33 @@
+name: Validate Project Structure
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check required files
+        run: |
+          test -f IronFront/README.md
+          test -f IronFront/Packages/manifest.json
+          test -f IronFront/ProjectSettings/ProjectVersion.txt
+          test -d IronFront/Assets/_Project/Scripts
+          test -d IronFront/Assets/_Project/Scenes
+          test -d IronFront/Assets/_Project/Resources/Maps
+          test -f IronFront/Docs/glb_validation_khronos.json
+          test -f IronFront/Docs/Previews/Faces/ranger_face_sheet.png
+          test -f IronFront/Docs/Previews/Maps/contact_maps.png
+          test -f IronFront/Docs/Previews/Audio/audio_sfx.png
+          test -f IronFront/Docs/Previews/LOD/lod_compare.png
+          echo "Structure OK"
+      - name: Validate generated content (Python stdlib only, no Unity)
+        working-directory: IronFront
+        run: |
+          python3 Tools/ModelForge/maps.py --check
+          python3 Tools/ModelForge/audio_synth.py --check
+          python3 Tools/ModelForge/anim_check.py
+          python3 Tools/ModelForge/lod.py --check

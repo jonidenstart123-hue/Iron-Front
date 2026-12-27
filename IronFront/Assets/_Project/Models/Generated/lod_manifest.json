@@ -1,0 +1,757 @@
+{
+ "generator": "IronFront ModelForge lod.py (pure-Python vertex clustering)",
+ "generated_utc": "2026-12-27T15:30:01Z",
+ "method": "Uniform-grid vertex clustering with material + winding preservation; degenerate and duplicate triangles removed; grid resolution binary-searched per weapon for the target triangle ratio.",
+ "targets": {
+  "lod1_ratio": 0.52,
+  "lod2_ratio": 0.22
+ },
+ "suggested_lodgroup_transition_heights": [
+  0.55,
+  0.22,
+  0.06
+ ],
+ "note": "Weapons only (static meshes). Agents are skinned GLB assets with a single mesh; bot population is limited by settings instead. Unity import/LOD switching is not verified in this environment.",
+ "totals": {
+  "weapons": 22,
+  "lod_meshes": 44,
+  "lod0_verts": 118678,
+  "lod0_tris": 113140,
+  "lod1_verts": 26514,
+  "lod1_tris": 57057,
+  "lod2_verts": 8729,
+  "lod2_tris": 22988,
+  "lod1_ratio": 0.5043,
+  "lod2_ratio": 0.2032,
+  "lod1_reduction_pct": 49.57,
+  "lod2_reduction_pct": 79.68
+ },
+ "weapons": [
+  {
+   "id": "AKR",
+   "class": "AssaultRifle",
+   "lods": [
+    {
+     "level": 0,
+     "cells": null,
+     "verts": 5124,
+     "tris": 4592,
+     "ratio": 1.0,
+     "obj": "Assets/_Project/Models/Generated/Weapons/AKR/AKR.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/AKR/AKR.mtl"
+    },
+    {
+     "level": 1,
+     "cells": 99,
+     "verts": 1145,
+     "tris": 2381,
+     "ratio": 0.5185,
+     "obj": "Assets/_Project/Models/Generated/Weapons/AKR/AKR_LOD1.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/AKR/AKR_LOD1.mtl"
+    },
+    {
+     "level": 2,
+     "cells": 41,
+     "verts": 373,
+     "tris": 977,
+     "ratio": 0.2128,
+     "obj": "Assets/_Project/Models/Generated/Weapons/AKR/AKR_LOD2.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/AKR/AKR_LOD2.mtl"
+    }
+   ]
+  },
+  {
+   "id": "M4",
+   "class": "AssaultRifle",
+   "lods": [
+    {
+     "level": 0,
+     "cells": null,
+     "verts": 6394,
+     "tris": 4726,
+     "ratio": 1.0,
+     "obj": "Assets/_Project/Models/Generated/Weapons/M4/M4.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/M4/M4.mtl"
+    },
+    {
+     "level": 1,
+     "cells": 95,
+     "verts": 1195,
+     "tris": 2442,
+     "ratio": 0.5167,
+     "obj": "Assets/_Project/Models/Generated/Weapons/M4/M4_LOD1.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/M4/M4_LOD1.mtl"
+    },
+    {
+     "level": 2,
+     "cells": 38,
+     "verts": 394,
+     "tris": 1026,
+     "ratio": 0.2171,
+     "obj": "Assets/_Project/Models/Generated/Weapons/M4/M4_LOD2.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/M4/M4_LOD2.mtl"
+    }
+   ]
+  },
+  {
+   "id": "M4A1",
+   "class": "AssaultRifle",
+   "lods": [
+    {
+     "level": 0,
+     "cells": null,
+     "verts": 7351,
+     "tris": 5758,
+     "ratio": 1.0,
+     "obj": "Assets/_Project/Models/Generated/Weapons/M4A1/M4A1.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/M4A1/M4A1.mtl"
+    },
+    {
+     "level": 1,
+     "cells": 91,
+     "verts": 1292,
+     "tris": 2803,
+     "ratio": 0.4868,
+     "obj": "Assets/_Project/Models/Generated/Weapons/M4A1/M4A1_LOD1.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/M4A1/M4A1_LOD1.mtl"
+    },
+    {
+     "level": 2,
+     "cells": 40,
+     "verts": 425,
+     "tris": 1145,
+     "ratio": 0.1989,
+     "obj": "Assets/_Project/Models/Generated/Weapons/M4A1/M4A1_LOD2.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/M4A1/M4A1_LOD2.mtl"
+    }
+   ]
+  },
+  {
+   "id": "FAMAS",
+   "class": "AssaultRifle",
+   "lods": [
+    {
+     "level": 0,
+     "cells": null,
+     "verts": 5134,
+     "tris": 4352,
+     "ratio": 1.0,
+     "obj": "Assets/_Project/Models/Generated/Weapons/FAMAS/FAMAS.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/FAMAS/FAMAS.mtl"
+    },
+    {
+     "level": 1,
+     "cells": 92,
+     "verts": 1128,
+     "tris": 2200,
+     "ratio": 0.5055,
+     "obj": "Assets/_Project/Models/Generated/Weapons/FAMAS/FAMAS_LOD1.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/FAMAS/FAMAS_LOD1.mtl"
+    },
+    {
+     "level": 2,
+     "cells": 31,
+     "verts": 319,
+     "tris": 811,
+     "ratio": 0.1864,
+     "obj": "Assets/_Project/Models/Generated/Weapons/FAMAS/FAMAS_LOD2.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/FAMAS/FAMAS_LOD2.mtl"
+    }
+   ]
+  },
+  {
+   "id": "DesertEagle",
+   "class": "Pistol",
+   "lods": [
+    {
+     "level": 0,
+     "cells": null,
+     "verts": 3815,
+     "tris": 3210,
+     "ratio": 1.0,
+     "obj": "Assets/_Project/Models/Generated/Weapons/DesertEagle/DesertEagle.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/DesertEagle/DesertEagle.mtl"
+    },
+    {
+     "level": 1,
+     "cells": 36,
+     "verts": 670,
+     "tris": 1609,
+     "ratio": 0.5012,
+     "obj": "Assets/_Project/Models/Generated/Weapons/DesertEagle/DesertEagle_LOD1.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/DesertEagle/DesertEagle_LOD1.mtl"
+    },
+    {
+     "level": 2,
+     "cells": 16,
+     "verts": 220,
+     "tris": 610,
+     "ratio": 0.19,
+     "obj": "Assets/_Project/Models/Generated/Weapons/DesertEagle/DesertEagle_LOD2.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/DesertEagle/DesertEagle_LOD2.mtl"
+    }
+   ]
+  },
+  {
+   "id": "USP",
+   "class": "Pistol",
+   "lods": [
+    {
+     "level": 0,
+     "cells": null,
+     "verts": 4192,
+     "tris": 3244,
+     "ratio": 1.0,
+     "obj": "Assets/_Project/Models/Generated/Weapons/USP/USP.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/USP/USP.mtl"
+    },
+    {
+     "level": 1,
+     "cells": 33,
+     "verts": 781,
+     "tris": 1625,
+     "ratio": 0.5009,
+     "obj": "Assets/_Project/Models/Generated/Weapons/USP/USP_LOD1.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/USP/USP_LOD1.mtl"
+    },
+    {
+     "level": 2,
+     "cells": 13,
+     "verts": 209,
+     "tris": 628,
+     "ratio": 0.1936,
+     "obj": "Assets/_Project/Models/Generated/Weapons/USP/USP_LOD2.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/USP/USP_LOD2.mtl"
+    }
+   ]
+  },
+  {
+   "id": "G22",
+   "class": "Pistol",
+   "lods": [
+    {
+     "level": 0,
+     "cells": null,
+     "verts": 4532,
+     "tris": 3360,
+     "ratio": 1.0,
+     "obj": "Assets/_Project/Models/Generated/Weapons/G22/G22.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/G22/G22.mtl"
+    },
+    {
+     "level": 1,
+     "cells": 37,
+     "verts": 890,
+     "tris": 1743,
+     "ratio": 0.5188,
+     "obj": "Assets/_Project/Models/Generated/Weapons/G22/G22_LOD1.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/G22/G22_LOD1.mtl"
+    },
+    {
+     "level": 2,
+     "cells": 15,
+     "verts": 225,
+     "tris": 642,
+     "ratio": 0.1911,
+     "obj": "Assets/_Project/Models/Generated/Weapons/G22/G22_LOD2.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/G22/G22_LOD2.mtl"
+    }
+   ]
+  },
+  {
+   "id": "P350",
+   "class": "Pistol",
+   "lods": [
+    {
+     "level": 0,
+     "cells": null,
+     "verts": 4285,
+     "tris": 3378,
+     "ratio": 1.0,
+     "obj": "Assets/_Project/Models/Generated/Weapons/P350/P350.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/P350/P350.mtl"
+    },
+    {
+     "level": 1,
+     "cells": 38,
+     "verts": 823,
+     "tris": 1724,
+     "ratio": 0.5104,
+     "obj": "Assets/_Project/Models/Generated/Weapons/P350/P350_LOD1.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/P350/P350_LOD1.mtl"
+    },
+    {
+     "level": 2,
+     "cells": 16,
+     "verts": 238,
+     "tris": 728,
+     "ratio": 0.2155,
+     "obj": "Assets/_Project/Models/Generated/Weapons/P350/P350_LOD2.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/P350/P350_LOD2.mtl"
+    }
+   ]
+  },
+  {
+   "id": "UMP45",
+   "class": "SMG",
+   "lods": [
+    {
+     "level": 0,
+     "cells": null,
+     "verts": 6332,
+     "tris": 4690,
+     "ratio": 1.0,
+     "obj": "Assets/_Project/Models/Generated/Weapons/UMP45/UMP45.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/UMP45/UMP45.mtl"
+    },
+    {
+     "level": 1,
+     "cells": 83,
+     "verts": 1118,
+     "tris": 2307,
+     "ratio": 0.4919,
+     "obj": "Assets/_Project/Models/Generated/Weapons/UMP45/UMP45_LOD1.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/UMP45/UMP45_LOD1.mtl"
+    },
+    {
+     "level": 2,
+     "cells": 35,
+     "verts": 426,
+     "tris": 1020,
+     "ratio": 0.2175,
+     "obj": "Assets/_Project/Models/Generated/Weapons/UMP45/UMP45_LOD2.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/UMP45/UMP45_LOD2.mtl"
+    }
+   ]
+  },
+  {
+   "id": "MP5",
+   "class": "SMG",
+   "lods": [
+    {
+     "level": 0,
+     "cells": null,
+     "verts": 5720,
+     "tris": 4972,
+     "ratio": 1.0,
+     "obj": "Assets/_Project/Models/Generated/Weapons/MP5/MP5.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/MP5/MP5.mtl"
+    },
+    {
+     "level": 1,
+     "cells": 95,
+     "verts": 1222,
+     "tris": 2537,
+     "ratio": 0.5103,
+     "obj": "Assets/_Project/Models/Generated/Weapons/MP5/MP5_LOD1.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/MP5/MP5_LOD1.mtl"
+    },
+    {
+     "level": 2,
+     "cells": 40,
+     "verts": 402,
+     "tris": 1018,
+     "ratio": 0.2047,
+     "obj": "Assets/_Project/Models/Generated/Weapons/MP5/MP5_LOD2.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/MP5/MP5_LOD2.mtl"
+    }
+   ]
+  },
+  {
+   "id": "MP7",
+   "class": "SMG",
+   "lods": [
+    {
+     "level": 0,
+     "cells": null,
+     "verts": 6314,
+     "tris": 4902,
+     "ratio": 1.0,
+     "obj": "Assets/_Project/Models/Generated/Weapons/MP7/MP7.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/MP7/MP7.mtl"
+    },
+    {
+     "level": 1,
+     "cells": 77,
+     "verts": 1263,
+     "tris": 2526,
+     "ratio": 0.5153,
+     "obj": "Assets/_Project/Models/Generated/Weapons/MP7/MP7_LOD1.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/MP7/MP7_LOD1.mtl"
+    },
+    {
+     "level": 2,
+     "cells": 33,
+     "verts": 391,
+     "tris": 1015,
+     "ratio": 0.2071,
+     "obj": "Assets/_Project/Models/Generated/Weapons/MP7/MP7_LOD2.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/MP7/MP7_LOD2.mtl"
+    }
+   ]
+  },
+  {
+   "id": "P90",
+   "class": "SMG",
+   "lods": [
+    {
+     "level": 0,
+     "cells": null,
+     "verts": 6302,
+     "tris": 5028,
+     "ratio": 1.0,
+     "obj": "Assets/_Project/Models/Generated/Weapons/P90/P90.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/P90/P90.mtl"
+    },
+    {
+     "level": 1,
+     "cells": 72,
+     "verts": 1299,
+     "tris": 2486,
+     "ratio": 0.4944,
+     "obj": "Assets/_Project/Models/Generated/Weapons/P90/P90_LOD1.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/P90/P90_LOD1.mtl"
+    },
+    {
+     "level": 2,
+     "cells": 31,
+     "verts": 428,
+     "tris": 1062,
+     "ratio": 0.2112,
+     "obj": "Assets/_Project/Models/Generated/Weapons/P90/P90_LOD2.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/P90/P90_LOD2.mtl"
+    }
+   ]
+  },
+  {
+   "id": "AWM",
+   "class": "Sniper",
+   "lods": [
+    {
+     "level": 0,
+     "cells": null,
+     "verts": 11502,
+     "tris": 11442,
+     "ratio": 1.0,
+     "obj": "Assets/_Project/Models/Generated/Weapons/AWM/AWM.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/AWM/AWM.mtl"
+    },
+    {
+     "level": 1,
+     "cells": 141,
+     "verts": 2549,
+     "tris": 5659,
+     "ratio": 0.4946,
+     "obj": "Assets/_Project/Models/Generated/Weapons/AWM/AWM_LOD1.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/AWM/AWM_LOD1.mtl"
+    },
+    {
+     "level": 2,
+     "cells": 70,
+     "verts": 1026,
+     "tris": 2440,
+     "ratio": 0.2132,
+     "obj": "Assets/_Project/Models/Generated/Weapons/AWM/AWM_LOD2.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/AWM/AWM_LOD2.mtl"
+    }
+   ]
+  },
+  {
+   "id": "M40",
+   "class": "Sniper",
+   "lods": [
+    {
+     "level": 0,
+     "cells": null,
+     "verts": 7460,
+     "tris": 8040,
+     "ratio": 1.0,
+     "obj": "Assets/_Project/Models/Generated/Weapons/M40/M40.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/M40/M40.mtl"
+    },
+    {
+     "level": 1,
+     "cells": 150,
+     "verts": 1974,
+     "tris": 4009,
+     "ratio": 0.4986,
+     "obj": "Assets/_Project/Models/Generated/Weapons/M40/M40_LOD1.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/M40/M40_LOD1.mtl"
+    },
+    {
+     "level": 2,
+     "cells": 67,
+     "verts": 772,
+     "tris": 1756,
+     "ratio": 0.2184,
+     "obj": "Assets/_Project/Models/Generated/Weapons/M40/M40_LOD2.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/M40/M40_LOD2.mtl"
+    }
+   ]
+  },
+  {
+   "id": "M110",
+   "class": "Sniper",
+   "lods": [
+    {
+     "level": 0,
+     "cells": null,
+     "verts": 10891,
+     "tris": 11210,
+     "ratio": 1.0,
+     "obj": "Assets/_Project/Models/Generated/Weapons/M110/M110.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/M110/M110.mtl"
+    },
+    {
+     "level": 1,
+     "cells": 146,
+     "verts": 2643,
+     "tris": 5577,
+     "ratio": 0.4975,
+     "obj": "Assets/_Project/Models/Generated/Weapons/M110/M110_LOD1.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/M110/M110_LOD1.mtl"
+    },
+    {
+     "level": 2,
+     "cells": 70,
+     "verts": 1032,
+     "tris": 2412,
+     "ratio": 0.2152,
+     "obj": "Assets/_Project/Models/Generated/Weapons/M110/M110_LOD2.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/M110/M110_LOD2.mtl"
+    }
+   ]
+  },
+  {
+   "id": "Karambit",
+   "class": "Knife",
+   "lods": [
+    {
+     "level": 0,
+     "cells": null,
+     "verts": 3014,
+     "tris": 3384,
+     "ratio": 1.0,
+     "obj": "Assets/_Project/Models/Generated/Weapons/Karambit/Karambit.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/Karambit/Karambit.mtl"
+    },
+    {
+     "level": 1,
+     "cells": 62,
+     "verts": 748,
+     "tris": 1754,
+     "ratio": 0.5183,
+     "obj": "Assets/_Project/Models/Generated/Weapons/Karambit/Karambit_LOD1.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/Karambit/Karambit_LOD1.mtl"
+    },
+    {
+     "level": 2,
+     "cells": 22,
+     "verts": 187,
+     "tris": 697,
+     "ratio": 0.206,
+     "obj": "Assets/_Project/Models/Generated/Weapons/Karambit/Karambit_LOD2.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/Karambit/Karambit_LOD2.mtl"
+    }
+   ]
+  },
+  {
+   "id": "Butterfly",
+   "class": "Knife",
+   "lods": [
+    {
+     "level": 0,
+     "cells": null,
+     "verts": 2620,
+     "tris": 2128,
+     "ratio": 1.0,
+     "obj": "Assets/_Project/Models/Generated/Weapons/Butterfly/Butterfly.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/Butterfly/Butterfly.mtl"
+    },
+    {
+     "level": 1,
+     "cells": 63,
+     "verts": 415,
+     "tris": 1102,
+     "ratio": 0.5179,
+     "obj": "Assets/_Project/Models/Generated/Weapons/Butterfly/Butterfly_LOD1.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/Butterfly/Butterfly_LOD1.mtl"
+    },
+    {
+     "level": 2,
+     "cells": 27,
+     "verts": 134,
+     "tris": 426,
+     "ratio": 0.2002,
+     "obj": "Assets/_Project/Models/Generated/Weapons/Butterfly/Butterfly_LOD2.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/Butterfly/Butterfly_LOD2.mtl"
+    }
+   ]
+  },
+  {
+   "id": "M9",
+   "class": "Knife",
+   "lods": [
+    {
+     "level": 0,
+     "cells": null,
+     "verts": 2328,
+     "tris": 2692,
+     "ratio": 1.0,
+     "obj": "Assets/_Project/Models/Generated/Weapons/M9/M9.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/M9/M9.mtl"
+    },
+    {
+     "level": 1,
+     "cells": 53,
+     "verts": 619,
+     "tris": 1362,
+     "ratio": 0.5059,
+     "obj": "Assets/_Project/Models/Generated/Weapons/M9/M9_LOD1.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/M9/M9_LOD1.mtl"
+    },
+    {
+     "level": 2,
+     "cells": 26,
+     "verts": 191,
+     "tris": 566,
+     "ratio": 0.2103,
+     "obj": "Assets/_Project/Models/Generated/Weapons/M9/M9_LOD2.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/M9/M9_LOD2.mtl"
+    }
+   ]
+  },
+  {
+   "id": "Kunai",
+   "class": "Knife",
+   "lods": [
+    {
+     "level": 0,
+     "cells": null,
+     "verts": 1600,
+     "tris": 2208,
+     "ratio": 1.0,
+     "obj": "Assets/_Project/Models/Generated/Weapons/Kunai/Kunai.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/Kunai/Kunai.mtl"
+    },
+    {
+     "level": 1,
+     "cells": 47,
+     "verts": 438,
+     "tris": 1110,
+     "ratio": 0.5027,
+     "obj": "Assets/_Project/Models/Generated/Weapons/Kunai/Kunai_LOD1.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/Kunai/Kunai_LOD1.mtl"
+    },
+    {
+     "level": 2,
+     "cells": 26,
+     "verts": 148,
+     "tris": 474,
+     "ratio": 0.2147,
+     "obj": "Assets/_Project/Models/Generated/Weapons/Kunai/Kunai_LOD2.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/Kunai/Kunai_LOD2.mtl"
+    }
+   ]
+  },
+  {
+   "id": "FragGrenade",
+   "class": "Grenade",
+   "lods": [
+    {
+     "level": 0,
+     "cells": null,
+     "verts": 4562,
+     "tris": 7324,
+     "ratio": 1.0,
+     "obj": "Assets/_Project/Models/Generated/Weapons/FragGrenade/FragGrenade.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/FragGrenade/FragGrenade.mtl"
+    },
+    {
+     "level": 1,
+     "cells": 33,
+     "verts": 1421,
+     "tris": 3750,
+     "ratio": 0.512,
+     "obj": "Assets/_Project/Models/Generated/Weapons/FragGrenade/FragGrenade_LOD1.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/FragGrenade/FragGrenade_LOD1.mtl"
+    },
+    {
+     "level": 2,
+     "cells": 13,
+     "verts": 316,
+     "tris": 1221,
+     "ratio": 0.1667,
+     "obj": "Assets/_Project/Models/Generated/Weapons/FragGrenade/FragGrenade_LOD2.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/FragGrenade/FragGrenade_LOD2.mtl"
+    }
+   ]
+  },
+  {
+   "id": "SmokeGrenade",
+   "class": "Grenade",
+   "lods": [
+    {
+     "level": 0,
+     "cells": null,
+     "verts": 3822,
+     "tris": 5856,
+     "ratio": 1.0,
+     "obj": "Assets/_Project/Models/Generated/Weapons/SmokeGrenade/SmokeGrenade.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/SmokeGrenade/SmokeGrenade.mtl"
+    },
+    {
+     "level": 1,
+     "cells": 53,
+     "verts": 1295,
+     "tris": 3028,
+     "ratio": 0.5171,
+     "obj": "Assets/_Project/Models/Generated/Weapons/SmokeGrenade/SmokeGrenade_LOD1.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/SmokeGrenade/SmokeGrenade_LOD1.mtl"
+    },
+    {
+     "level": 2,
+     "cells": 22,
+     "verts": 392,
+     "tris": 1078,
+     "ratio": 0.1841,
+     "obj": "Assets/_Project/Models/Generated/Weapons/SmokeGrenade/SmokeGrenade_LOD2.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/SmokeGrenade/SmokeGrenade_LOD2.mtl"
+    }
+   ]
+  },
+  {
+   "id": "FlashGrenade",
+   "class": "Grenade",
+   "lods": [
+    {
+     "level": 0,
+     "cells": null,
+     "verts": 5384,
+     "tris": 6644,
+     "ratio": 1.0,
+     "obj": "Assets/_Project/Models/Generated/Weapons/FlashGrenade/FlashGrenade.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/FlashGrenade/FlashGrenade.mtl"
+    },
+    {
+     "level": 1,
+     "cells": 49,
+     "verts": 1586,
+     "tris": 3323,
+     "ratio": 0.5002,
+     "obj": "Assets/_Project/Models/Generated/Weapons/FlashGrenade/FlashGrenade_LOD1.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/FlashGrenade/FlashGrenade_LOD1.mtl"
+    },
+    {
+     "level": 2,
+     "cells": 23,
+     "verts": 481,
+     "tris": 1236,
+     "ratio": 0.186,
+     "obj": "Assets/_Project/Models/Generated/Weapons/FlashGrenade/FlashGrenade_LOD2.obj",
+     "mtl": "Assets/_Project/Models/Generated/Weapons/FlashGrenade/FlashGrenade_LOD2.mtl"
+    }
+   ]
+  }
+ ]
+}

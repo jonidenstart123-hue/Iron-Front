@@ -1,0 +1,3814 @@
+{
+ "entries": [
+  {
+   "name": "A_Falcon_Accent",
+   "color": [
+    0.949,
+    0.6627,
+    0.2314
+   ],
+   "metallic": 0.15,
+   "roughness": 0.5
+  },
+  {
+   "name": "A_Falcon_Armor",
+   "color": [
+    0.3451,
+    0.4196,
+    0.4902
+   ],
+   "metallic": 0.12,
+   "roughness": 0.62
+  },
+  {
+   "name": "A_Falcon_Bone",
+   "color": [
+    0.851,
+    0.8235,
+    0.7569
+   ],
+   "metallic": 0.0,
+   "roughness": 0.55
+  },
+  {
+   "name": "A_Falcon_Boot",
+   "color": [
+    0.0667,
+    0.0745,
+    0.0863
+   ],
+   "metallic": 0.08,
+   "roughness": 0.68
+  },
+  {
+   "name": "A_Falcon_Cloth",
+   "color": [
+    0.2824,
+    0.3765,
+    0.4588
+   ],
+   "metallic": 0.0,
+   "roughness": 0.82
+  },
+  {
+   "name": "A_Falcon_Cloth2",
+   "color": [
+    0.2118,
+    0.2902,
+    0.3608
+   ],
+   "metallic": 0.0,
+   "roughness": 0.86
+  },
+  {
+   "name": "A_Falcon_ClothHi",
+   "color": [
+    0.3765,
+    0.4588,
+    0.5294
+   ],
+   "metallic": 0.0,
+   "roughness": 0.78
+  },
+  {
+   "name": "A_Falcon_DarkMetal",
+   "color": [
+    0.1647,
+    0.1843,
+    0.2039
+   ],
+   "metallic": 0.82,
+   "roughness": 0.38
+  },
+  {
+   "name": "A_Falcon_Eye",
+   "color": [
+    0.0431,
+    0.0431,
+    0.051
+   ],
+   "metallic": 0.0,
+   "roughness": 0.25
+  },
+  {
+   "name": "A_Falcon_EyeGlint",
+   "color": [
+    0.9725,
+    0.9569,
+    0.9176
+   ],
+   "metallic": 0.0,
+   "roughness": 0.08
+  },
+  {
+   "name": "A_Falcon_EyeIris",
+   "color": [
+    0.4157,
+    0.2902,
+    0.149
+   ],
+   "metallic": 0.0,
+   "roughness": 0.28
+  },
+  {
+   "name": "A_Falcon_EyePupil",
+   "color": [
+    0.0275,
+    0.0235,
+    0.0235
+   ],
+   "metallic": 0.0,
+   "roughness": 0.2
+  },
+  {
+   "name": "A_Falcon_EyeWhite",
+   "color": [
+    0.9098,
+    0.8863,
+    0.8471
+   ],
+   "metallic": 0.0,
+   "roughness": 0.35
+  },
+  {
+   "name": "A_Falcon_Gear",
+   "color": [
+    0.1333,
+    0.1686,
+    0.2
+   ],
+   "metallic": 0.05,
+   "roughness": 0.74
+  },
+  {
+   "name": "A_Falcon_GearHi",
+   "color": [
+    0.2706,
+    0.302,
+    0.3294
+   ],
+   "metallic": 0.04,
+   "roughness": 0.7
+  },
+  {
+   "name": "A_Falcon_Glove",
+   "color": [
+    0.0863,
+    0.098,
+    0.1137
+   ],
+   "metallic": 0.05,
+   "roughness": 0.72
+  },
+  {
+   "name": "A_Falcon_Hair",
+   "color": [
+    0.1412,
+    0.1059,
+    0.0824
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8
+  },
+  {
+   "name": "A_Falcon_Hat",
+   "color": [
+    0.2039,
+    0.2863,
+    0.3569
+   ],
+   "metallic": 0.0,
+   "roughness": 0.84
+  },
+  {
+   "name": "A_Falcon_Lips",
+   "color": [
+    0.6196,
+    0.3922,
+    0.3216
+   ],
+   "metallic": 0.0,
+   "roughness": 0.5
+  },
+  {
+   "name": "A_Falcon_LipsHi",
+   "color": [
+    0.7373,
+    0.5686,
+    0.5059
+   ],
+   "metallic": 0.0,
+   "roughness": 0.36
+  },
+  {
+   "name": "A_Falcon_Mask",
+   "color": [
+    0.1647,
+    0.2,
+    0.2353
+   ],
+   "metallic": 0.0,
+   "roughness": 0.85
+  },
+  {
+   "name": "A_Falcon_Metal",
+   "color": [
+    0.4784,
+    0.5098,
+    0.5412
+   ],
+   "metallic": 0.88,
+   "roughness": 0.32
+  },
+  {
+   "name": "A_Falcon_MouthInner",
+   "color": [
+    0.2078,
+    0.0706,
+    0.0706
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8
+  },
+  {
+   "name": "A_Falcon_Nostril",
+   "color": [
+    0.149,
+    0.0706,
+    0.0588
+   ],
+   "metallic": 0.0,
+   "roughness": 0.82
+  },
+  {
+   "name": "A_Falcon_Plate",
+   "color": [
+    0.2549,
+    0.3294,
+    0.4
+   ],
+   "metallic": 0.22,
+   "roughness": 0.52
+  },
+  {
+   "name": "A_Falcon_Scar",
+   "color": [
+    0.851,
+    0.6275,
+    0.5333
+   ],
+   "metallic": 0.0,
+   "roughness": 0.46
+  },
+  {
+   "name": "A_Falcon_Scarf",
+   "color": [
+    0.2039,
+    0.2863,
+    0.3569
+   ],
+   "metallic": 0.0,
+   "roughness": 0.9
+  },
+  {
+   "name": "A_Falcon_Skin",
+   "color": [
+    0.7882,
+    0.5961,
+    0.4588
+   ],
+   "metallic": 0.0,
+   "roughness": 0.58
+  },
+  {
+   "name": "A_Falcon_SkinHi",
+   "color": [
+    0.8235,
+    0.6588,
+    0.5451
+   ],
+   "metallic": 0.0,
+   "roughness": 0.52
+  },
+  {
+   "name": "A_Falcon_SkinShade",
+   "color": [
+    0.6471,
+    0.4902,
+    0.3765
+   ],
+   "metallic": 0.0,
+   "roughness": 0.64
+  },
+  {
+   "name": "A_Falcon_Sole",
+   "color": [
+    0.0392,
+    0.0431,
+    0.051
+   ],
+   "metallic": 0.0,
+   "roughness": 0.9
+  },
+  {
+   "name": "A_Falcon_Stitch",
+   "color": [
+    0.5843,
+    0.6392,
+    0.6863
+   ],
+   "metallic": 0.0,
+   "roughness": 0.88
+  },
+  {
+   "name": "A_Falcon_Stubble",
+   "color": [
+    0.4627,
+    0.3529,
+    0.2706
+   ],
+   "metallic": 0.0,
+   "roughness": 0.86
+  },
+  {
+   "name": "A_Falcon_StubbleDark",
+   "color": [
+    0.298,
+    0.2235,
+    0.1725
+   ],
+   "metallic": 0.0,
+   "roughness": 0.88
+  },
+  {
+   "name": "A_Falcon_Visor",
+   "color": [
+    0.0941,
+    0.2275,
+    0.2902
+   ],
+   "metallic": 0.82,
+   "roughness": 0.1
+  },
+  {
+   "name": "A_Ghost_Accent",
+   "color": [
+    0.7216,
+    0.8471,
+    1.0
+   ],
+   "metallic": 0.15,
+   "roughness": 0.5
+  },
+  {
+   "name": "A_Ghost_Armor",
+   "color": [
+    0.2941,
+    0.3333,
+    0.3765
+   ],
+   "metallic": 0.12,
+   "roughness": 0.62
+  },
+  {
+   "name": "A_Ghost_Bone",
+   "color": [
+    0.851,
+    0.8235,
+    0.7569
+   ],
+   "metallic": 0.0,
+   "roughness": 0.55
+  },
+  {
+   "name": "A_Ghost_Boot",
+   "color": [
+    0.0667,
+    0.0745,
+    0.0863
+   ],
+   "metallic": 0.08,
+   "roughness": 0.68
+  },
+  {
+   "name": "A_Ghost_Cloth",
+   "color": [
+    0.5412,
+    0.5804,
+    0.6118
+   ],
+   "metallic": 0.0,
+   "roughness": 0.82
+  },
+  {
+   "name": "A_Ghost_Cloth2",
+   "color": [
+    0.3725,
+    0.4078,
+    0.4392
+   ],
+   "metallic": 0.0,
+   "roughness": 0.86
+  },
+  {
+   "name": "A_Ghost_ClothHi",
+   "color": [
+    0.6,
+    0.6353,
+    0.6627
+   ],
+   "metallic": 0.0,
+   "roughness": 0.78
+  },
+  {
+   "name": "A_Ghost_DarkMetal",
+   "color": [
+    0.1647,
+    0.1843,
+    0.2039
+   ],
+   "metallic": 0.82,
+   "roughness": 0.38
+  },
+  {
+   "name": "A_Ghost_Eye",
+   "color": [
+    0.0431,
+    0.0431,
+    0.051
+   ],
+   "metallic": 0.0,
+   "roughness": 0.25
+  },
+  {
+   "name": "A_Ghost_EyeGlint",
+   "color": [
+    0.9725,
+    0.9569,
+    0.9176
+   ],
+   "metallic": 0.0,
+   "roughness": 0.08
+  },
+  {
+   "name": "A_Ghost_EyeIris",
+   "color": [
+    0.4157,
+    0.2902,
+    0.149
+   ],
+   "metallic": 0.0,
+   "roughness": 0.28
+  },
+  {
+   "name": "A_Ghost_EyePupil",
+   "color": [
+    0.0275,
+    0.0235,
+    0.0235
+   ],
+   "metallic": 0.0,
+   "roughness": 0.2
+  },
+  {
+   "name": "A_Ghost_EyeWhite",
+   "color": [
+    0.9098,
+    0.8863,
+    0.8471
+   ],
+   "metallic": 0.0,
+   "roughness": 0.35
+  },
+  {
+   "name": "A_Ghost_Gear",
+   "color": [
+    0.149,
+    0.1725,
+    0.2
+   ],
+   "metallic": 0.05,
+   "roughness": 0.74
+  },
+  {
+   "name": "A_Ghost_GearHi",
+   "color": [
+    0.2863,
+    0.3059,
+    0.3294
+   ],
+   "metallic": 0.04,
+   "roughness": 0.7
+  },
+  {
+   "name": "A_Ghost_Glove",
+   "color": [
+    0.0863,
+    0.098,
+    0.1137
+   ],
+   "metallic": 0.05,
+   "roughness": 0.72
+  },
+  {
+   "name": "A_Ghost_Hair",
+   "color": [
+    0.1647,
+    0.1294,
+    0.1098
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8
+  },
+  {
+   "name": "A_Ghost_Hat",
+   "color": [
+    0.4275,
+    0.4667,
+    0.502
+   ],
+   "metallic": 0.0,
+   "roughness": 0.84
+  },
+  {
+   "name": "A_Ghost_Lips",
+   "color": [
+    0.6353,
+    0.4118,
+    0.349
+   ],
+   "metallic": 0.0,
+   "roughness": 0.5
+  },
+  {
+   "name": "A_Ghost_LipsHi",
+   "color": [
+    0.749,
+    0.5843,
+    0.5294
+   ],
+   "metallic": 0.0,
+   "roughness": 0.36
+  },
+  {
+   "name": "A_Ghost_Mask",
+   "color": [
+    0.1647,
+    0.1882,
+    0.2196
+   ],
+   "metallic": 0.0,
+   "roughness": 0.85
+  },
+  {
+   "name": "A_Ghost_Metal",
+   "color": [
+    0.4784,
+    0.5098,
+    0.5412
+   ],
+   "metallic": 0.88,
+   "roughness": 0.32
+  },
+  {
+   "name": "A_Ghost_MouthInner",
+   "color": [
+    0.2078,
+    0.0706,
+    0.0706
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8
+  },
+  {
+   "name": "A_Ghost_Nostril",
+   "color": [
+    0.149,
+    0.0706,
+    0.0588
+   ],
+   "metallic": 0.0,
+   "roughness": 0.82
+  },
+  {
+   "name": "A_Ghost_Plate",
+   "color": [
+    0.2314,
+    0.2667,
+    0.3059
+   ],
+   "metallic": 0.22,
+   "roughness": 0.52
+  },
+  {
+   "name": "A_Ghost_Scar",
+   "color": [
+    0.8627,
+    0.6471,
+    0.5608
+   ],
+   "metallic": 0.0,
+   "roughness": 0.46
+  },
+  {
+   "name": "A_Ghost_Scarf",
+   "color": [
+    0.4275,
+    0.4667,
+    0.502
+   ],
+   "metallic": 0.0,
+   "roughness": 0.9
+  },
+  {
+   "name": "A_Ghost_Skin",
+   "color": [
+    0.8157,
+    0.6392,
+    0.5216
+   ],
+   "metallic": 0.0,
+   "roughness": 0.58
+  },
+  {
+   "name": "A_Ghost_SkinHi",
+   "color": [
+    0.8471,
+    0.698,
+    0.6
+   ],
+   "metallic": 0.0,
+   "roughness": 0.52
+  },
+  {
+   "name": "A_Ghost_SkinShade",
+   "color": [
+    0.6706,
+    0.5255,
+    0.4275
+   ],
+   "metallic": 0.0,
+   "roughness": 0.64
+  },
+  {
+   "name": "A_Ghost_Sole",
+   "color": [
+    0.0392,
+    0.0431,
+    0.051
+   ],
+   "metallic": 0.0,
+   "roughness": 0.9
+  },
+  {
+   "name": "A_Ghost_Stitch",
+   "color": [
+    0.7333,
+    0.7569,
+    0.7765
+   ],
+   "metallic": 0.0,
+   "roughness": 0.88
+  },
+  {
+   "name": "A_Ghost_Stubble",
+   "color": [
+    0.4902,
+    0.3843,
+    0.3137
+   ],
+   "metallic": 0.0,
+   "roughness": 0.86
+  },
+  {
+   "name": "A_Ghost_StubbleDark",
+   "color": [
+    0.3216,
+    0.251,
+    0.2078
+   ],
+   "metallic": 0.0,
+   "roughness": 0.88
+  },
+  {
+   "name": "A_Ghost_Visor",
+   "color": [
+    0.1569,
+    0.3255,
+    0.4196
+   ],
+   "metallic": 0.82,
+   "roughness": 0.1
+  },
+  {
+   "name": "A_Hunter_Accent",
+   "color": [
+    0.4549,
+    0.8235,
+    0.5412
+   ],
+   "metallic": 0.15,
+   "roughness": 0.5
+  },
+  {
+   "name": "A_Hunter_Armor",
+   "color": [
+    0.2157,
+    0.2588,
+    0.1804
+   ],
+   "metallic": 0.12,
+   "roughness": 0.62
+  },
+  {
+   "name": "A_Hunter_Bone",
+   "color": [
+    0.851,
+    0.8235,
+    0.7569
+   ],
+   "metallic": 0.0,
+   "roughness": 0.55
+  },
+  {
+   "name": "A_Hunter_Boot",
+   "color": [
+    0.0667,
+    0.0745,
+    0.0863
+   ],
+   "metallic": 0.08,
+   "roughness": 0.68
+  },
+  {
+   "name": "A_Hunter_Cloth",
+   "color": [
+    0.2706,
+    0.3412,
+    0.2471
+   ],
+   "metallic": 0.0,
+   "roughness": 0.82
+  },
+  {
+   "name": "A_Hunter_Cloth2",
+   "color": [
+    0.1961,
+    0.2471,
+    0.1804
+   ],
+   "metallic": 0.0,
+   "roughness": 0.86
+  },
+  {
+   "name": "A_Hunter_ClothHi",
+   "color": [
+    0.3647,
+    0.4275,
+    0.3451
+   ],
+   "metallic": 0.0,
+   "roughness": 0.78
+  },
+  {
+   "name": "A_Hunter_DarkMetal",
+   "color": [
+    0.1647,
+    0.1843,
+    0.2039
+   ],
+   "metallic": 0.82,
+   "roughness": 0.38
+  },
+  {
+   "name": "A_Hunter_Eye",
+   "color": [
+    0.0431,
+    0.0431,
+    0.051
+   ],
+   "metallic": 0.0,
+   "roughness": 0.25
+  },
+  {
+   "name": "A_Hunter_EyeGlint",
+   "color": [
+    0.9725,
+    0.9569,
+    0.9176
+   ],
+   "metallic": 0.0,
+   "roughness": 0.08
+  },
+  {
+   "name": "A_Hunter_EyeIris",
+   "color": [
+    0.4157,
+    0.2902,
+    0.149
+   ],
+   "metallic": 0.0,
+   "roughness": 0.28
+  },
+  {
+   "name": "A_Hunter_EyePupil",
+   "color": [
+    0.0275,
+    0.0235,
+    0.0235
+   ],
+   "metallic": 0.0,
+   "roughness": 0.2
+  },
+  {
+   "name": "A_Hunter_EyeWhite",
+   "color": [
+    0.9098,
+    0.8863,
+    0.8471
+   ],
+   "metallic": 0.0,
+   "roughness": 0.35
+  },
+  {
+   "name": "A_Hunter_Gear",
+   "color": [
+    0.1216,
+    0.149,
+    0.1098
+   ],
+   "metallic": 0.05,
+   "roughness": 0.74
+  },
+  {
+   "name": "A_Hunter_GearHi",
+   "color": [
+    0.2627,
+    0.2863,
+    0.251
+   ],
+   "metallic": 0.04,
+   "roughness": 0.7
+  },
+  {
+   "name": "A_Hunter_Glove",
+   "color": [
+    0.0863,
+    0.098,
+    0.1137
+   ],
+   "metallic": 0.05,
+   "roughness": 0.72
+  },
+  {
+   "name": "A_Hunter_Hair",
+   "color": [
+    0.1176,
+    0.0824,
+    0.0549
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8
+  },
+  {
+   "name": "A_Hunter_Hat",
+   "color": [
+    0.2314,
+    0.2902,
+    0.2
+   ],
+   "metallic": 0.0,
+   "roughness": 0.84
+  },
+  {
+   "name": "A_Hunter_Lips",
+   "color": [
+    0.4902,
+    0.2745,
+    0.2118
+   ],
+   "metallic": 0.0,
+   "roughness": 0.5
+  },
+  {
+   "name": "A_Hunter_LipsHi",
+   "color": [
+    0.6118,
+    0.4549,
+    0.3961
+   ],
+   "metallic": 0.0,
+   "roughness": 0.36
+  },
+  {
+   "name": "A_Hunter_Mask",
+   "color": [
+    0.1843,
+    0.2275,
+    0.1647
+   ],
+   "metallic": 0.0,
+   "roughness": 0.85
+  },
+  {
+   "name": "A_Hunter_Metal",
+   "color": [
+    0.4784,
+    0.5098,
+    0.5412
+   ],
+   "metallic": 0.88,
+   "roughness": 0.32
+  },
+  {
+   "name": "A_Hunter_MouthInner",
+   "color": [
+    0.2078,
+    0.0706,
+    0.0706
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8
+  },
+  {
+   "name": "A_Hunter_Nostril",
+   "color": [
+    0.149,
+    0.0706,
+    0.0588
+   ],
+   "metallic": 0.0,
+   "roughness": 0.82
+  },
+  {
+   "name": "A_Hunter_Plate",
+   "color": [
+    0.2549,
+    0.3098,
+    0.2157
+   ],
+   "metallic": 0.22,
+   "roughness": 0.52
+  },
+  {
+   "name": "A_Hunter_Scar",
+   "color": [
+    0.7176,
+    0.5059,
+    0.4196
+   ],
+   "metallic": 0.0,
+   "roughness": 0.46
+  },
+  {
+   "name": "A_Hunter_Scarf",
+   "color": [
+    0.2314,
+    0.2902,
+    0.2
+   ],
+   "metallic": 0.0,
+   "roughness": 0.9
+  },
+  {
+   "name": "A_Hunter_Skin",
+   "color": [
+    0.4902,
+    0.3255,
+    0.2078
+   ],
+   "metallic": 0.0,
+   "roughness": 0.58
+  },
+  {
+   "name": "A_Hunter_SkinHi",
+   "color": [
+    0.5725,
+    0.4353,
+    0.3333
+   ],
+   "metallic": 0.0,
+   "roughness": 0.52
+  },
+  {
+   "name": "A_Hunter_SkinShade",
+   "color": [
+    0.4,
+    0.2667,
+    0.1686
+   ],
+   "metallic": 0.0,
+   "roughness": 0.64
+  },
+  {
+   "name": "A_Hunter_Sole",
+   "color": [
+    0.0392,
+    0.0431,
+    0.051
+   ],
+   "metallic": 0.0,
+   "roughness": 0.9
+  },
+  {
+   "name": "A_Hunter_Stitch",
+   "color": [
+    0.5765,
+    0.6196,
+    0.5647
+   ],
+   "metallic": 0.0,
+   "roughness": 0.88
+  },
+  {
+   "name": "A_Hunter_Stubble",
+   "color": [
+    0.3059,
+    0.2039,
+    0.1333
+   ],
+   "metallic": 0.0,
+   "roughness": 0.86
+  },
+  {
+   "name": "A_Hunter_StubbleDark",
+   "color": [
+    0.2078,
+    0.1412,
+    0.0902
+   ],
+   "metallic": 0.0,
+   "roughness": 0.88
+  },
+  {
+   "name": "A_Hunter_Visor",
+   "color": [
+    0.1569,
+    0.2588,
+    0.2118
+   ],
+   "metallic": 0.82,
+   "roughness": 0.1
+  },
+  {
+   "name": "A_Nomad_Accent",
+   "color": [
+    0.9412,
+    0.7647,
+    0.3529
+   ],
+   "metallic": 0.15,
+   "roughness": 0.5
+  },
+  {
+   "name": "A_Nomad_Armor",
+   "color": [
+    0.4314,
+    0.3529,
+    0.2353
+   ],
+   "metallic": 0.12,
+   "roughness": 0.62
+  },
+  {
+   "name": "A_Nomad_Bone",
+   "color": [
+    0.851,
+    0.8235,
+    0.7569
+   ],
+   "metallic": 0.0,
+   "roughness": 0.55
+  },
+  {
+   "name": "A_Nomad_Boot",
+   "color": [
+    0.0667,
+    0.0745,
+    0.0863
+   ],
+   "metallic": 0.08,
+   "roughness": 0.68
+  },
+  {
+   "name": "A_Nomad_Cloth",
+   "color": [
+    0.6471,
+    0.5412,
+    0.3608
+   ],
+   "metallic": 0.0,
+   "roughness": 0.82
+  },
+  {
+   "name": "A_Nomad_Cloth2",
+   "color": [
+    0.4863,
+    0.3961,
+    0.2471
+   ],
+   "metallic": 0.0,
+   "roughness": 0.86
+  },
+  {
+   "name": "A_Nomad_ClothHi",
+   "color": [
+    0.6941,
+    0.6,
+    0.4431
+   ],
+   "metallic": 0.0,
+   "roughness": 0.78
+  },
+  {
+   "name": "A_Nomad_DarkMetal",
+   "color": [
+    0.1647,
+    0.1843,
+    0.2039
+   ],
+   "metallic": 0.82,
+   "roughness": 0.38
+  },
+  {
+   "name": "A_Nomad_Eye",
+   "color": [
+    0.0431,
+    0.0431,
+    0.051
+   ],
+   "metallic": 0.0,
+   "roughness": 0.25
+  },
+  {
+   "name": "A_Nomad_EyeGlint",
+   "color": [
+    0.9725,
+    0.9569,
+    0.9176
+   ],
+   "metallic": 0.0,
+   "roughness": 0.08
+  },
+  {
+   "name": "A_Nomad_EyeIris",
+   "color": [
+    0.4157,
+    0.2902,
+    0.149
+   ],
+   "metallic": 0.0,
+   "roughness": 0.28
+  },
+  {
+   "name": "A_Nomad_EyePupil",
+   "color": [
+    0.0275,
+    0.0235,
+    0.0235
+   ],
+   "metallic": 0.0,
+   "roughness": 0.2
+  },
+  {
+   "name": "A_Nomad_EyeWhite",
+   "color": [
+    0.9098,
+    0.8863,
+    0.8471
+   ],
+   "metallic": 0.0,
+   "roughness": 0.35
+  },
+  {
+   "name": "A_Nomad_Gear",
+   "color": [
+    0.2275,
+    0.1882,
+    0.1255
+   ],
+   "metallic": 0.05,
+   "roughness": 0.74
+  },
+  {
+   "name": "A_Nomad_GearHi",
+   "color": [
+    0.3529,
+    0.3176,
+    0.2667
+   ],
+   "metallic": 0.04,
+   "roughness": 0.7
+  },
+  {
+   "name": "A_Nomad_Glove",
+   "color": [
+    0.0863,
+    0.098,
+    0.1137
+   ],
+   "metallic": 0.05,
+   "roughness": 0.72
+  },
+  {
+   "name": "A_Nomad_Hair",
+   "color": [
+    0.1804,
+    0.1176,
+    0.0706
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8
+  },
+  {
+   "name": "A_Nomad_Hat",
+   "color": [
+    0.6118,
+    0.502,
+    0.3216
+   ],
+   "metallic": 0.0,
+   "roughness": 0.84
+  },
+  {
+   "name": "A_Nomad_Lips",
+   "color": [
+    0.5451,
+    0.3216,
+    0.2549
+   ],
+   "metallic": 0.0,
+   "roughness": 0.5
+  },
+  {
+   "name": "A_Nomad_LipsHi",
+   "color": [
+    0.6627,
+    0.502,
+    0.4392
+   ],
+   "metallic": 0.0,
+   "roughness": 0.36
+  },
+  {
+   "name": "A_Nomad_Mask",
+   "color": [
+    0.5608,
+    0.4588,
+    0.2902
+   ],
+   "metallic": 0.0,
+   "roughness": 0.85
+  },
+  {
+   "name": "A_Nomad_Metal",
+   "color": [
+    0.4784,
+    0.5098,
+    0.5412
+   ],
+   "metallic": 0.88,
+   "roughness": 0.32
+  },
+  {
+   "name": "A_Nomad_MouthInner",
+   "color": [
+    0.2078,
+    0.0706,
+    0.0706
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8
+  },
+  {
+   "name": "A_Nomad_Nostril",
+   "color": [
+    0.149,
+    0.0706,
+    0.0588
+   ],
+   "metallic": 0.0,
+   "roughness": 0.82
+  },
+  {
+   "name": "A_Nomad_Plate",
+   "color": [
+    0.3647,
+    0.2902,
+    0.1882
+   ],
+   "metallic": 0.22,
+   "roughness": 0.52
+  },
+  {
+   "name": "A_Nomad_Scar",
+   "color": [
+    0.7725,
+    0.5569,
+    0.4627
+   ],
+   "metallic": 0.0,
+   "roughness": 0.46
+  },
+  {
+   "name": "A_Nomad_Scarf",
+   "color": [
+    0.6118,
+    0.502,
+    0.3216
+   ],
+   "metallic": 0.0,
+   "roughness": 0.9
+  },
+  {
+   "name": "A_Nomad_Skin",
+   "color": [
+    0.6118,
+    0.4353,
+    0.3059
+   ],
+   "metallic": 0.0,
+   "roughness": 0.58
+  },
+  {
+   "name": "A_Nomad_SkinHi",
+   "color": [
+    0.6745,
+    0.5255,
+    0.4157
+   ],
+   "metallic": 0.0,
+   "roughness": 0.52
+  },
+  {
+   "name": "A_Nomad_SkinShade",
+   "color": [
+    0.502,
+    0.3569,
+    0.251
+   ],
+   "metallic": 0.0,
+   "roughness": 0.64
+  },
+  {
+   "name": "A_Nomad_Sole",
+   "color": [
+    0.0392,
+    0.0431,
+    0.051
+   ],
+   "metallic": 0.0,
+   "roughness": 0.9
+  },
+  {
+   "name": "A_Nomad_Stitch",
+   "color": [
+    0.7961,
+    0.7333,
+    0.6275
+   ],
+   "metallic": 0.0,
+   "roughness": 0.88
+  },
+  {
+   "name": "A_Nomad_Stubble",
+   "color": [
+    0.3961,
+    0.2745,
+    0.1882
+   ],
+   "metallic": 0.0,
+   "roughness": 0.86
+  },
+  {
+   "name": "A_Nomad_StubbleDark",
+   "color": [
+    0.2824,
+    0.1922,
+    0.1255
+   ],
+   "metallic": 0.0,
+   "roughness": 0.88
+  },
+  {
+   "name": "A_Nomad_Visor",
+   "color": [
+    0.1725,
+    0.2275,
+    0.1961
+   ],
+   "metallic": 0.82,
+   "roughness": 0.1
+  },
+  {
+   "name": "A_Ranger_Accent",
+   "color": [
+    0.7882,
+    0.7059,
+    0.3451
+   ],
+   "metallic": 0.15,
+   "roughness": 0.5
+  },
+  {
+   "name": "A_Ranger_Armor",
+   "color": [
+    0.2431,
+    0.2902,
+    0.2078
+   ],
+   "metallic": 0.12,
+   "roughness": 0.62
+  },
+  {
+   "name": "A_Ranger_Bone",
+   "color": [
+    0.851,
+    0.8235,
+    0.7569
+   ],
+   "metallic": 0.0,
+   "roughness": 0.55
+  },
+  {
+   "name": "A_Ranger_Boot",
+   "color": [
+    0.0667,
+    0.0745,
+    0.0863
+   ],
+   "metallic": 0.08,
+   "roughness": 0.68
+  },
+  {
+   "name": "A_Ranger_Cloth",
+   "color": [
+    0.3608,
+    0.4157,
+    0.2784
+   ],
+   "metallic": 0.0,
+   "roughness": 0.82
+  },
+  {
+   "name": "A_Ranger_Cloth2",
+   "color": [
+    0.2745,
+    0.3176,
+    0.2157
+   ],
+   "metallic": 0.0,
+   "roughness": 0.86
+  },
+  {
+   "name": "A_Ranger_ClothHi",
+   "color": [
+    0.4431,
+    0.4902,
+    0.3725
+   ],
+   "metallic": 0.0,
+   "roughness": 0.78
+  },
+  {
+   "name": "A_Ranger_DarkMetal",
+   "color": [
+    0.1647,
+    0.1843,
+    0.2039
+   ],
+   "metallic": 0.82,
+   "roughness": 0.38
+  },
+  {
+   "name": "A_Ranger_Eye",
+   "color": [
+    0.0431,
+    0.0431,
+    0.051
+   ],
+   "metallic": 0.0,
+   "roughness": 0.25
+  },
+  {
+   "name": "A_Ranger_EyeGlint",
+   "color": [
+    0.9725,
+    0.9569,
+    0.9176
+   ],
+   "metallic": 0.0,
+   "roughness": 0.08
+  },
+  {
+   "name": "A_Ranger_EyeIris",
+   "color": [
+    0.4157,
+    0.2902,
+    0.149
+   ],
+   "metallic": 0.0,
+   "roughness": 0.28
+  },
+  {
+   "name": "A_Ranger_EyePupil",
+   "color": [
+    0.0275,
+    0.0235,
+    0.0235
+   ],
+   "metallic": 0.0,
+   "roughness": 0.2
+  },
+  {
+   "name": "A_Ranger_EyeWhite",
+   "color": [
+    0.9098,
+    0.8863,
+    0.8471
+   ],
+   "metallic": 0.0,
+   "roughness": 0.35
+  },
+  {
+   "name": "A_Ranger_Gear",
+   "color": [
+    0.1647,
+    0.1843,
+    0.1451
+   ],
+   "metallic": 0.05,
+   "roughness": 0.74
+  },
+  {
+   "name": "A_Ranger_GearHi",
+   "color": [
+    0.298,
+    0.3137,
+    0.2824
+   ],
+   "metallic": 0.04,
+   "roughness": 0.7
+  },
+  {
+   "name": "A_Ranger_Glove",
+   "color": [
+    0.0863,
+    0.098,
+    0.1137
+   ],
+   "metallic": 0.05,
+   "roughness": 0.72
+  },
+  {
+   "name": "A_Ranger_Hair",
+   "color": [
+    0.2275,
+    0.1647,
+    0.1098
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8
+  },
+  {
+   "name": "A_Ranger_Hat",
+   "color": [
+    0.3098,
+    0.3608,
+    0.2392
+   ],
+   "metallic": 0.0,
+   "roughness": 0.84
+  },
+  {
+   "name": "A_Ranger_Lips",
+   "color": [
+    0.5765,
+    0.3412,
+    0.2667
+   ],
+   "metallic": 0.0,
+   "roughness": 0.5
+  },
+  {
+   "name": "A_Ranger_LipsHi",
+   "color": [
+    0.6941,
+    0.5216,
+    0.4549
+   ],
+   "metallic": 0.0,
+   "roughness": 0.36
+  },
+  {
+   "name": "A_Ranger_Mask",
+   "color": [
+    0.2353,
+    0.2706,
+    0.1961
+   ],
+   "metallic": 0.0,
+   "roughness": 0.85
+  },
+  {
+   "name": "A_Ranger_Metal",
+   "color": [
+    0.4784,
+    0.5098,
+    0.5412
+   ],
+   "metallic": 0.88,
+   "roughness": 0.32
+  },
+  {
+   "name": "A_Ranger_MouthInner",
+   "color": [
+    0.2078,
+    0.0706,
+    0.0706
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8
+  },
+  {
+   "name": "A_Ranger_Nostril",
+   "color": [
+    0.149,
+    0.0706,
+    0.0588
+   ],
+   "metallic": 0.0,
+   "roughness": 0.82
+  },
+  {
+   "name": "A_Ranger_Plate",
+   "color": [
+    0.2902,
+    0.3412,
+    0.2431
+   ],
+   "metallic": 0.22,
+   "roughness": 0.52
+  },
+  {
+   "name": "A_Ranger_Scar",
+   "color": [
+    0.8078,
+    0.5765,
+    0.4784
+   ],
+   "metallic": 0.0,
+   "roughness": 0.46
+  },
+  {
+   "name": "A_Ranger_Scarf",
+   "color": [
+    0.3098,
+    0.3608,
+    0.2392
+   ],
+   "metallic": 0.0,
+   "roughness": 0.9
+  },
+  {
+   "name": "A_Ranger_Skin",
+   "color": [
+    0.6902,
+    0.4784,
+    0.3373
+   ],
+   "metallic": 0.0,
+   "roughness": 0.58
+  },
+  {
+   "name": "A_Ranger_SkinHi",
+   "color": [
+    0.7412,
+    0.5608,
+    0.4431
+   ],
+   "metallic": 0.0,
+   "roughness": 0.52
+  },
+  {
+   "name": "A_Ranger_SkinShade",
+   "color": [
+    0.5647,
+    0.3922,
+    0.2784
+   ],
+   "metallic": 0.0,
+   "roughness": 0.64
+  },
+  {
+   "name": "A_Ranger_Sole",
+   "color": [
+    0.0392,
+    0.0431,
+    0.051
+   ],
+   "metallic": 0.0,
+   "roughness": 0.9
+  },
+  {
+   "name": "A_Ranger_Stitch",
+   "color": [
+    0.6275,
+    0.6627,
+    0.5804
+   ],
+   "metallic": 0.0,
+   "roughness": 0.88
+  },
+  {
+   "name": "A_Ranger_Stubble",
+   "color": [
+    0.4588,
+    0.3216,
+    0.2235
+   ],
+   "metallic": 0.0,
+   "roughness": 0.86
+  },
+  {
+   "name": "A_Ranger_StubbleDark",
+   "color": [
+    0.3373,
+    0.2392,
+    0.1647
+   ],
+   "metallic": 0.0,
+   "roughness": 0.88
+  },
+  {
+   "name": "A_Ranger_Visor",
+   "color": [
+    0.1059,
+    0.2275,
+    0.1725
+   ],
+   "metallic": 0.82,
+   "roughness": 0.1
+  },
+  {
+   "name": "A_Reaper_Accent",
+   "color": [
+    0.8784,
+    0.3216,
+    0.6118
+   ],
+   "metallic": 0.15,
+   "roughness": 0.5
+  },
+  {
+   "name": "A_Reaper_Armor",
+   "color": [
+    0.1686,
+    0.1176,
+    0.1451
+   ],
+   "metallic": 0.12,
+   "roughness": 0.62
+  },
+  {
+   "name": "A_Reaper_Bone",
+   "color": [
+    0.851,
+    0.8235,
+    0.7569
+   ],
+   "metallic": 0.0,
+   "roughness": 0.55
+  },
+  {
+   "name": "A_Reaper_Boot",
+   "color": [
+    0.0667,
+    0.0745,
+    0.0863
+   ],
+   "metallic": 0.08,
+   "roughness": 0.68
+  },
+  {
+   "name": "A_Reaper_Cloth",
+   "color": [
+    0.2275,
+    0.1412,
+    0.1882
+   ],
+   "metallic": 0.0,
+   "roughness": 0.82
+  },
+  {
+   "name": "A_Reaper_Cloth2",
+   "color": [
+    0.149,
+    0.102,
+    0.1333
+   ],
+   "metallic": 0.0,
+   "roughness": 0.86
+  },
+  {
+   "name": "A_Reaper_ClothHi",
+   "color": [
+    0.3294,
+    0.251,
+    0.2941
+   ],
+   "metallic": 0.0,
+   "roughness": 0.78
+  },
+  {
+   "name": "A_Reaper_DarkMetal",
+   "color": [
+    0.1647,
+    0.1843,
+    0.2039
+   ],
+   "metallic": 0.82,
+   "roughness": 0.38
+  },
+  {
+   "name": "A_Reaper_Eye",
+   "color": [
+    0.0431,
+    0.0431,
+    0.051
+   ],
+   "metallic": 0.0,
+   "roughness": 0.25
+  },
+  {
+   "name": "A_Reaper_EyeGlint",
+   "color": [
+    0.9725,
+    0.9569,
+    0.9176
+   ],
+   "metallic": 0.0,
+   "roughness": 0.08
+  },
+  {
+   "name": "A_Reaper_EyeIris",
+   "color": [
+    0.4157,
+    0.2902,
+    0.149
+   ],
+   "metallic": 0.0,
+   "roughness": 0.28
+  },
+  {
+   "name": "A_Reaper_EyePupil",
+   "color": [
+    0.0275,
+    0.0235,
+    0.0235
+   ],
+   "metallic": 0.0,
+   "roughness": 0.2
+  },
+  {
+   "name": "A_Reaper_EyeWhite",
+   "color": [
+    0.9098,
+    0.8863,
+    0.8471
+   ],
+   "metallic": 0.0,
+   "roughness": 0.35
+  },
+  {
+   "name": "A_Reaper_Gear",
+   "color": [
+    0.0902,
+    0.0667,
+    0.0784
+   ],
+   "metallic": 0.05,
+   "roughness": 0.74
+  },
+  {
+   "name": "A_Reaper_GearHi",
+   "color": [
+    0.2353,
+    0.2157,
+    0.2275
+   ],
+   "metallic": 0.04,
+   "roughness": 0.7
+  },
+  {
+   "name": "A_Reaper_Glove",
+   "color": [
+    0.0863,
+    0.098,
+    0.1137
+   ],
+   "metallic": 0.05,
+   "roughness": 0.72
+  },
+  {
+   "name": "A_Reaper_Hair",
+   "color": [
+    0.0549,
+    0.0392,
+    0.051
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8
+  },
+  {
+   "name": "A_Reaper_Hat",
+   "color": [
+    0.149,
+    0.102,
+    0.1333
+   ],
+   "metallic": 0.0,
+   "roughness": 0.84
+  },
+  {
+   "name": "A_Reaper_Lips",
+   "color": [
+    0.6314,
+    0.4745,
+    0.4353
+   ],
+   "metallic": 0.0,
+   "roughness": 0.5
+  },
+  {
+   "name": "A_Reaper_LipsHi",
+   "color": [
+    0.7451,
+    0.6471,
+    0.6157
+   ],
+   "metallic": 0.0,
+   "roughness": 0.36
+  },
+  {
+   "name": "A_Reaper_Mask",
+   "color": [
+    0.0902,
+    0.0667,
+    0.0784
+   ],
+   "metallic": 0.0,
+   "roughness": 0.85
+  },
+  {
+   "name": "A_Reaper_Metal",
+   "color": [
+    0.4784,
+    0.5098,
+    0.5412
+   ],
+   "metallic": 0.88,
+   "roughness": 0.32
+  },
+  {
+   "name": "A_Reaper_MouthInner",
+   "color": [
+    0.2078,
+    0.0706,
+    0.0706
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8
+  },
+  {
+   "name": "A_Reaper_Nostril",
+   "color": [
+    0.149,
+    0.0706,
+    0.0588
+   ],
+   "metallic": 0.0,
+   "roughness": 0.82
+  },
+  {
+   "name": "A_Reaper_Plate",
+   "color": [
+    0.1255,
+    0.0863,
+    0.1098
+   ],
+   "metallic": 0.22,
+   "roughness": 0.52
+  },
+  {
+   "name": "A_Reaper_Scar",
+   "color": [
+    0.8627,
+    0.7098,
+    0.651
+   ],
+   "metallic": 0.0,
+   "roughness": 0.46
+  },
+  {
+   "name": "A_Reaper_Scarf",
+   "color": [
+    0.149,
+    0.102,
+    0.1333
+   ],
+   "metallic": 0.0,
+   "roughness": 0.9
+  },
+  {
+   "name": "A_Reaper_Skin",
+   "color": [
+    0.8118,
+    0.7804,
+    0.7216
+   ],
+   "metallic": 0.0,
+   "roughness": 0.58
+  },
+  {
+   "name": "A_Reaper_SkinHi",
+   "color": [
+    0.8431,
+    0.8157,
+    0.7647
+   ],
+   "metallic": 0.0,
+   "roughness": 0.52
+  },
+  {
+   "name": "A_Reaper_SkinShade",
+   "color": [
+    0.6667,
+    0.6392,
+    0.5922
+   ],
+   "metallic": 0.0,
+   "roughness": 0.64
+  },
+  {
+   "name": "A_Reaper_Sole",
+   "color": [
+    0.0392,
+    0.0431,
+    0.051
+   ],
+   "metallic": 0.0,
+   "roughness": 0.9
+  },
+  {
+   "name": "A_Reaper_Stitch",
+   "color": [
+    0.5529,
+    0.502,
+    0.5294
+   ],
+   "metallic": 0.0,
+   "roughness": 0.88
+  },
+  {
+   "name": "A_Reaper_Stubble",
+   "color": [
+    0.4314,
+    0.4078,
+    0.3843
+   ],
+   "metallic": 0.0,
+   "roughness": 0.86
+  },
+  {
+   "name": "A_Reaper_StubbleDark",
+   "color": [
+    0.2353,
+    0.2157,
+    0.2118
+   ],
+   "metallic": 0.0,
+   "roughness": 0.88
+  },
+  {
+   "name": "A_Reaper_Visor",
+   "color": [
+    0.3176,
+    0.0784,
+    0.2275
+   ],
+   "metallic": 0.82,
+   "roughness": 0.1
+  },
+  {
+   "name": "A_Rogue_Accent",
+   "color": [
+    0.8784,
+    0.2902,
+    0.2902
+   ],
+   "metallic": 0.15,
+   "roughness": 0.5
+  },
+  {
+   "name": "A_Rogue_Armor",
+   "color": [
+    0.2353,
+    0.1647,
+    0.1647
+   ],
+   "metallic": 0.12,
+   "roughness": 0.62
+  },
+  {
+   "name": "A_Rogue_Bone",
+   "color": [
+    0.851,
+    0.8235,
+    0.7569
+   ],
+   "metallic": 0.0,
+   "roughness": 0.55
+  },
+  {
+   "name": "A_Rogue_Boot",
+   "color": [
+    0.0667,
+    0.0745,
+    0.0863
+   ],
+   "metallic": 0.08,
+   "roughness": 0.68
+  },
+  {
+   "name": "A_Rogue_Cloth",
+   "color": [
+    0.3569,
+    0.1804,
+    0.1804
+   ],
+   "metallic": 0.0,
+   "roughness": 0.82
+  },
+  {
+   "name": "A_Rogue_Cloth2",
+   "color": [
+    0.2431,
+    0.1373,
+    0.1451
+   ],
+   "metallic": 0.0,
+   "roughness": 0.86
+  },
+  {
+   "name": "A_Rogue_ClothHi",
+   "color": [
+    0.4392,
+    0.2863,
+    0.2863
+   ],
+   "metallic": 0.0,
+   "roughness": 0.78
+  },
+  {
+   "name": "A_Rogue_DarkMetal",
+   "color": [
+    0.1647,
+    0.1843,
+    0.2039
+   ],
+   "metallic": 0.82,
+   "roughness": 0.38
+  },
+  {
+   "name": "A_Rogue_Eye",
+   "color": [
+    0.0431,
+    0.0431,
+    0.051
+   ],
+   "metallic": 0.0,
+   "roughness": 0.25
+  },
+  {
+   "name": "A_Rogue_EyeGlint",
+   "color": [
+    0.9725,
+    0.9569,
+    0.9176
+   ],
+   "metallic": 0.0,
+   "roughness": 0.08
+  },
+  {
+   "name": "A_Rogue_EyeIris",
+   "color": [
+    0.4157,
+    0.2902,
+    0.149
+   ],
+   "metallic": 0.0,
+   "roughness": 0.28
+  },
+  {
+   "name": "A_Rogue_EyePupil",
+   "color": [
+    0.0275,
+    0.0235,
+    0.0235
+   ],
+   "metallic": 0.0,
+   "roughness": 0.2
+  },
+  {
+   "name": "A_Rogue_EyeWhite",
+   "color": [
+    0.9098,
+    0.8863,
+    0.8471
+   ],
+   "metallic": 0.0,
+   "roughness": 0.35
+  },
+  {
+   "name": "A_Rogue_Gear",
+   "color": [
+    0.1176,
+    0.098,
+    0.098
+   ],
+   "metallic": 0.05,
+   "roughness": 0.74
+  },
+  {
+   "name": "A_Rogue_GearHi",
+   "color": [
+    0.2588,
+    0.2431,
+    0.2431
+   ],
+   "metallic": 0.04,
+   "roughness": 0.7
+  },
+  {
+   "name": "A_Rogue_Glove",
+   "color": [
+    0.0863,
+    0.098,
+    0.1137
+   ],
+   "metallic": 0.05,
+   "roughness": 0.72
+  },
+  {
+   "name": "A_Rogue_Hair",
+   "color": [
+    0.1647,
+    0.102,
+    0.0627
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8
+  },
+  {
+   "name": "A_Rogue_Hat",
+   "color": [
+    0.1686,
+    0.1255,
+    0.1255
+   ],
+   "metallic": 0.0,
+   "roughness": 0.84
+  },
+  {
+   "name": "A_Rogue_Lips",
+   "color": [
+    0.6118,
+    0.3765,
+    0.3137
+   ],
+   "metallic": 0.0,
+   "roughness": 0.5
+  },
+  {
+   "name": "A_Rogue_LipsHi",
+   "color": [
+    0.7294,
+    0.5529,
+    0.498
+   ],
+   "metallic": 0.0,
+   "roughness": 0.36
+  },
+  {
+   "name": "A_Rogue_Mask",
+   "color": [
+    0.5608,
+    0.1843,
+    0.1843
+   ],
+   "metallic": 0.0,
+   "roughness": 0.85
+  },
+  {
+   "name": "A_Rogue_Metal",
+   "color": [
+    0.4784,
+    0.5098,
+    0.5412
+   ],
+   "metallic": 0.88,
+   "roughness": 0.32
+  },
+  {
+   "name": "A_Rogue_MouthInner",
+   "color": [
+    0.2078,
+    0.0706,
+    0.0706
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8
+  },
+  {
+   "name": "A_Rogue_Nostril",
+   "color": [
+    0.149,
+    0.0706,
+    0.0588
+   ],
+   "metallic": 0.0,
+   "roughness": 0.82
+  },
+  {
+   "name": "A_Rogue_Plate",
+   "color": [
+    0.2902,
+    0.1804,
+    0.1686
+   ],
+   "metallic": 0.22,
+   "roughness": 0.52
+  },
+  {
+   "name": "A_Rogue_Scar",
+   "color": [
+    0.8431,
+    0.6118,
+    0.5216
+   ],
+   "metallic": 0.0,
+   "roughness": 0.46
+  },
+  {
+   "name": "A_Rogue_Scarf",
+   "color": [
+    0.1686,
+    0.1255,
+    0.1255
+   ],
+   "metallic": 0.0,
+   "roughness": 0.9
+  },
+  {
+   "name": "A_Rogue_Skin",
+   "color": [
+    0.7686,
+    0.5608,
+    0.4392
+   ],
+   "metallic": 0.0,
+   "roughness": 0.58
+  },
+  {
+   "name": "A_Rogue_SkinHi",
+   "color": [
+    0.8039,
+    0.6314,
+    0.5294
+   ],
+   "metallic": 0.0,
+   "roughness": 0.52
+  },
+  {
+   "name": "A_Rogue_SkinShade",
+   "color": [
+    0.6314,
+    0.4588,
+    0.3608
+   ],
+   "metallic": 0.0,
+   "roughness": 0.64
+  },
+  {
+   "name": "A_Rogue_Sole",
+   "color": [
+    0.0392,
+    0.0431,
+    0.051
+   ],
+   "metallic": 0.0,
+   "roughness": 0.9
+  },
+  {
+   "name": "A_Rogue_Stitch",
+   "color": [
+    0.6275,
+    0.5255,
+    0.5255
+   ],
+   "metallic": 0.0,
+   "roughness": 0.88
+  },
+  {
+   "name": "A_Rogue_Stubble",
+   "color": [
+    0.4667,
+    0.3294,
+    0.251
+   ],
+   "metallic": 0.0,
+   "roughness": 0.86
+  },
+  {
+   "name": "A_Rogue_StubbleDark",
+   "color": [
+    0.3098,
+    0.2118,
+    0.1529
+   ],
+   "metallic": 0.0,
+   "roughness": 0.88
+  },
+  {
+   "name": "A_Rogue_Visor",
+   "color": [
+    0.2902,
+    0.1216,
+    0.1216
+   ],
+   "metallic": 0.82,
+   "roughness": 0.1
+  },
+  {
+   "name": "A_Shadow_Accent",
+   "color": [
+    0.6157,
+    0.4196,
+    0.8784
+   ],
+   "metallic": 0.15,
+   "roughness": 0.5
+  },
+  {
+   "name": "A_Shadow_Armor",
+   "color": [
+    0.1961,
+    0.1686,
+    0.2471
+   ],
+   "metallic": 0.12,
+   "roughness": 0.62
+  },
+  {
+   "name": "A_Shadow_Bone",
+   "color": [
+    0.851,
+    0.8235,
+    0.7569
+   ],
+   "metallic": 0.0,
+   "roughness": 0.55
+  },
+  {
+   "name": "A_Shadow_Boot",
+   "color": [
+    0.0667,
+    0.0745,
+    0.0863
+   ],
+   "metallic": 0.08,
+   "roughness": 0.68
+  },
+  {
+   "name": "A_Shadow_Cloth",
+   "color": [
+    0.1647,
+    0.1451,
+    0.2
+   ],
+   "metallic": 0.0,
+   "roughness": 0.82
+  },
+  {
+   "name": "A_Shadow_Cloth2",
+   "color": [
+    0.1255,
+    0.1098,
+    0.1608
+   ],
+   "metallic": 0.0,
+   "roughness": 0.86
+  },
+  {
+   "name": "A_Shadow_ClothHi",
+   "color": [
+    0.2745,
+    0.2549,
+    0.3059
+   ],
+   "metallic": 0.0,
+   "roughness": 0.78
+  },
+  {
+   "name": "A_Shadow_DarkMetal",
+   "color": [
+    0.1647,
+    0.1843,
+    0.2039
+   ],
+   "metallic": 0.82,
+   "roughness": 0.38
+  },
+  {
+   "name": "A_Shadow_Eye",
+   "color": [
+    0.0431,
+    0.0431,
+    0.051
+   ],
+   "metallic": 0.0,
+   "roughness": 0.25
+  },
+  {
+   "name": "A_Shadow_EyeGlint",
+   "color": [
+    0.9725,
+    0.9569,
+    0.9176
+   ],
+   "metallic": 0.0,
+   "roughness": 0.08
+  },
+  {
+   "name": "A_Shadow_EyeIris",
+   "color": [
+    0.4157,
+    0.2902,
+    0.149
+   ],
+   "metallic": 0.0,
+   "roughness": 0.28
+  },
+  {
+   "name": "A_Shadow_EyePupil",
+   "color": [
+    0.0275,
+    0.0235,
+    0.0235
+   ],
+   "metallic": 0.0,
+   "roughness": 0.2
+  },
+  {
+   "name": "A_Shadow_EyeWhite",
+   "color": [
+    0.9098,
+    0.8863,
+    0.8471
+   ],
+   "metallic": 0.0,
+   "roughness": 0.35
+  },
+  {
+   "name": "A_Shadow_Gear",
+   "color": [
+    0.0824,
+    0.0745,
+    0.1098
+   ],
+   "metallic": 0.05,
+   "roughness": 0.74
+  },
+  {
+   "name": "A_Shadow_GearHi",
+   "color": [
+    0.2275,
+    0.2235,
+    0.251
+   ],
+   "metallic": 0.04,
+   "roughness": 0.7
+  },
+  {
+   "name": "A_Shadow_Glove",
+   "color": [
+    0.0863,
+    0.098,
+    0.1137
+   ],
+   "metallic": 0.05,
+   "roughness": 0.72
+  },
+  {
+   "name": "A_Shadow_Hair",
+   "color": [
+    0.0706,
+    0.0549,
+    0.0863
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8
+  },
+  {
+   "name": "A_Shadow_Hat",
+   "color": [
+    0.1412,
+    0.1216,
+    0.1804
+   ],
+   "metallic": 0.0,
+   "roughness": 0.84
+  },
+  {
+   "name": "A_Shadow_Lips",
+   "color": [
+    0.5647,
+    0.349,
+    0.2863
+   ],
+   "metallic": 0.0,
+   "roughness": 0.5
+  },
+  {
+   "name": "A_Shadow_LipsHi",
+   "color": [
+    0.6824,
+    0.5255,
+    0.4706
+   ],
+   "metallic": 0.0,
+   "roughness": 0.36
+  },
+  {
+   "name": "A_Shadow_Mask",
+   "color": [
+    0.102,
+    0.0863,
+    0.1255
+   ],
+   "metallic": 0.0,
+   "roughness": 0.85
+  },
+  {
+   "name": "A_Shadow_Metal",
+   "color": [
+    0.4784,
+    0.5098,
+    0.5412
+   ],
+   "metallic": 0.88,
+   "roughness": 0.32
+  },
+  {
+   "name": "A_Shadow_MouthInner",
+   "color": [
+    0.2078,
+    0.0706,
+    0.0706
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8
+  },
+  {
+   "name": "A_Shadow_Nostril",
+   "color": [
+    0.149,
+    0.0706,
+    0.0588
+   ],
+   "metallic": 0.0,
+   "roughness": 0.82
+  },
+  {
+   "name": "A_Shadow_Plate",
+   "color": [
+    0.1412,
+    0.1216,
+    0.1804
+   ],
+   "metallic": 0.22,
+   "roughness": 0.52
+  },
+  {
+   "name": "A_Shadow_Scar",
+   "color": [
+    0.7961,
+    0.5843,
+    0.498
+   ],
+   "metallic": 0.0,
+   "roughness": 0.46
+  },
+  {
+   "name": "A_Shadow_Scarf",
+   "color": [
+    0.1412,
+    0.1216,
+    0.1804
+   ],
+   "metallic": 0.0,
+   "roughness": 0.9
+  },
+  {
+   "name": "A_Shadow_Skin",
+   "color": [
+    0.6627,
+    0.498,
+    0.3843
+   ],
+   "metallic": 0.0,
+   "roughness": 0.58
+  },
+  {
+   "name": "A_Shadow_SkinHi",
+   "color": [
+    0.7176,
+    0.5765,
+    0.4824
+   ],
+   "metallic": 0.0,
+   "roughness": 0.52
+  },
+  {
+   "name": "A_Shadow_SkinShade",
+   "color": [
+    0.5451,
+    0.4078,
+    0.3137
+   ],
+   "metallic": 0.0,
+   "roughness": 0.64
+  },
+  {
+   "name": "A_Shadow_Sole",
+   "color": [
+    0.0392,
+    0.0431,
+    0.051
+   ],
+   "metallic": 0.0,
+   "roughness": 0.9
+  },
+  {
+   "name": "A_Shadow_Stitch",
+   "color": [
+    0.5137,
+    0.5059,
+    0.5373
+   ],
+   "metallic": 0.0,
+   "roughness": 0.88
+  },
+  {
+   "name": "A_Shadow_Stubble",
+   "color": [
+    0.3686,
+    0.2745,
+    0.2353
+   ],
+   "metallic": 0.0,
+   "roughness": 0.86
+  },
+  {
+   "name": "A_Shadow_StubbleDark",
+   "color": [
+    0.2118,
+    0.1608,
+    0.1569
+   ],
+   "metallic": 0.0,
+   "roughness": 0.88
+  },
+  {
+   "name": "A_Shadow_Visor",
+   "color": [
+    0.2941,
+    0.1647,
+    0.4314
+   ],
+   "metallic": 0.82,
+   "roughness": 0.1
+  },
+  {
+   "name": "A_Titan_Accent",
+   "color": [
+    0.8863,
+    0.451,
+    0.2275
+   ],
+   "metallic": 0.15,
+   "roughness": 0.5
+  },
+  {
+   "name": "A_Titan_Armor",
+   "color": [
+    0.1647,
+    0.1961,
+    0.2235
+   ],
+   "metallic": 0.12,
+   "roughness": 0.62
+  },
+  {
+   "name": "A_Titan_Bone",
+   "color": [
+    0.851,
+    0.8235,
+    0.7569
+   ],
+   "metallic": 0.0,
+   "roughness": 0.55
+  },
+  {
+   "name": "A_Titan_Boot",
+   "color": [
+    0.0667,
+    0.0745,
+    0.0863
+   ],
+   "metallic": 0.08,
+   "roughness": 0.68
+  },
+  {
+   "name": "A_Titan_Cloth",
+   "color": [
+    0.2314,
+    0.2745,
+    0.3137
+   ],
+   "metallic": 0.0,
+   "roughness": 0.82
+  },
+  {
+   "name": "A_Titan_Cloth2",
+   "color": [
+    0.1765,
+    0.2118,
+    0.2431
+   ],
+   "metallic": 0.0,
+   "roughness": 0.86
+  },
+  {
+   "name": "A_Titan_ClothHi",
+   "color": [
+    0.3294,
+    0.3686,
+    0.4039
+   ],
+   "metallic": 0.0,
+   "roughness": 0.78
+  },
+  {
+   "name": "A_Titan_DarkMetal",
+   "color": [
+    0.1647,
+    0.1843,
+    0.2039
+   ],
+   "metallic": 0.82,
+   "roughness": 0.38
+  },
+  {
+   "name": "A_Titan_Eye",
+   "color": [
+    0.0431,
+    0.0431,
+    0.051
+   ],
+   "metallic": 0.0,
+   "roughness": 0.25
+  },
+  {
+   "name": "A_Titan_EyeGlint",
+   "color": [
+    0.9725,
+    0.9569,
+    0.9176
+   ],
+   "metallic": 0.0,
+   "roughness": 0.08
+  },
+  {
+   "name": "A_Titan_EyeIris",
+   "color": [
+    0.4157,
+    0.2902,
+    0.149
+   ],
+   "metallic": 0.0,
+   "roughness": 0.28
+  },
+  {
+   "name": "A_Titan_EyePupil",
+   "color": [
+    0.0275,
+    0.0235,
+    0.0235
+   ],
+   "metallic": 0.0,
+   "roughness": 0.2
+  },
+  {
+   "name": "A_Titan_EyeWhite",
+   "color": [
+    0.9098,
+    0.8863,
+    0.8471
+   ],
+   "metallic": 0.0,
+   "roughness": 0.35
+  },
+  {
+   "name": "A_Titan_Gear",
+   "color": [
+    0.1059,
+    0.1255,
+    0.1451
+   ],
+   "metallic": 0.05,
+   "roughness": 0.74
+  },
+  {
+   "name": "A_Titan_GearHi",
+   "color": [
+    0.2471,
+    0.2667,
+    0.2824
+   ],
+   "metallic": 0.04,
+   "roughness": 0.7
+  },
+  {
+   "name": "A_Titan_Glove",
+   "color": [
+    0.0863,
+    0.098,
+    0.1137
+   ],
+   "metallic": 0.05,
+   "roughness": 0.72
+  },
+  {
+   "name": "A_Titan_Hair",
+   "color": [
+    0.0824,
+    0.0627,
+    0.051
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8
+  },
+  {
+   "name": "A_Titan_Hat",
+   "color": [
+    0.1647,
+    0.1961,
+    0.2235
+   ],
+   "metallic": 0.0,
+   "roughness": 0.84
+  },
+  {
+   "name": "A_Titan_Lips",
+   "color": [
+    0.4863,
+    0.2706,
+    0.2157
+   ],
+   "metallic": 0.0,
+   "roughness": 0.5
+  },
+  {
+   "name": "A_Titan_LipsHi",
+   "color": [
+    0.6078,
+    0.4549,
+    0.4039
+   ],
+   "metallic": 0.0,
+   "roughness": 0.36
+  },
+  {
+   "name": "A_Titan_Mask",
+   "color": [
+    0.0941,
+    0.1137,
+    0.1294
+   ],
+   "metallic": 0.0,
+   "roughness": 0.85
+  },
+  {
+   "name": "A_Titan_Metal",
+   "color": [
+    0.4784,
+    0.5098,
+    0.5412
+   ],
+   "metallic": 0.88,
+   "roughness": 0.32
+  },
+  {
+   "name": "A_Titan_MouthInner",
+   "color": [
+    0.2078,
+    0.0706,
+    0.0706
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8
+  },
+  {
+   "name": "A_Titan_Nostril",
+   "color": [
+    0.149,
+    0.0706,
+    0.0588
+   ],
+   "metallic": 0.0,
+   "roughness": 0.82
+  },
+  {
+   "name": "A_Titan_Plate",
+   "color": [
+    0.1255,
+    0.1529,
+    0.1765
+   ],
+   "metallic": 0.22,
+   "roughness": 0.52
+  },
+  {
+   "name": "A_Titan_Scar",
+   "color": [
+    0.7098,
+    0.5059,
+    0.4235
+   ],
+   "metallic": 0.0,
+   "roughness": 0.46
+  },
+  {
+   "name": "A_Titan_Scarf",
+   "color": [
+    0.1647,
+    0.1961,
+    0.2235
+   ],
+   "metallic": 0.0,
+   "roughness": 0.9
+  },
+  {
+   "name": "A_Titan_Skin",
+   "color": [
+    0.4784,
+    0.3216,
+    0.2196
+   ],
+   "metallic": 0.0,
+   "roughness": 0.58
+  },
+  {
+   "name": "A_Titan_SkinHi",
+   "color": [
+    0.5608,
+    0.4314,
+    0.3451
+   ],
+   "metallic": 0.0,
+   "roughness": 0.52
+  },
+  {
+   "name": "A_Titan_SkinShade",
+   "color": [
+    0.3922,
+    0.2627,
+    0.1804
+   ],
+   "metallic": 0.0,
+   "roughness": 0.64
+  },
+  {
+   "name": "A_Titan_Sole",
+   "color": [
+    0.0392,
+    0.0431,
+    0.051
+   ],
+   "metallic": 0.0,
+   "roughness": 0.9
+  },
+  {
+   "name": "A_Titan_Stitch",
+   "color": [
+    0.5529,
+    0.5804,
+    0.6039
+   ],
+   "metallic": 0.0,
+   "roughness": 0.88
+  },
+  {
+   "name": "A_Titan_Stubble",
+   "color": [
+    0.2824,
+    0.1922,
+    0.1333
+   ],
+   "metallic": 0.0,
+   "roughness": 0.86
+  },
+  {
+   "name": "A_Titan_StubbleDark",
+   "color": [
+    0.1765,
+    0.1255,
+    0.0902
+   ],
+   "metallic": 0.0,
+   "roughness": 0.88
+  },
+  {
+   "name": "A_Titan_Visor",
+   "color": [
+    0.1451,
+    0.2902,
+    0.4196
+   ],
+   "metallic": 0.82,
+   "roughness": 0.1
+  },
+  {
+   "name": "A_Viper_Accent",
+   "color": [
+    0.2078,
+    0.7804,
+    0.9098
+   ],
+   "metallic": 0.15,
+   "roughness": 0.5
+  },
+  {
+   "name": "A_Viper_Armor",
+   "color": [
+    0.2157,
+    0.2745,
+    0.3216
+   ],
+   "metallic": 0.12,
+   "roughness": 0.62
+  },
+  {
+   "name": "A_Viper_Bone",
+   "color": [
+    0.851,
+    0.8235,
+    0.7569
+   ],
+   "metallic": 0.0,
+   "roughness": 0.55
+  },
+  {
+   "name": "A_Viper_Boot",
+   "color": [
+    0.0667,
+    0.0745,
+    0.0863
+   ],
+   "metallic": 0.08,
+   "roughness": 0.68
+  },
+  {
+   "name": "A_Viper_Cloth",
+   "color": [
+    0.1686,
+    0.2392,
+    0.3098
+   ],
+   "metallic": 0.0,
+   "roughness": 0.82
+  },
+  {
+   "name": "A_Viper_Cloth2",
+   "color": [
+    0.1333,
+    0.1882,
+    0.2471
+   ],
+   "metallic": 0.0,
+   "roughness": 0.86
+  },
+  {
+   "name": "A_Viper_ClothHi",
+   "color": [
+    0.2784,
+    0.3373,
+    0.4
+   ],
+   "metallic": 0.0,
+   "roughness": 0.78
+  },
+  {
+   "name": "A_Viper_DarkMetal",
+   "color": [
+    0.1647,
+    0.1843,
+    0.2039
+   ],
+   "metallic": 0.82,
+   "roughness": 0.38
+  },
+  {
+   "name": "A_Viper_Eye",
+   "color": [
+    0.0431,
+    0.0431,
+    0.051
+   ],
+   "metallic": 0.0,
+   "roughness": 0.25
+  },
+  {
+   "name": "A_Viper_EyeGlint",
+   "color": [
+    0.9725,
+    0.9569,
+    0.9176
+   ],
+   "metallic": 0.0,
+   "roughness": 0.08
+  },
+  {
+   "name": "A_Viper_EyeIris",
+   "color": [
+    0.4157,
+    0.2902,
+    0.149
+   ],
+   "metallic": 0.0,
+   "roughness": 0.28
+  },
+  {
+   "name": "A_Viper_EyePupil",
+   "color": [
+    0.0275,
+    0.0235,
+    0.0235
+   ],
+   "metallic": 0.0,
+   "roughness": 0.2
+  },
+  {
+   "name": "A_Viper_EyeWhite",
+   "color": [
+    0.9098,
+    0.8863,
+    0.8471
+   ],
+   "metallic": 0.0,
+   "roughness": 0.35
+  },
+  {
+   "name": "A_Viper_Gear",
+   "color": [
+    0.1137,
+    0.1451,
+    0.1804
+   ],
+   "metallic": 0.05,
+   "roughness": 0.74
+  },
+  {
+   "name": "A_Viper_GearHi",
+   "color": [
+    0.2549,
+    0.2824,
+    0.3098
+   ],
+   "metallic": 0.04,
+   "roughness": 0.7
+  },
+  {
+   "name": "A_Viper_Glove",
+   "color": [
+    0.0863,
+    0.098,
+    0.1137
+   ],
+   "metallic": 0.05,
+   "roughness": 0.72
+  },
+  {
+   "name": "A_Viper_Hair",
+   "color": [
+    0.102,
+    0.0824,
+    0.0706
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8
+  },
+  {
+   "name": "A_Viper_Hat",
+   "color": [
+    0.1686,
+    0.2392,
+    0.3098
+   ],
+   "metallic": 0.0,
+   "roughness": 0.84
+  },
+  {
+   "name": "A_Viper_Lips",
+   "color": [
+    0.5922,
+    0.3529,
+    0.2863
+   ],
+   "metallic": 0.0,
+   "roughness": 0.5
+  },
+  {
+   "name": "A_Viper_LipsHi",
+   "color": [
+    0.7098,
+    0.5333,
+    0.4706
+   ],
+   "metallic": 0.0,
+   "roughness": 0.36
+  },
+  {
+   "name": "A_Viper_Mask",
+   "color": [
+    0.1294,
+    0.1686,
+    0.2078
+   ],
+   "metallic": 0.0,
+   "roughness": 0.85
+  },
+  {
+   "name": "A_Viper_Metal",
+   "color": [
+    0.4784,
+    0.5098,
+    0.5412
+   ],
+   "metallic": 0.88,
+   "roughness": 0.32
+  },
+  {
+   "name": "A_Viper_MouthInner",
+   "color": [
+    0.2078,
+    0.0706,
+    0.0706
+   ],
+   "metallic": 0.0,
+   "roughness": 0.8
+  },
+  {
+   "name": "A_Viper_Nostril",
+   "color": [
+    0.149,
+    0.0706,
+    0.0588
+   ],
+   "metallic": 0.0,
+   "roughness": 0.82
+  },
+  {
+   "name": "A_Viper_Plate",
+   "color": [
+    0.1686,
+    0.2157,
+    0.2588
+   ],
+   "metallic": 0.22,
+   "roughness": 0.52
+  },
+  {
+   "name": "A_Viper_Scar",
+   "color": [
+    0.8235,
+    0.5882,
+    0.498
+   ],
+   "metallic": 0.0,
+   "roughness": 0.46
+  },
+  {
+   "name": "A_Viper_Scarf",
+   "color": [
+    0.1686,
+    0.2392,
+    0.3098
+   ],
+   "metallic": 0.0,
+   "roughness": 0.9
+  },
+  {
+   "name": "A_Viper_Skin",
+   "color": [
+    0.7255,
+    0.5098,
+    0.3843
+   ],
+   "metallic": 0.0,
+   "roughness": 0.58
+  },
+  {
+   "name": "A_Viper_SkinHi",
+   "color": [
+    0.7686,
+    0.5882,
+    0.4824
+   ],
+   "metallic": 0.0,
+   "roughness": 0.52
+  },
+  {
+   "name": "A_Viper_SkinShade",
+   "color": [
+    0.5961,
+    0.4196,
+    0.3137
+   ],
+   "metallic": 0.0,
+   "roughness": 0.64
+  },
+  {
+   "name": "A_Viper_Sole",
+   "color": [
+    0.0392,
+    0.0431,
+    0.051
+   ],
+   "metallic": 0.0,
+   "roughness": 0.9
+  },
+  {
+   "name": "A_Viper_Stitch",
+   "color": [
+    0.5176,
+    0.5569,
+    0.6
+   ],
+   "metallic": 0.0,
+   "roughness": 0.88
+  },
+  {
+   "name": "A_Viper_Stubble",
+   "color": [
+    0.4157,
+    0.298,
+    0.2275
+   ],
+   "metallic": 0.0,
+   "roughness": 0.86
+  },
+  {
+   "name": "A_Viper_StubbleDark",
+   "color": [
+    0.251,
+    0.1843,
+    0.1451
+   ],
+   "metallic": 0.0,
+   "roughness": 0.88
+  },
+  {
+   "name": "A_Viper_Visor",
+   "color": [
+    0.1098,
+    0.4235,
+    0.5176
+   ],
+   "metallic": 0.82,
+   "roughness": 0.1
+  },
+  {
+   "name": "G_FlashMetal",
+   "color": [
+    0.4824,
+    0.5098,
+    0.5373
+   ],
+   "metallic": 0.55,
+   "roughness": 0.42
+  },
+  {
+   "name": "G_FlashWhite",
+   "color": [
+    0.8118,
+    0.8275,
+    0.8353
+   ],
+   "metallic": 0.1,
+   "roughness": 0.5
+  },
+  {
+   "name": "G_FragOlive",
+   "color": [
+    0.3373,
+    0.3882,
+    0.2471
+   ],
+   "metallic": 0.1,
+   "roughness": 0.62
+  },
+  {
+   "name": "G_FragOliveDark",
+   "color": [
+    0.2157,
+    0.2588,
+    0.1647
+   ],
+   "metallic": 0.1,
+   "roughness": 0.66
+  },
+  {
+   "name": "G_SmokeCyan",
+   "color": [
+    0.1725,
+    0.5922,
+    0.6824
+   ],
+   "metallic": 0.2,
+   "roughness": 0.45
+  },
+  {
+   "name": "W_Bakelite",
+   "color": [
+    0.5569,
+    0.302,
+    0.1412
+   ],
+   "metallic": 0.05,
+   "roughness": 0.46
+  },
+  {
+   "name": "W_Black",
+   "color": [
+    0.1059,
+    0.1176,
+    0.1373
+   ],
+   "metallic": 0.35,
+   "roughness": 0.55
+  },
+  {
+   "name": "W_Blued",
+   "color": [
+    0.1647,
+    0.1882,
+    0.2235
+   ],
+   "metallic": 0.84,
+   "roughness": 0.34
+  },
+  {
+   "name": "W_Brass",
+   "color": [
+    0.7647,
+    0.6157,
+    0.2784
+   ],
+   "metallic": 0.9,
+   "roughness": 0.32
+  },
+  {
+   "name": "W_Copper",
+   "color": [
+    0.6667,
+    0.4157,
+    0.251
+   ],
+   "metallic": 0.86,
+   "roughness": 0.36
+  },
+  {
+   "name": "W_DarkSteel",
+   "color": [
+    0.298,
+    0.3255,
+    0.3608
+   ],
+   "metallic": 0.88,
+   "roughness": 0.36
+  },
+  {
+   "name": "W_FlashBody",
+   "color": [
+    0.4863,
+    0.5137,
+    0.5412
+   ],
+   "metallic": 0.42,
+   "roughness": 0.46
+  },
+  {
+   "name": "W_Glass",
+   "color": [
+    0.1216,
+    0.302,
+    0.3882
+   ],
+   "metallic": 0.68,
+   "roughness": 0.08
+  },
+  {
+   "name": "W_GreenBody",
+   "color": [
+    0.3686,
+    0.4235,
+    0.2627
+   ],
+   "metallic": 0.12,
+   "roughness": 0.6
+  },
+  {
+   "name": "W_GripTape",
+   "color": [
+    0.1137,
+    0.1255,
+    0.1412
+   ],
+   "metallic": 0.0,
+   "roughness": 0.95
+  },
+  {
+   "name": "W_Lens",
+   "color": [
+    0.4353,
+    0.6902,
+    0.8118
+   ],
+   "metallic": 0.8,
+   "roughness": 0.07
+  },
+  {
+   "name": "W_Olive",
+   "color": [
+    0.3882,
+    0.4431,
+    0.2941
+   ],
+   "metallic": 0.06,
+   "roughness": 0.64
+  },
+  {
+   "name": "W_OliveDark",
+   "color": [
+    0.2627,
+    0.3098,
+    0.2078
+   ],
+   "metallic": 0.06,
+   "roughness": 0.66
+  },
+  {
+   "name": "W_Orange",
+   "color": [
+    0.8706,
+    0.4863,
+    0.1843
+   ],
+   "metallic": 0.05,
+   "roughness": 0.5
+  },
+  {
+   "name": "W_Polymer",
+   "color": [
+    0.1569,
+    0.1725,
+    0.2
+   ],
+   "metallic": 0.03,
+   "roughness": 0.74
+  },
+  {
+   "name": "W_PolymerGrey",
+   "color": [
+    0.2706,
+    0.298,
+    0.3333
+   ],
+   "metallic": 0.04,
+   "roughness": 0.7
+  },
+  {
+   "name": "W_Red",
+   "color": [
+    0.6588,
+    0.1961,
+    0.1961
+   ],
+   "metallic": 0.05,
+   "roughness": 0.5
+  },
+  {
+   "name": "W_Rubber",
+   "color": [
+    0.0745,
+    0.0824,
+    0.0941
+   ],
+   "metallic": 0.0,
+   "roughness": 0.88
+  },
+  {
+   "name": "W_SmokeBody",
+   "color": [
+    0.5412,
+    0.5686,
+    0.5843
+   ],
+   "metallic": 0.35,
+   "roughness": 0.52
+  },
+  {
+   "name": "W_Steel",
+   "color": [
+    0.6039,
+    0.6353,
+    0.6667
+   ],
+   "metallic": 0.9,
+   "roughness": 0.28
+  },
+  {
+   "name": "W_Tan",
+   "color": [
+    0.7176,
+    0.6275,
+    0.4745
+   ],
+   "metallic": 0.04,
+   "roughness": 0.68
+  },
+  {
+   "name": "W_TanDark",
+   "color": [
+    0.5451,
+    0.4706,
+    0.3255
+   ],
+   "metallic": 0.05,
+   "roughness": 0.7
+  },
+  {
+   "name": "W_White",
+   "color": [
+    0.8431,
+    0.8549,
+    0.8667
+   ],
+   "metallic": 0.05,
+   "roughness": 0.55
+  },
+  {
+   "name": "W_Wood",
+   "color": [
+    0.5569,
+    0.3529,
+    0.1725
+   ],
+   "metallic": 0.0,
+   "roughness": 0.55
+  },
+  {
+   "name": "W_WoodDark",
+   "color": [
+    0.3608,
+    0.2196,
+    0.1137
+   ],
+   "metallic": 0.0,
+   "roughness": 0.6
+  },
+  {
+   "name": "W_Yellow",
+   "color": [
+    0.8627,
+    0.7137,
+    0.2392
+   ],
+   "metallic": 0.1,
+   "roughness": 0.5
+  }
+ ]
+}

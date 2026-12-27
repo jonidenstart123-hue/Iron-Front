@@ -1,0 +1,233 @@
+# IronFront ModelForge material library
+newmtl A_Ranger_Cloth2
+Kd 0.2745 0.3176 0.2157
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 38.8
+d 1.0
+illum 2
+
+newmtl A_Ranger_ClothHi
+Kd 0.4431 0.4902 0.3725
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 56.4
+d 1.0
+illum 2
+
+newmtl A_Ranger_Gear
+Kd 0.1647 0.1843 0.1451
+Ka 0.08 0.08 0.08
+Ks 0.182 0.182 0.182
+Ns 65.2
+d 1.0
+illum 2
+
+newmtl A_Ranger_Metal
+Kd 0.4784 0.5098 0.5412
+Ka 0.08 0.08 0.08
+Ks 0.722 0.722 0.722
+Ns 157.6
+d 1.0
+illum 2
+
+newmtl A_Ranger_Armor
+Kd 0.2431 0.2902 0.2078
+Ka 0.08 0.08 0.08
+Ks 0.228 0.228 0.228
+Ns 91.6
+d 1.0
+illum 2
+
+newmtl A_Ranger_Plate
+Kd 0.2902 0.3412 0.2431
+Ka 0.08 0.08 0.08
+Ks 0.293 0.293 0.293
+Ns 113.6
+d 1.0
+illum 2
+
+newmtl A_Ranger_Accent
+Kd 0.7882 0.7059 0.3451
+Ka 0.08 0.08 0.08
+Ks 0.247 0.247 0.247
+Ns 118.0
+d 1.0
+illum 2
+
+newmtl A_Ranger_DarkMetal
+Kd 0.1647 0.1843 0.2039
+Ka 0.08 0.08 0.08
+Ks 0.683 0.683 0.683
+Ns 144.4
+d 1.0
+illum 2
+
+newmtl A_Ranger_Boot
+Kd 0.0667 0.0745 0.0863
+Ka 0.08 0.08 0.08
+Ks 0.202 0.202 0.202
+Ns 78.4
+d 1.0
+illum 2
+
+newmtl A_Ranger_Sole
+Kd 0.0392 0.0431 0.0510
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 30.0
+d 1.0
+illum 2
+
+newmtl A_Ranger_GearHi
+Kd 0.2980 0.3137 0.2824
+Ka 0.08 0.08 0.08
+Ks 0.176 0.176 0.176
+Ns 74.0
+d 1.0
+illum 2
+
+newmtl A_Ranger_Cloth
+Kd 0.3608 0.4157 0.2784
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 47.6
+d 1.0
+illum 2
+
+newmtl A_Ranger_Glove
+Kd 0.0863 0.0980 0.1137
+Ka 0.08 0.08 0.08
+Ks 0.182 0.182 0.182
+Ns 69.6
+d 1.0
+illum 2
+
+newmtl A_Ranger_Stitch
+Kd 0.6275 0.6627 0.5804
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 34.4
+d 1.0
+illum 2
+
+newmtl A_Ranger_Skin
+Kd 0.6902 0.4784 0.3373
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 100.4
+d 1.0
+illum 2
+
+newmtl A_Ranger_SkinShade
+Kd 0.5647 0.3922 0.2784
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 87.2
+d 1.0
+illum 2
+
+newmtl A_Ranger_Nostril
+Kd 0.1490 0.0706 0.0588
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 47.6
+d 1.0
+illum 2
+
+newmtl A_Ranger_SkinHi
+Kd 0.7412 0.5608 0.4431
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 113.6
+d 1.0
+illum 2
+
+newmtl A_Ranger_EyeWhite
+Kd 0.9098 0.8863 0.8471
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 151.0
+d 1.0
+illum 2
+
+newmtl A_Ranger_EyeIris
+Kd 0.4157 0.2902 0.1490
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 166.4
+d 1.0
+illum 2
+
+newmtl A_Ranger_EyePupil
+Kd 0.0275 0.0235 0.0235
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 184.0
+d 1.0
+illum 2
+
+newmtl A_Ranger_EyeGlint
+Kd 0.9725 0.9569 0.9176
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 210.4
+d 1.0
+illum 2
+
+newmtl A_Ranger_Hair
+Kd 0.2275 0.1647 0.1098
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 52.0
+d 1.0
+illum 2
+
+newmtl A_Ranger_Lips
+Kd 0.5765 0.3412 0.2667
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 118.0
+d 1.0
+illum 2
+
+newmtl A_Ranger_LipsHi
+Kd 0.6941 0.5216 0.4549
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 148.8
+d 1.0
+illum 2
+
+newmtl A_Ranger_MouthInner
+Kd 0.2078 0.0706 0.0706
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 52.0
+d 1.0
+illum 2
+
+newmtl A_Ranger_Stubble
+Kd 0.4588 0.3216 0.2235
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 38.8
+d 1.0
+illum 2
+
+newmtl A_Ranger_Scar
+Kd 0.8078 0.5765 0.4784
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 126.8
+d 1.0
+illum 2
+
+newmtl A_Ranger_Hat
+Kd 0.3098 0.3608 0.2392
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 43.2
+d 1.0
+illum 2
+

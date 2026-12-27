@@ -1,0 +1,2266 @@
+{
+  "generator": "IronFront ModelForge audio_synth.py (pure Python procedural synthesis)",
+  "license_note": "All clips are original procedural synthesis; no third-party or copied game audio.",
+  "sample_rate_sfx": 22050,
+  "sample_rate_ambience": 16000,
+  "count": 169,
+  "total_seconds": 194.69,
+  "total_bytes": 7625040,
+  "library": {
+    "uiClick": "Assets/_Project/Audio/Generated/UI/ui_click.wav",
+    "uiOpen": "Assets/_Project/Audio/Generated/UI/ui_open.wav",
+    "uiSelect": "Assets/_Project/Audio/Generated/UI/ui_select.wav",
+    "victory": "Assets/_Project/Audio/Generated/Stingers/victory.wav",
+    "defeat": "Assets/_Project/Audio/Generated/Stingers/defeat.wav",
+    "hitMarker": "Assets/_Project/Audio/Generated/Stingers/hitmarker.wav",
+    "headshot": "Assets/_Project/Audio/Generated/Stingers/headshot.wav",
+    "bodyHit": "Assets/_Project/Audio/Generated/Stingers/body_hit.wav",
+    "armorHit": "Assets/_Project/Audio/Generated/Stingers/armor_hit.wav",
+    "bombPlant": "Assets/_Project/Audio/Generated/Bomb/bomb_plant.wav",
+    "bombDefuse": "Assets/_Project/Audio/Generated/Bomb/bomb_defuse.wav",
+    "bombTick": "Assets/_Project/Audio/Generated/Bomb/bomb_tick.wav",
+    "bombExplosion": "Assets/_Project/Audio/Generated/Bomb/bomb_explosion.wav",
+    "grenadeThrow": "Assets/_Project/Audio/Generated/Grenades/grenade_throw.wav",
+    "grenadeExplode": "Assets/_Project/Audio/Generated/Grenades/grenade_explode.wav",
+    "smokeStart": "Assets/_Project/Audio/Generated/Grenades/smoke_start.wav",
+    "flashBang": "Assets/_Project/Audio/Generated/Grenades/flash_bang.wav",
+    "menuMusic": "Assets/_Project/Audio/Generated/Music/menu_music.wav",
+    "matchMusic": "Assets/_Project/Audio/Generated/Music/match_music.wav"
+  },
+  "ambience": [
+    {
+      "theme": "desert_wind",
+      "map": "DustTown",
+      "path": "Assets/_Project/Audio/Generated/Ambience/amb_desert_wind.wav"
+    },
+    {
+      "theme": "terminal_hall",
+      "map": "Terminal",
+      "path": "Assets/_Project/Audio/Generated/Ambience/amb_terminal_hall.wav"
+    },
+    {
+      "theme": "factory_hum",
+      "map": "Factory",
+      "path": "Assets/_Project/Audio/Generated/Ambience/amb_factory_hum.wav"
+    },
+    {
+      "theme": "city_air",
+      "map": "Downtown",
+      "path": "Assets/_Project/Audio/Generated/Ambience/amb_city_air.wav"
+    },
+    {
+      "theme": "snow_wind",
+      "map": "Snowbase",
+      "path": "Assets/_Project/Audio/Generated/Ambience/amb_snow_wind.wav"
+    },
+    {
+      "theme": "port_waves",
+      "map": "Port",
+      "path": "Assets/_Project/Audio/Generated/Ambience/amb_port_waves.wav"
+    },
+    {
+      "theme": "mansion_garden",
+      "map": "Mansion",
+      "path": "Assets/_Project/Audio/Generated/Ambience/amb_mansion_garden.wav"
+    },
+    {
+      "theme": "metro_rumble",
+      "map": "Metro",
+      "path": "Assets/_Project/Audio/Generated/Ambience/amb_metro_rumble.wav"
+    }
+  ],
+  "weapons": [
+    {
+      "id": "AKR",
+      "class": "AssaultRifle",
+      "fire": "Assets/_Project/Audio/Generated/Weapons/AKR_fire.wav",
+      "reload": "Assets/_Project/Audio/Generated/Weapons/AKR_reload.wav",
+      "empty": "Assets/_Project/Audio/Generated/Weapons/AKR_empty.wav",
+      "equip": "Assets/_Project/Audio/Generated/Weapons/AKR_equip.wav"
+    },
+    {
+      "id": "M4",
+      "class": "AssaultRifle",
+      "fire": "Assets/_Project/Audio/Generated/Weapons/M4_fire.wav",
+      "reload": "Assets/_Project/Audio/Generated/Weapons/M4_reload.wav",
+      "empty": "Assets/_Project/Audio/Generated/Weapons/M4_empty.wav",
+      "equip": "Assets/_Project/Audio/Generated/Weapons/M4_equip.wav"
+    },
+    {
+      "id": "M4A1",
+      "class": "AssaultRifle",
+      "fire": "Assets/_Project/Audio/Generated/Weapons/M4A1_fire.wav",
+      "reload": "Assets/_Project/Audio/Generated/Weapons/M4A1_reload.wav",
+      "empty": "Assets/_Project/Audio/Generated/Weapons/M4A1_empty.wav",
+      "equip": "Assets/_Project/Audio/Generated/Weapons/M4A1_equip.wav"
+    },
+    {
+      "id": "FAMAS",
+      "class": "AssaultRifle",
+      "fire": "Assets/_Project/Audio/Generated/Weapons/FAMAS_fire.wav",
+      "reload": "Assets/_Project/Audio/Generated/Weapons/FAMAS_reload.wav",
+      "empty": "Assets/_Project/Audio/Generated/Weapons/FAMAS_empty.wav",
+      "equip": "Assets/_Project/Audio/Generated/Weapons/FAMAS_equip.wav"
+    },
+    {
+      "id": "DesertEagle",
+      "class": "Pistol",
+      "fire": "Assets/_Project/Audio/Generated/Weapons/DesertEagle_fire.wav",
+      "reload": "Assets/_Project/Audio/Generated/Weapons/DesertEagle_reload.wav",
+      "empty": "Assets/_Project/Audio/Generated/Weapons/DesertEagle_empty.wav",
+      "equip": "Assets/_Project/Audio/Generated/Weapons/DesertEagle_equip.wav"
+    },
+    {
+      "id": "USP",
+      "class": "Pistol",
+      "fire": "Assets/_Project/Audio/Generated/Weapons/USP_fire.wav",
+      "reload": "Assets/_Project/Audio/Generated/Weapons/USP_reload.wav",
+      "empty": "Assets/_Project/Audio/Generated/Weapons/USP_empty.wav",
+      "equip": "Assets/_Project/Audio/Generated/Weapons/USP_equip.wav"
+    },
+    {
+      "id": "G22",
+      "class": "Pistol",
+      "fire": "Assets/_Project/Audio/Generated/Weapons/G22_fire.wav",
+      "reload": "Assets/_Project/Audio/Generated/Weapons/G22_reload.wav",
+      "empty": "Assets/_Project/Audio/Generated/Weapons/G22_empty.wav",
+      "equip": "Assets/_Project/Audio/Generated/Weapons/G22_equip.wav"
+    },
+    {
+      "id": "P350",
+      "class": "Pistol",
+      "fire": "Assets/_Project/Audio/Generated/Weapons/P350_fire.wav",
+      "reload": "Assets/_Project/Audio/Generated/Weapons/P350_reload.wav",
+      "empty": "Assets/_Project/Audio/Generated/Weapons/P350_empty.wav",
+      "equip": "Assets/_Project/Audio/Generated/Weapons/P350_equip.wav"
+    },
+    {
+      "id": "UMP45",
+      "class": "SMG",
+      "fire": "Assets/_Project/Audio/Generated/Weapons/UMP45_fire.wav",
+      "reload": "Assets/_Project/Audio/Generated/Weapons/UMP45_reload.wav",
+      "empty": "Assets/_Project/Audio/Generated/Weapons/UMP45_empty.wav",
+      "equip": "Assets/_Project/Audio/Generated/Weapons/UMP45_equip.wav"
+    },
+    {
+      "id": "MP5",
+      "class": "SMG",
+      "fire": "Assets/_Project/Audio/Generated/Weapons/MP5_fire.wav",
+      "reload": "Assets/_Project/Audio/Generated/Weapons/MP5_reload.wav",
+      "empty": "Assets/_Project/Audio/Generated/Weapons/MP5_empty.wav",
+      "equip": "Assets/_Project/Audio/Generated/Weapons/MP5_equip.wav"
+    },
+    {
+      "id": "MP7",
+      "class": "SMG",
+      "fire": "Assets/_Project/Audio/Generated/Weapons/MP7_fire.wav",
+      "reload": "Assets/_Project/Audio/Generated/Weapons/MP7_reload.wav",
+      "empty": "Assets/_Project/Audio/Generated/Weapons/MP7_empty.wav",
+      "equip": "Assets/_Project/Audio/Generated/Weapons/MP7_equip.wav"
+    },
+    {
+      "id": "P90",
+      "class": "SMG",
+      "fire": "Assets/_Project/Audio/Generated/Weapons/P90_fire.wav",
+      "reload": "Assets/_Project/Audio/Generated/Weapons/P90_reload.wav",
+      "empty": "Assets/_Project/Audio/Generated/Weapons/P90_empty.wav",
+      "equip": "Assets/_Project/Audio/Generated/Weapons/P90_equip.wav"
+    },
+    {
+      "id": "AWM",
+      "class": "Sniper",
+      "fire": "Assets/_Project/Audio/Generated/Weapons/AWM_fire.wav",
+      "reload": "Assets/_Project/Audio/Generated/Weapons/AWM_reload.wav",
+      "empty": "Assets/_Project/Audio/Generated/Weapons/AWM_empty.wav",
+      "equip": "Assets/_Project/Audio/Generated/Weapons/AWM_equip.wav"
+    },
+    {
+      "id": "M40",
+      "class": "Sniper",
+      "fire": "Assets/_Project/Audio/Generated/Weapons/M40_fire.wav",
+      "reload": "Assets/_Project/Audio/Generated/Weapons/M40_reload.wav",
+      "empty": "Assets/_Project/Audio/Generated/Weapons/M40_empty.wav",
+      "equip": "Assets/_Project/Audio/Generated/Weapons/M40_equip.wav"
+    },
+    {
+      "id": "M110",
+      "class": "Sniper",
+      "fire": "Assets/_Project/Audio/Generated/Weapons/M110_fire.wav",
+      "reload": "Assets/_Project/Audio/Generated/Weapons/M110_reload.wav",
+      "empty": "Assets/_Project/Audio/Generated/Weapons/M110_empty.wav",
+      "equip": "Assets/_Project/Audio/Generated/Weapons/M110_equip.wav"
+    },
+    {
+      "id": "Karambit",
+      "class": "Knife",
+      "fire": "Assets/_Project/Audio/Generated/Weapons/Karambit_fire.wav",
+      "reload": "Assets/_Project/Audio/Generated/Weapons/Karambit_reload.wav",
+      "empty": "Assets/_Project/Audio/Generated/Weapons/Karambit_empty.wav",
+      "equip": "Assets/_Project/Audio/Generated/Weapons/Karambit_equip.wav"
+    },
+    {
+      "id": "Butterfly",
+      "class": "Knife",
+      "fire": "Assets/_Project/Audio/Generated/Weapons/Butterfly_fire.wav",
+      "reload": "Assets/_Project/Audio/Generated/Weapons/Butterfly_reload.wav",
+      "empty": "Assets/_Project/Audio/Generated/Weapons/Butterfly_empty.wav",
+      "equip": "Assets/_Project/Audio/Generated/Weapons/Butterfly_equip.wav"
+    },
+    {
+      "id": "M9",
+      "class": "Knife",
+      "fire": "Assets/_Project/Audio/Generated/Weapons/M9_fire.wav",
+      "reload": "Assets/_Project/Audio/Generated/Weapons/M9_reload.wav",
+      "empty": "Assets/_Project/Audio/Generated/Weapons/M9_empty.wav",
+      "equip": "Assets/_Project/Audio/Generated/Weapons/M9_equip.wav"
+    },
+    {
+      "id": "Kunai",
+      "class": "Knife",
+      "fire": "Assets/_Project/Audio/Generated/Weapons/Kunai_fire.wav",
+      "reload": "Assets/_Project/Audio/Generated/Weapons/Kunai_reload.wav",
+      "empty": "Assets/_Project/Audio/Generated/Weapons/Kunai_empty.wav",
+      "equip": "Assets/_Project/Audio/Generated/Weapons/Kunai_equip.wav"
+    },
+    {
+      "id": "FragGrenade",
+      "class": "Grenade",
+      "fire": "Assets/_Project/Audio/Generated/Weapons/FragGrenade_fire.wav",
+      "reload": "Assets/_Project/Audio/Generated/Weapons/FragGrenade_reload.wav",
+      "empty": "Assets/_Project/Audio/Generated/Weapons/FragGrenade_empty.wav",
+      "equip": "Assets/_Project/Audio/Generated/Weapons/FragGrenade_equip.wav"
+    },
+    {
+      "id": "SmokeGrenade",
+      "class": "Grenade",
+      "fire": "Assets/_Project/Audio/Generated/Weapons/SmokeGrenade_fire.wav",
+      "reload": "Assets/_Project/Audio/Generated/Weapons/SmokeGrenade_reload.wav",
+      "empty": "Assets/_Project/Audio/Generated/Weapons/SmokeGrenade_empty.wav",
+      "equip": "Assets/_Project/Audio/Generated/Weapons/SmokeGrenade_equip.wav"
+    },
+    {
+      "id": "FlashGrenade",
+      "class": "Grenade",
+      "fire": "Assets/_Project/Audio/Generated/Weapons/FlashGrenade_fire.wav",
+      "reload": "Assets/_Project/Audio/Generated/Weapons/FlashGrenade_reload.wav",
+      "empty": "Assets/_Project/Audio/Generated/Weapons/FlashGrenade_empty.wav",
+      "equip": "Assets/_Project/Audio/Generated/Weapons/FlashGrenade_equip.wav"
+    }
+  ],
+  "surfaces": [
+    {
+      "surface": "Concrete",
+      "walk": [
+        "Assets/_Project/Audio/Generated/Surface/Concrete_walk_1.wav",
+        "Assets/_Project/Audio/Generated/Surface/Concrete_walk_2.wav"
+      ],
+      "run": [
+        "Assets/_Project/Audio/Generated/Surface/Concrete_run_1.wav",
+        "Assets/_Project/Audio/Generated/Surface/Concrete_run_2.wav"
+      ],
+      "jump": [
+        "Assets/_Project/Audio/Generated/Surface/Concrete_jump.wav"
+      ],
+      "land": [
+        "Assets/_Project/Audio/Generated/Surface/Concrete_land.wav"
+      ]
+    },
+    {
+      "surface": "Metal",
+      "walk": [
+        "Assets/_Project/Audio/Generated/Surface/Metal_walk_1.wav",
+        "Assets/_Project/Audio/Generated/Surface/Metal_walk_2.wav"
+      ],
+      "run": [
+        "Assets/_Project/Audio/Generated/Surface/Metal_run_1.wav",
+        "Assets/_Project/Audio/Generated/Surface/Metal_run_2.wav"
+      ],
+      "jump": [
+        "Assets/_Project/Audio/Generated/Surface/Metal_jump.wav"
+      ],
+      "land": [
+        "Assets/_Project/Audio/Generated/Surface/Metal_land.wav"
+      ]
+    },
+    {
+      "surface": "Wood",
+      "walk": [
+        "Assets/_Project/Audio/Generated/Surface/Wood_walk_1.wav",
+        "Assets/_Project/Audio/Generated/Surface/Wood_walk_2.wav"
+      ],
+      "run": [
+        "Assets/_Project/Audio/Generated/Surface/Wood_run_1.wav",
+        "Assets/_Project/Audio/Generated/Surface/Wood_run_2.wav"
+      ],
+      "jump": [
+        "Assets/_Project/Audio/Generated/Surface/Wood_jump.wav"
+      ],
+      "land": [
+        "Assets/_Project/Audio/Generated/Surface/Wood_land.wav"
+      ]
+    },
+    {
+      "surface": "Sand",
+      "walk": [
+        "Assets/_Project/Audio/Generated/Surface/Sand_walk_1.wav",
+        "Assets/_Project/Audio/Generated/Surface/Sand_walk_2.wav"
+      ],
+      "run": [
+        "Assets/_Project/Audio/Generated/Surface/Sand_run_1.wav",
+        "Assets/_Project/Audio/Generated/Surface/Sand_run_2.wav"
+      ],
+      "jump": [
+        "Assets/_Project/Audio/Generated/Surface/Sand_jump.wav"
+      ],
+      "land": [
+        "Assets/_Project/Audio/Generated/Surface/Sand_land.wav"
+      ]
+    },
+    {
+      "surface": "Snow",
+      "walk": [
+        "Assets/_Project/Audio/Generated/Surface/Snow_walk_1.wav",
+        "Assets/_Project/Audio/Generated/Surface/Snow_walk_2.wav"
+      ],
+      "run": [
+        "Assets/_Project/Audio/Generated/Surface/Snow_run_1.wav",
+        "Assets/_Project/Audio/Generated/Surface/Snow_run_2.wav"
+      ],
+      "jump": [
+        "Assets/_Project/Audio/Generated/Surface/Snow_jump.wav"
+      ],
+      "land": [
+        "Assets/_Project/Audio/Generated/Surface/Snow_land.wav"
+      ]
+    },
+    {
+      "surface": "Dirt",
+      "walk": [
+        "Assets/_Project/Audio/Generated/Surface/Dirt_walk_1.wav",
+        "Assets/_Project/Audio/Generated/Surface/Dirt_walk_2.wav"
+      ],
+      "run": [
+        "Assets/_Project/Audio/Generated/Surface/Dirt_run_1.wav",
+        "Assets/_Project/Audio/Generated/Surface/Dirt_run_2.wav"
+      ],
+      "jump": [
+        "Assets/_Project/Audio/Generated/Surface/Dirt_jump.wav"
+      ],
+      "land": [
+        "Assets/_Project/Audio/Generated/Surface/Dirt_land.wav"
+      ]
+    },
+    {
+      "surface": "Water",
+      "walk": [
+        "Assets/_Project/Audio/Generated/Surface/Water_walk_1.wav",
+        "Assets/_Project/Audio/Generated/Surface/Water_walk_2.wav"
+      ],
+      "run": [
+        "Assets/_Project/Audio/Generated/Surface/Water_run_1.wav",
+        "Assets/_Project/Audio/Generated/Surface/Water_run_2.wav"
+      ],
+      "jump": [
+        "Assets/_Project/Audio/Generated/Surface/Water_jump.wav"
+      ],
+      "land": [
+        "Assets/_Project/Audio/Generated/Surface/Water_land.wav"
+      ]
+    },
+    {
+      "surface": "Glass",
+      "walk": [
+        "Assets/_Project/Audio/Generated/Surface/Glass_walk_1.wav",
+        "Assets/_Project/Audio/Generated/Surface/Glass_walk_2.wav"
+      ],
+      "run": [
+        "Assets/_Project/Audio/Generated/Surface/Glass_run_1.wav",
+        "Assets/_Project/Audio/Generated/Surface/Glass_run_2.wav"
+      ],
+      "jump": [
+        "Assets/_Project/Audio/Generated/Surface/Glass_jump.wav"
+      ],
+      "land": [
+        "Assets/_Project/Audio/Generated/Surface/Glass_land.wav"
+      ]
+    },
+    {
+      "surface": "Default",
+      "walk": [
+        "Assets/_Project/Audio/Generated/Surface/Default_walk_1.wav",
+        "Assets/_Project/Audio/Generated/Surface/Default_walk_2.wav"
+      ],
+      "run": [
+        "Assets/_Project/Audio/Generated/Surface/Default_run_1.wav",
+        "Assets/_Project/Audio/Generated/Surface/Default_run_2.wav"
+      ],
+      "jump": [
+        "Assets/_Project/Audio/Generated/Surface/Default_jump.wav"
+      ],
+      "land": [
+        "Assets/_Project/Audio/Generated/Surface/Default_land.wav"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "key": "uiClick",
+      "path": "Assets/_Project/Audio/Generated/UI/ui_click.wav",
+      "category": "UI",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.07,
+      "peak": 0.7,
+      "rms": 0.1136,
+      "bytes": 3132
+    },
+    {
+      "key": "uiOpen",
+      "path": "Assets/_Project/Audio/Generated/UI/ui_open.wav",
+      "category": "UI",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.24,
+      "peak": 0.7,
+      "rms": 0.2549,
+      "bytes": 10628
+    },
+    {
+      "key": "uiSelect",
+      "path": "Assets/_Project/Audio/Generated/UI/ui_select.wav",
+      "category": "UI",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.16,
+      "peak": 0.72,
+      "rms": 0.1341,
+      "bytes": 7100
+    },
+    {
+      "key": "victory",
+      "path": "Assets/_Project/Audio/Generated/Stingers/victory.wav",
+      "category": "Stingers",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 2.7,
+      "peak": 0.88,
+      "rms": 0.3136,
+      "bytes": 119114
+    },
+    {
+      "key": "defeat",
+      "path": "Assets/_Project/Audio/Generated/Stingers/defeat.wav",
+      "category": "Stingers",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 2.92,
+      "peak": 0.86,
+      "rms": 0.329,
+      "bytes": 128816
+    },
+    {
+      "key": "hitMarker",
+      "path": "Assets/_Project/Audio/Generated/Stingers/hitmarker.wav",
+      "category": "Stingers",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.09,
+      "peak": 0.78,
+      "rms": 0.1393,
+      "bytes": 4012
+    },
+    {
+      "key": "headshot",
+      "path": "Assets/_Project/Audio/Generated/Stingers/headshot.wav",
+      "category": "Stingers",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.2,
+      "peak": 0.82,
+      "rms": 0.1199,
+      "bytes": 8864
+    },
+    {
+      "key": "bodyHit",
+      "path": "Assets/_Project/Audio/Generated/Stingers/body_hit.wav",
+      "category": "Stingers",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.15,
+      "peak": 0.82,
+      "rms": 0.2272,
+      "bytes": 6660
+    },
+    {
+      "key": "armorHit",
+      "path": "Assets/_Project/Audio/Generated/Stingers/armor_hit.wav",
+      "category": "Stingers",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.24,
+      "peak": 0.8,
+      "rms": 0.0782,
+      "bytes": 10628
+    },
+    {
+      "key": "bombPlant",
+      "path": "Assets/_Project/Audio/Generated/Bomb/bomb_plant.wav",
+      "category": "Bomb",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.95,
+      "peak": 0.8,
+      "rms": 0.2173,
+      "bytes": 41940
+    },
+    {
+      "key": "bombDefuse",
+      "path": "Assets/_Project/Audio/Generated/Bomb/bomb_defuse.wav",
+      "category": "Bomb",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 1.0,
+      "peak": 0.75,
+      "rms": 0.3751,
+      "bytes": 44144
+    },
+    {
+      "key": "bombTick",
+      "path": "Assets/_Project/Audio/Generated/Bomb/bomb_tick.wav",
+      "category": "Bomb",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.085,
+      "peak": 0.72,
+      "rms": 0.1979,
+      "bytes": 3792
+    },
+    {
+      "key": "bombExplosion",
+      "path": "Assets/_Project/Audio/Generated/Bomb/bomb_explosion.wav",
+      "category": "Bomb",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 1.9,
+      "peak": 0.94,
+      "rms": 0.2782,
+      "bytes": 83834
+    },
+    {
+      "key": "grenadeThrow",
+      "path": "Assets/_Project/Audio/Generated/Grenades/grenade_throw.wav",
+      "category": "Grenades",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.28,
+      "peak": 0.7,
+      "rms": 0.1805,
+      "bytes": 12392
+    },
+    {
+      "key": "grenadeExplode",
+      "path": "Assets/_Project/Audio/Generated/Grenades/grenade_explode.wav",
+      "category": "Grenades",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 1.7,
+      "peak": 0.94,
+      "rms": 0.2927,
+      "bytes": 75014
+    },
+    {
+      "key": "smokeStart",
+      "path": "Assets/_Project/Audio/Generated/Grenades/smoke_start.wav",
+      "category": "Grenades",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 1.5,
+      "peak": 0.72,
+      "rms": 0.0856,
+      "bytes": 66194
+    },
+    {
+      "key": "flashBang",
+      "path": "Assets/_Project/Audio/Generated/Grenades/flash_bang.wav",
+      "category": "Grenades",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 1.8,
+      "peak": 0.9,
+      "rms": 0.281,
+      "bytes": 79424
+    },
+    {
+      "key": "menuMusic",
+      "path": "Assets/_Project/Audio/Generated/Music/menu_music.wav",
+      "category": "Music",
+      "loop": true,
+      "rate": 22050,
+      "seconds": 24.0,
+      "peak": 0.84,
+      "rms": 0.2221,
+      "bytes": 1058444
+    },
+    {
+      "key": "matchMusic",
+      "path": "Assets/_Project/Audio/Generated/Music/match_music.wav",
+      "category": "Music",
+      "loop": true,
+      "rate": 22050,
+      "seconds": 20.0,
+      "peak": 0.82,
+      "rms": 0.2495,
+      "bytes": 882044
+    },
+    {
+      "key": "ambience.DustTown",
+      "path": "Assets/_Project/Audio/Generated/Ambience/amb_desert_wind.wav",
+      "category": "Ambience",
+      "loop": true,
+      "rate": 16000,
+      "seconds": 10.0,
+      "peak": 0.55,
+      "rms": 0.1204,
+      "bytes": 320044
+    },
+    {
+      "key": "ambience.Terminal",
+      "path": "Assets/_Project/Audio/Generated/Ambience/amb_terminal_hall.wav",
+      "category": "Ambience",
+      "loop": true,
+      "rate": 16000,
+      "seconds": 10.0,
+      "peak": 0.45,
+      "rms": 0.1142,
+      "bytes": 320044
+    },
+    {
+      "key": "ambience.Factory",
+      "path": "Assets/_Project/Audio/Generated/Ambience/amb_factory_hum.wav",
+      "category": "Ambience",
+      "loop": true,
+      "rate": 16000,
+      "seconds": 10.0,
+      "peak": 0.4674,
+      "rms": 0.1292,
+      "bytes": 320044
+    },
+    {
+      "key": "ambience.Downtown",
+      "path": "Assets/_Project/Audio/Generated/Ambience/amb_city_air.wav",
+      "category": "Ambience",
+      "loop": true,
+      "rate": 16000,
+      "seconds": 10.0,
+      "peak": 0.45,
+      "rms": 0.092,
+      "bytes": 320044
+    },
+    {
+      "key": "ambience.Snowbase",
+      "path": "Assets/_Project/Audio/Generated/Ambience/amb_snow_wind.wav",
+      "category": "Ambience",
+      "loop": true,
+      "rate": 16000,
+      "seconds": 10.0,
+      "peak": 0.55,
+      "rms": 0.1256,
+      "bytes": 320044
+    },
+    {
+      "key": "ambience.Port",
+      "path": "Assets/_Project/Audio/Generated/Ambience/amb_port_waves.wav",
+      "category": "Ambience",
+      "loop": true,
+      "rate": 16000,
+      "seconds": 10.0,
+      "peak": 0.52,
+      "rms": 0.1276,
+      "bytes": 320044
+    },
+    {
+      "key": "ambience.Mansion",
+      "path": "Assets/_Project/Audio/Generated/Ambience/amb_mansion_garden.wav",
+      "category": "Ambience",
+      "loop": true,
+      "rate": 16000,
+      "seconds": 10.0,
+      "peak": 0.46,
+      "rms": 0.0693,
+      "bytes": 320044
+    },
+    {
+      "key": "ambience.Metro",
+      "path": "Assets/_Project/Audio/Generated/Ambience/amb_metro_rumble.wav",
+      "category": "Ambience",
+      "loop": true,
+      "rate": 16000,
+      "seconds": 10.0,
+      "peak": 0.5,
+      "rms": 0.1264,
+      "bytes": 320044
+    },
+    {
+      "key": "weapon.AKR.fire",
+      "path": "Assets/_Project/Audio/Generated/Weapons/AKR_fire.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.48,
+      "peak": 0.92,
+      "rms": 0.2422,
+      "bytes": 21212
+    },
+    {
+      "key": "weapon.AKR.reload",
+      "path": "Assets/_Project/Audio/Generated/Weapons/AKR_reload.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 1.25,
+      "peak": 0.8,
+      "rms": 0.0677,
+      "bytes": 55168
+    },
+    {
+      "key": "weapon.AKR.empty",
+      "path": "Assets/_Project/Audio/Generated/Weapons/AKR_empty.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.12,
+      "peak": 0.5882,
+      "rms": 0.0629,
+      "bytes": 5336
+    },
+    {
+      "key": "weapon.AKR.equip",
+      "path": "Assets/_Project/Audio/Generated/Weapons/AKR_equip.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.34,
+      "peak": 0.8,
+      "rms": 0.0442,
+      "bytes": 15038
+    },
+    {
+      "key": "weapon.M4.fire",
+      "path": "Assets/_Project/Audio/Generated/Weapons/M4_fire.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.4,
+      "peak": 0.92,
+      "rms": 0.2339,
+      "bytes": 17684
+    },
+    {
+      "key": "weapon.M4.reload",
+      "path": "Assets/_Project/Audio/Generated/Weapons/M4_reload.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 1.25,
+      "peak": 0.8,
+      "rms": 0.0677,
+      "bytes": 55168
+    },
+    {
+      "key": "weapon.M4.empty",
+      "path": "Assets/_Project/Audio/Generated/Weapons/M4_empty.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.12,
+      "peak": 0.5882,
+      "rms": 0.0629,
+      "bytes": 5336
+    },
+    {
+      "key": "weapon.M4.equip",
+      "path": "Assets/_Project/Audio/Generated/Weapons/M4_equip.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.34,
+      "peak": 0.8,
+      "rms": 0.0428,
+      "bytes": 15038
+    },
+    {
+      "key": "weapon.M4A1.fire",
+      "path": "Assets/_Project/Audio/Generated/Weapons/M4A1_fire.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.34,
+      "peak": 0.92,
+      "rms": 0.2984,
+      "bytes": 15038
+    },
+    {
+      "key": "weapon.M4A1.reload",
+      "path": "Assets/_Project/Audio/Generated/Weapons/M4A1_reload.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 1.25,
+      "peak": 0.8,
+      "rms": 0.0677,
+      "bytes": 55168
+    },
+    {
+      "key": "weapon.M4A1.empty",
+      "path": "Assets/_Project/Audio/Generated/Weapons/M4A1_empty.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.12,
+      "peak": 0.5882,
+      "rms": 0.0629,
+      "bytes": 5336
+    },
+    {
+      "key": "weapon.M4A1.equip",
+      "path": "Assets/_Project/Audio/Generated/Weapons/M4A1_equip.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.34,
+      "peak": 0.8,
+      "rms": 0.0443,
+      "bytes": 15038
+    },
+    {
+      "key": "weapon.FAMAS.fire",
+      "path": "Assets/_Project/Audio/Generated/Weapons/FAMAS_fire.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.34,
+      "peak": 0.92,
+      "rms": 0.2471,
+      "bytes": 15038
+    },
+    {
+      "key": "weapon.FAMAS.reload",
+      "path": "Assets/_Project/Audio/Generated/Weapons/FAMAS_reload.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 1.25,
+      "peak": 0.8,
+      "rms": 0.0677,
+      "bytes": 55168
+    },
+    {
+      "key": "weapon.FAMAS.empty",
+      "path": "Assets/_Project/Audio/Generated/Weapons/FAMAS_empty.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.12,
+      "peak": 0.5882,
+      "rms": 0.0629,
+      "bytes": 5336
+    },
+    {
+      "key": "weapon.FAMAS.equip",
+      "path": "Assets/_Project/Audio/Generated/Weapons/FAMAS_equip.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.34,
+      "peak": 0.8,
+      "rms": 0.0439,
+      "bytes": 15038
+    },
+    {
+      "key": "weapon.DesertEagle.fire",
+      "path": "Assets/_Project/Audio/Generated/Weapons/DesertEagle_fire.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.55,
+      "peak": 0.92,
+      "rms": 0.2597,
+      "bytes": 24300
+    },
+    {
+      "key": "weapon.DesertEagle.reload",
+      "path": "Assets/_Project/Audio/Generated/Weapons/DesertEagle_reload.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.95,
+      "peak": 0.8,
+      "rms": 0.0786,
+      "bytes": 41940
+    },
+    {
+      "key": "weapon.DesertEagle.empty",
+      "path": "Assets/_Project/Audio/Generated/Weapons/DesertEagle_empty.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.12,
+      "peak": 0.5882,
+      "rms": 0.0629,
+      "bytes": 5336
+    },
+    {
+      "key": "weapon.DesertEagle.equip",
+      "path": "Assets/_Project/Audio/Generated/Weapons/DesertEagle_equip.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.34,
+      "peak": 0.8,
+      "rms": 0.0443,
+      "bytes": 15038
+    },
+    {
+      "key": "weapon.USP.fire",
+      "path": "Assets/_Project/Audio/Generated/Weapons/USP_fire.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.3,
+      "peak": 0.92,
+      "rms": 0.2778,
+      "bytes": 13274
+    },
+    {
+      "key": "weapon.USP.reload",
+      "path": "Assets/_Project/Audio/Generated/Weapons/USP_reload.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.95,
+      "peak": 0.8,
+      "rms": 0.0786,
+      "bytes": 41940
+    },
+    {
+      "key": "weapon.USP.empty",
+      "path": "Assets/_Project/Audio/Generated/Weapons/USP_empty.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.12,
+      "peak": 0.5882,
+      "rms": 0.0629,
+      "bytes": 5336
+    },
+    {
+      "key": "weapon.USP.equip",
+      "path": "Assets/_Project/Audio/Generated/Weapons/USP_equip.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.34,
+      "peak": 0.8,
+      "rms": 0.0446,
+      "bytes": 15038
+    },
+    {
+      "key": "weapon.G22.fire",
+      "path": "Assets/_Project/Audio/Generated/Weapons/G22_fire.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.26,
+      "peak": 0.92,
+      "rms": 0.2612,
+      "bytes": 11510
+    },
+    {
+      "key": "weapon.G22.reload",
+      "path": "Assets/_Project/Audio/Generated/Weapons/G22_reload.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.95,
+      "peak": 0.8,
+      "rms": 0.0786,
+      "bytes": 41940
+    },
+    {
+      "key": "weapon.G22.empty",
+      "path": "Assets/_Project/Audio/Generated/Weapons/G22_empty.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.12,
+      "peak": 0.5882,
+      "rms": 0.0629,
+      "bytes": 5336
+    },
+    {
+      "key": "weapon.G22.equip",
+      "path": "Assets/_Project/Audio/Generated/Weapons/G22_equip.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.34,
+      "peak": 0.8,
+      "rms": 0.0447,
+      "bytes": 15038
+    },
+    {
+      "key": "weapon.P350.fire",
+      "path": "Assets/_Project/Audio/Generated/Weapons/P350_fire.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.27,
+      "peak": 0.92,
+      "rms": 0.2484,
+      "bytes": 11952
+    },
+    {
+      "key": "weapon.P350.reload",
+      "path": "Assets/_Project/Audio/Generated/Weapons/P350_reload.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.95,
+      "peak": 0.8,
+      "rms": 0.0785,
+      "bytes": 41940
+    },
+    {
+      "key": "weapon.P350.empty",
+      "path": "Assets/_Project/Audio/Generated/Weapons/P350_empty.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.12,
+      "peak": 0.5882,
+      "rms": 0.0629,
+      "bytes": 5336
+    },
+    {
+      "key": "weapon.P350.equip",
+      "path": "Assets/_Project/Audio/Generated/Weapons/P350_equip.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.34,
+      "peak": 0.8,
+      "rms": 0.0424,
+      "bytes": 15038
+    },
+    {
+      "key": "weapon.UMP45.fire",
+      "path": "Assets/_Project/Audio/Generated/Weapons/UMP45_fire.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.38,
+      "peak": 0.92,
+      "rms": 0.2709,
+      "bytes": 16802
+    },
+    {
+      "key": "weapon.UMP45.reload",
+      "path": "Assets/_Project/Audio/Generated/Weapons/UMP45_reload.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 1.15,
+      "peak": 0.8,
+      "rms": 0.0706,
+      "bytes": 50758
+    },
+    {
+      "key": "weapon.UMP45.empty",
+      "path": "Assets/_Project/Audio/Generated/Weapons/UMP45_empty.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.12,
+      "peak": 0.5882,
+      "rms": 0.0629,
+      "bytes": 5336
+    },
+    {
+      "key": "weapon.UMP45.equip",
+      "path": "Assets/_Project/Audio/Generated/Weapons/UMP45_equip.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.34,
+      "peak": 0.8,
+      "rms": 0.0425,
+      "bytes": 15038
+    },
+    {
+      "key": "weapon.MP5.fire",
+      "path": "Assets/_Project/Audio/Generated/Weapons/MP5_fire.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.32,
+      "peak": 0.92,
+      "rms": 0.2481,
+      "bytes": 14156
+    },
+    {
+      "key": "weapon.MP5.reload",
+      "path": "Assets/_Project/Audio/Generated/Weapons/MP5_reload.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 1.15,
+      "peak": 0.8,
+      "rms": 0.0706,
+      "bytes": 50758
+    },
+    {
+      "key": "weapon.MP5.empty",
+      "path": "Assets/_Project/Audio/Generated/Weapons/MP5_empty.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.12,
+      "peak": 0.5882,
+      "rms": 0.0629,
+      "bytes": 5336
+    },
+    {
+      "key": "weapon.MP5.equip",
+      "path": "Assets/_Project/Audio/Generated/Weapons/MP5_equip.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.34,
+      "peak": 0.8,
+      "rms": 0.045,
+      "bytes": 15038
+    },
+    {
+      "key": "weapon.MP7.fire",
+      "path": "Assets/_Project/Audio/Generated/Weapons/MP7_fire.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.26,
+      "peak": 0.92,
+      "rms": 0.2487,
+      "bytes": 11510
+    },
+    {
+      "key": "weapon.MP7.reload",
+      "path": "Assets/_Project/Audio/Generated/Weapons/MP7_reload.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 1.15,
+      "peak": 0.8,
+      "rms": 0.0706,
+      "bytes": 50758
+    },
+    {
+      "key": "weapon.MP7.empty",
+      "path": "Assets/_Project/Audio/Generated/Weapons/MP7_empty.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.12,
+      "peak": 0.5882,
+      "rms": 0.0629,
+      "bytes": 5336
+    },
+    {
+      "key": "weapon.MP7.equip",
+      "path": "Assets/_Project/Audio/Generated/Weapons/MP7_equip.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.34,
+      "peak": 0.8,
+      "rms": 0.0444,
+      "bytes": 15038
+    },
+    {
+      "key": "weapon.P90.fire",
+      "path": "Assets/_Project/Audio/Generated/Weapons/P90_fire.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.28,
+      "peak": 0.92,
+      "rms": 0.2789,
+      "bytes": 12392
+    },
+    {
+      "key": "weapon.P90.reload",
+      "path": "Assets/_Project/Audio/Generated/Weapons/P90_reload.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 1.15,
+      "peak": 0.8,
+      "rms": 0.0706,
+      "bytes": 50758
+    },
+    {
+      "key": "weapon.P90.empty",
+      "path": "Assets/_Project/Audio/Generated/Weapons/P90_empty.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.12,
+      "peak": 0.5882,
+      "rms": 0.0629,
+      "bytes": 5336
+    },
+    {
+      "key": "weapon.P90.equip",
+      "path": "Assets/_Project/Audio/Generated/Weapons/P90_equip.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.34,
+      "peak": 0.8,
+      "rms": 0.0436,
+      "bytes": 15038
+    },
+    {
+      "key": "weapon.AWM.fire",
+      "path": "Assets/_Project/Audio/Generated/Weapons/AWM_fire.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.8,
+      "peak": 0.92,
+      "rms": 0.2572,
+      "bytes": 35324
+    },
+    {
+      "key": "weapon.AWM.reload",
+      "path": "Assets/_Project/Audio/Generated/Weapons/AWM_reload.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 1.45,
+      "peak": 0.8,
+      "rms": 0.0666,
+      "bytes": 63988
+    },
+    {
+      "key": "weapon.AWM.empty",
+      "path": "Assets/_Project/Audio/Generated/Weapons/AWM_empty.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.12,
+      "peak": 0.5882,
+      "rms": 0.0629,
+      "bytes": 5336
+    },
+    {
+      "key": "weapon.AWM.equip",
+      "path": "Assets/_Project/Audio/Generated/Weapons/AWM_equip.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.34,
+      "peak": 0.8,
+      "rms": 0.0421,
+      "bytes": 15038
+    },
+    {
+      "key": "weapon.M40.fire",
+      "path": "Assets/_Project/Audio/Generated/Weapons/M40_fire.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.68,
+      "peak": 0.92,
+      "rms": 0.2655,
+      "bytes": 30032
+    },
+    {
+      "key": "weapon.M40.reload",
+      "path": "Assets/_Project/Audio/Generated/Weapons/M40_reload.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 1.45,
+      "peak": 0.8,
+      "rms": 0.0666,
+      "bytes": 63988
+    },
+    {
+      "key": "weapon.M40.empty",
+      "path": "Assets/_Project/Audio/Generated/Weapons/M40_empty.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.12,
+      "peak": 0.5882,
+      "rms": 0.0629,
+      "bytes": 5336
+    },
+    {
+      "key": "weapon.M40.equip",
+      "path": "Assets/_Project/Audio/Generated/Weapons/M40_equip.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.34,
+      "peak": 0.8,
+      "rms": 0.0424,
+      "bytes": 15038
+    },
+    {
+      "key": "weapon.M110.fire",
+      "path": "Assets/_Project/Audio/Generated/Weapons/M110_fire.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.56,
+      "peak": 0.92,
+      "rms": 0.2498,
+      "bytes": 24740
+    },
+    {
+      "key": "weapon.M110.reload",
+      "path": "Assets/_Project/Audio/Generated/Weapons/M110_reload.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 1.45,
+      "peak": 0.8,
+      "rms": 0.0667,
+      "bytes": 63988
+    },
+    {
+      "key": "weapon.M110.empty",
+      "path": "Assets/_Project/Audio/Generated/Weapons/M110_empty.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.12,
+      "peak": 0.5882,
+      "rms": 0.0629,
+      "bytes": 5336
+    },
+    {
+      "key": "weapon.M110.equip",
+      "path": "Assets/_Project/Audio/Generated/Weapons/M110_equip.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.34,
+      "peak": 0.8,
+      "rms": 0.044,
+      "bytes": 15038
+    },
+    {
+      "key": "weapon.Karambit.fire",
+      "path": "Assets/_Project/Audio/Generated/Weapons/Karambit_fire.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.3,
+      "peak": 0.85,
+      "rms": 0.2073,
+      "bytes": 13274
+    },
+    {
+      "key": "weapon.Karambit.reload",
+      "path": "Assets/_Project/Audio/Generated/Weapons/Karambit_reload.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.45,
+      "peak": 0.8,
+      "rms": 0.0938,
+      "bytes": 19888
+    },
+    {
+      "key": "weapon.Karambit.empty",
+      "path": "Assets/_Project/Audio/Generated/Weapons/Karambit_empty.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.16,
+      "peak": 0.7,
+      "rms": 0.0641,
+      "bytes": 7100
+    },
+    {
+      "key": "weapon.Karambit.equip",
+      "path": "Assets/_Project/Audio/Generated/Weapons/Karambit_equip.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.3,
+      "peak": 0.8,
+      "rms": 0.0705,
+      "bytes": 13274
+    },
+    {
+      "key": "weapon.Butterfly.fire",
+      "path": "Assets/_Project/Audio/Generated/Weapons/Butterfly_fire.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.3,
+      "peak": 0.85,
+      "rms": 0.2051,
+      "bytes": 13274
+    },
+    {
+      "key": "weapon.Butterfly.reload",
+      "path": "Assets/_Project/Audio/Generated/Weapons/Butterfly_reload.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.45,
+      "peak": 0.8,
+      "rms": 0.0917,
+      "bytes": 19888
+    },
+    {
+      "key": "weapon.Butterfly.empty",
+      "path": "Assets/_Project/Audio/Generated/Weapons/Butterfly_empty.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.16,
+      "peak": 0.7,
+      "rms": 0.0641,
+      "bytes": 7100
+    },
+    {
+      "key": "weapon.Butterfly.equip",
+      "path": "Assets/_Project/Audio/Generated/Weapons/Butterfly_equip.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.3,
+      "peak": 0.8,
+      "rms": 0.0684,
+      "bytes": 13274
+    },
+    {
+      "key": "weapon.M9.fire",
+      "path": "Assets/_Project/Audio/Generated/Weapons/M9_fire.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.3,
+      "peak": 0.85,
+      "rms": 0.2007,
+      "bytes": 13274
+    },
+    {
+      "key": "weapon.M9.reload",
+      "path": "Assets/_Project/Audio/Generated/Weapons/M9_reload.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.45,
+      "peak": 0.8,
+      "rms": 0.0932,
+      "bytes": 19888
+    },
+    {
+      "key": "weapon.M9.empty",
+      "path": "Assets/_Project/Audio/Generated/Weapons/M9_empty.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.16,
+      "peak": 0.7,
+      "rms": 0.0641,
+      "bytes": 7100
+    },
+    {
+      "key": "weapon.M9.equip",
+      "path": "Assets/_Project/Audio/Generated/Weapons/M9_equip.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.3,
+      "peak": 0.8,
+      "rms": 0.0678,
+      "bytes": 13274
+    },
+    {
+      "key": "weapon.Kunai.fire",
+      "path": "Assets/_Project/Audio/Generated/Weapons/Kunai_fire.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.3,
+      "peak": 0.85,
+      "rms": 0.2207,
+      "bytes": 13274
+    },
+    {
+      "key": "weapon.Kunai.reload",
+      "path": "Assets/_Project/Audio/Generated/Weapons/Kunai_reload.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.45,
+      "peak": 0.8,
+      "rms": 0.0913,
+      "bytes": 19888
+    },
+    {
+      "key": "weapon.Kunai.empty",
+      "path": "Assets/_Project/Audio/Generated/Weapons/Kunai_empty.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.16,
+      "peak": 0.7,
+      "rms": 0.0641,
+      "bytes": 7100
+    },
+    {
+      "key": "weapon.Kunai.equip",
+      "path": "Assets/_Project/Audio/Generated/Weapons/Kunai_equip.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.3,
+      "peak": 0.8,
+      "rms": 0.068,
+      "bytes": 13274
+    },
+    {
+      "key": "weapon.FragGrenade.fire",
+      "path": "Assets/_Project/Audio/Generated/Weapons/FragGrenade_fire.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.42,
+      "peak": 0.8,
+      "rms": 0.1317,
+      "bytes": 18566
+    },
+    {
+      "key": "weapon.FragGrenade.reload",
+      "path": "Assets/_Project/Audio/Generated/Weapons/FragGrenade_reload.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.95,
+      "peak": 0.8,
+      "rms": 0.0786,
+      "bytes": 41940
+    },
+    {
+      "key": "weapon.FragGrenade.empty",
+      "path": "Assets/_Project/Audio/Generated/Weapons/FragGrenade_empty.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.12,
+      "peak": 0.5882,
+      "rms": 0.0629,
+      "bytes": 5336
+    },
+    {
+      "key": "weapon.FragGrenade.equip",
+      "path": "Assets/_Project/Audio/Generated/Weapons/FragGrenade_equip.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.34,
+      "peak": 0.8,
+      "rms": 0.044,
+      "bytes": 15038
+    },
+    {
+      "key": "weapon.SmokeGrenade.fire",
+      "path": "Assets/_Project/Audio/Generated/Weapons/SmokeGrenade_fire.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.42,
+      "peak": 0.8,
+      "rms": 0.1318,
+      "bytes": 18566
+    },
+    {
+      "key": "weapon.SmokeGrenade.reload",
+      "path": "Assets/_Project/Audio/Generated/Weapons/SmokeGrenade_reload.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.95,
+      "peak": 0.8,
+      "rms": 0.0786,
+      "bytes": 41940
+    },
+    {
+      "key": "weapon.SmokeGrenade.empty",
+      "path": "Assets/_Project/Audio/Generated/Weapons/SmokeGrenade_empty.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.12,
+      "peak": 0.5882,
+      "rms": 0.0629,
+      "bytes": 5336
+    },
+    {
+      "key": "weapon.SmokeGrenade.equip",
+      "path": "Assets/_Project/Audio/Generated/Weapons/SmokeGrenade_equip.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.34,
+      "peak": 0.8,
+      "rms": 0.0429,
+      "bytes": 15038
+    },
+    {
+      "key": "weapon.FlashGrenade.fire",
+      "path": "Assets/_Project/Audio/Generated/Weapons/FlashGrenade_fire.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.42,
+      "peak": 0.7799,
+      "rms": 0.1334,
+      "bytes": 18566
+    },
+    {
+      "key": "weapon.FlashGrenade.reload",
+      "path": "Assets/_Project/Audio/Generated/Weapons/FlashGrenade_reload.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.95,
+      "peak": 0.8,
+      "rms": 0.0785,
+      "bytes": 41940
+    },
+    {
+      "key": "weapon.FlashGrenade.empty",
+      "path": "Assets/_Project/Audio/Generated/Weapons/FlashGrenade_empty.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.12,
+      "peak": 0.5882,
+      "rms": 0.0629,
+      "bytes": 5336
+    },
+    {
+      "key": "weapon.FlashGrenade.equip",
+      "path": "Assets/_Project/Audio/Generated/Weapons/FlashGrenade_equip.wav",
+      "category": "Weapons",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.34,
+      "peak": 0.8,
+      "rms": 0.0431,
+      "bytes": 15038
+    },
+    {
+      "key": "surface.Concrete.walk.1",
+      "path": "Assets/_Project/Audio/Generated/Surface/Concrete_walk_1.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.24,
+      "peak": 0.62,
+      "rms": 0.0924,
+      "bytes": 10628
+    },
+    {
+      "key": "surface.Concrete.walk.2",
+      "path": "Assets/_Project/Audio/Generated/Surface/Concrete_walk_2.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.24,
+      "peak": 0.62,
+      "rms": 0.0916,
+      "bytes": 10628
+    },
+    {
+      "key": "surface.Concrete.run.1",
+      "path": "Assets/_Project/Audio/Generated/Surface/Concrete_run_1.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.2,
+      "peak": 0.82,
+      "rms": 0.1375,
+      "bytes": 8864
+    },
+    {
+      "key": "surface.Concrete.run.2",
+      "path": "Assets/_Project/Audio/Generated/Surface/Concrete_run_2.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.2,
+      "peak": 0.82,
+      "rms": 0.1265,
+      "bytes": 8864
+    },
+    {
+      "key": "surface.Concrete.jump",
+      "path": "Assets/_Project/Audio/Generated/Surface/Concrete_jump.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.22,
+      "peak": 0.7,
+      "rms": 0.1039,
+      "bytes": 9746
+    },
+    {
+      "key": "surface.Concrete.land",
+      "path": "Assets/_Project/Audio/Generated/Surface/Concrete_land.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.4,
+      "peak": 0.9,
+      "rms": 0.1811,
+      "bytes": 17684
+    },
+    {
+      "key": "surface.Metal.walk.1",
+      "path": "Assets/_Project/Audio/Generated/Surface/Metal_walk_1.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.24,
+      "peak": 0.4885,
+      "rms": 0.068,
+      "bytes": 10628
+    },
+    {
+      "key": "surface.Metal.walk.2",
+      "path": "Assets/_Project/Audio/Generated/Surface/Metal_walk_2.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.24,
+      "peak": 0.4697,
+      "rms": 0.0643,
+      "bytes": 10628
+    },
+    {
+      "key": "surface.Metal.run.1",
+      "path": "Assets/_Project/Audio/Generated/Surface/Metal_run_1.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.2,
+      "peak": 0.6653,
+      "rms": 0.1107,
+      "bytes": 8864
+    },
+    {
+      "key": "surface.Metal.run.2",
+      "path": "Assets/_Project/Audio/Generated/Surface/Metal_run_2.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.2,
+      "peak": 0.6212,
+      "rms": 0.0995,
+      "bytes": 8864
+    },
+    {
+      "key": "surface.Metal.jump",
+      "path": "Assets/_Project/Audio/Generated/Surface/Metal_jump.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.22,
+      "peak": 0.5515,
+      "rms": 0.0769,
+      "bytes": 9746
+    },
+    {
+      "key": "surface.Metal.land",
+      "path": "Assets/_Project/Audio/Generated/Surface/Metal_land.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.4,
+      "peak": 0.9,
+      "rms": 0.1248,
+      "bytes": 17684
+    },
+    {
+      "key": "surface.Wood.walk.1",
+      "path": "Assets/_Project/Audio/Generated/Surface/Wood_walk_1.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.24,
+      "peak": 0.62,
+      "rms": 0.1178,
+      "bytes": 10628
+    },
+    {
+      "key": "surface.Wood.walk.2",
+      "path": "Assets/_Project/Audio/Generated/Surface/Wood_walk_2.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.24,
+      "peak": 0.62,
+      "rms": 0.1174,
+      "bytes": 10628
+    },
+    {
+      "key": "surface.Wood.run.1",
+      "path": "Assets/_Project/Audio/Generated/Surface/Wood_run_1.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.2,
+      "peak": 0.82,
+      "rms": 0.1708,
+      "bytes": 8864
+    },
+    {
+      "key": "surface.Wood.run.2",
+      "path": "Assets/_Project/Audio/Generated/Surface/Wood_run_2.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.2,
+      "peak": 0.82,
+      "rms": 0.1719,
+      "bytes": 8864
+    },
+    {
+      "key": "surface.Wood.jump",
+      "path": "Assets/_Project/Audio/Generated/Surface/Wood_jump.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.22,
+      "peak": 0.7,
+      "rms": 0.1353,
+      "bytes": 9746
+    },
+    {
+      "key": "surface.Wood.land",
+      "path": "Assets/_Project/Audio/Generated/Surface/Wood_land.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.4,
+      "peak": 0.9,
+      "rms": 0.1607,
+      "bytes": 17684
+    },
+    {
+      "key": "surface.Sand.walk.1",
+      "path": "Assets/_Project/Audio/Generated/Surface/Sand_walk_1.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.24,
+      "peak": 0.62,
+      "rms": 0.0854,
+      "bytes": 10628
+    },
+    {
+      "key": "surface.Sand.walk.2",
+      "path": "Assets/_Project/Audio/Generated/Surface/Sand_walk_2.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.24,
+      "peak": 0.62,
+      "rms": 0.0956,
+      "bytes": 10628
+    },
+    {
+      "key": "surface.Sand.run.1",
+      "path": "Assets/_Project/Audio/Generated/Surface/Sand_run_1.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.2,
+      "peak": 0.82,
+      "rms": 0.1386,
+      "bytes": 8864
+    },
+    {
+      "key": "surface.Sand.run.2",
+      "path": "Assets/_Project/Audio/Generated/Surface/Sand_run_2.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.2,
+      "peak": 0.82,
+      "rms": 0.1262,
+      "bytes": 8864
+    },
+    {
+      "key": "surface.Sand.jump",
+      "path": "Assets/_Project/Audio/Generated/Surface/Sand_jump.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.22,
+      "peak": 0.7,
+      "rms": 0.1073,
+      "bytes": 9746
+    },
+    {
+      "key": "surface.Sand.land",
+      "path": "Assets/_Project/Audio/Generated/Surface/Sand_land.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.4,
+      "peak": 0.9,
+      "rms": 0.1559,
+      "bytes": 17684
+    },
+    {
+      "key": "surface.Snow.walk.1",
+      "path": "Assets/_Project/Audio/Generated/Surface/Snow_walk_1.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.24,
+      "peak": 0.62,
+      "rms": 0.1233,
+      "bytes": 10628
+    },
+    {
+      "key": "surface.Snow.walk.2",
+      "path": "Assets/_Project/Audio/Generated/Surface/Snow_walk_2.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.24,
+      "peak": 0.62,
+      "rms": 0.117,
+      "bytes": 10628
+    },
+    {
+      "key": "surface.Snow.run.1",
+      "path": "Assets/_Project/Audio/Generated/Surface/Snow_run_1.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.2,
+      "peak": 0.82,
+      "rms": 0.1764,
+      "bytes": 8864
+    },
+    {
+      "key": "surface.Snow.run.2",
+      "path": "Assets/_Project/Audio/Generated/Surface/Snow_run_2.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.2,
+      "peak": 0.82,
+      "rms": 0.1665,
+      "bytes": 8864
+    },
+    {
+      "key": "surface.Snow.jump",
+      "path": "Assets/_Project/Audio/Generated/Surface/Snow_jump.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.22,
+      "peak": 0.7,
+      "rms": 0.1448,
+      "bytes": 9746
+    },
+    {
+      "key": "surface.Snow.land",
+      "path": "Assets/_Project/Audio/Generated/Surface/Snow_land.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.4,
+      "peak": 0.9,
+      "rms": 0.1603,
+      "bytes": 17684
+    },
+    {
+      "key": "surface.Dirt.walk.1",
+      "path": "Assets/_Project/Audio/Generated/Surface/Dirt_walk_1.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.24,
+      "peak": 0.62,
+      "rms": 0.1177,
+      "bytes": 10628
+    },
+    {
+      "key": "surface.Dirt.walk.2",
+      "path": "Assets/_Project/Audio/Generated/Surface/Dirt_walk_2.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.24,
+      "peak": 0.62,
+      "rms": 0.118,
+      "bytes": 10628
+    },
+    {
+      "key": "surface.Dirt.run.1",
+      "path": "Assets/_Project/Audio/Generated/Surface/Dirt_run_1.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.2,
+      "peak": 0.82,
+      "rms": 0.171,
+      "bytes": 8864
+    },
+    {
+      "key": "surface.Dirt.run.2",
+      "path": "Assets/_Project/Audio/Generated/Surface/Dirt_run_2.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.2,
+      "peak": 0.82,
+      "rms": 0.1703,
+      "bytes": 8864
+    },
+    {
+      "key": "surface.Dirt.jump",
+      "path": "Assets/_Project/Audio/Generated/Surface/Dirt_jump.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.22,
+      "peak": 0.7,
+      "rms": 0.1368,
+      "bytes": 9746
+    },
+    {
+      "key": "surface.Dirt.land",
+      "path": "Assets/_Project/Audio/Generated/Surface/Dirt_land.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.4,
+      "peak": 0.9,
+      "rms": 0.141,
+      "bytes": 17684
+    },
+    {
+      "key": "surface.Water.walk.1",
+      "path": "Assets/_Project/Audio/Generated/Surface/Water_walk_1.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.24,
+      "peak": 0.62,
+      "rms": 0.1232,
+      "bytes": 10628
+    },
+    {
+      "key": "surface.Water.walk.2",
+      "path": "Assets/_Project/Audio/Generated/Surface/Water_walk_2.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.24,
+      "peak": 0.62,
+      "rms": 0.1185,
+      "bytes": 10628
+    },
+    {
+      "key": "surface.Water.run.1",
+      "path": "Assets/_Project/Audio/Generated/Surface/Water_run_1.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.2,
+      "peak": 0.82,
+      "rms": 0.1453,
+      "bytes": 8864
+    },
+    {
+      "key": "surface.Water.run.2",
+      "path": "Assets/_Project/Audio/Generated/Surface/Water_run_2.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.2,
+      "peak": 0.82,
+      "rms": 0.1593,
+      "bytes": 8864
+    },
+    {
+      "key": "surface.Water.jump",
+      "path": "Assets/_Project/Audio/Generated/Surface/Water_jump.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.22,
+      "peak": 0.7,
+      "rms": 0.1388,
+      "bytes": 9746
+    },
+    {
+      "key": "surface.Water.land",
+      "path": "Assets/_Project/Audio/Generated/Surface/Water_land.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.4,
+      "peak": 0.9,
+      "rms": 0.158,
+      "bytes": 17684
+    },
+    {
+      "key": "surface.Glass.walk.1",
+      "path": "Assets/_Project/Audio/Generated/Surface/Glass_walk_1.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.24,
+      "peak": 0.62,
+      "rms": 0.0739,
+      "bytes": 10628
+    },
+    {
+      "key": "surface.Glass.walk.2",
+      "path": "Assets/_Project/Audio/Generated/Surface/Glass_walk_2.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.24,
+      "peak": 0.62,
+      "rms": 0.0803,
+      "bytes": 10628
+    },
+    {
+      "key": "surface.Glass.run.1",
+      "path": "Assets/_Project/Audio/Generated/Surface/Glass_run_1.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.2,
+      "peak": 0.82,
+      "rms": 0.1002,
+      "bytes": 8864
+    },
+    {
+      "key": "surface.Glass.run.2",
+      "path": "Assets/_Project/Audio/Generated/Surface/Glass_run_2.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.2,
+      "peak": 0.82,
+      "rms": 0.1071,
+      "bytes": 8864
+    },
+    {
+      "key": "surface.Glass.jump",
+      "path": "Assets/_Project/Audio/Generated/Surface/Glass_jump.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.22,
+      "peak": 0.7,
+      "rms": 0.0897,
+      "bytes": 9746
+    },
+    {
+      "key": "surface.Glass.land",
+      "path": "Assets/_Project/Audio/Generated/Surface/Glass_land.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.4,
+      "peak": 0.9,
+      "rms": 0.1411,
+      "bytes": 17684
+    },
+    {
+      "key": "surface.Default.walk.1",
+      "path": "Assets/_Project/Audio/Generated/Surface/Default_walk_1.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.24,
+      "peak": 0.62,
+      "rms": 0.106,
+      "bytes": 10628
+    },
+    {
+      "key": "surface.Default.walk.2",
+      "path": "Assets/_Project/Audio/Generated/Surface/Default_walk_2.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.24,
+      "peak": 0.62,
+      "rms": 0.1088,
+      "bytes": 10628
+    },
+    {
+      "key": "surface.Default.run.1",
+      "path": "Assets/_Project/Audio/Generated/Surface/Default_run_1.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.2,
+      "peak": 0.82,
+      "rms": 0.1633,
+      "bytes": 8864
+    },
+    {
+      "key": "surface.Default.run.2",
+      "path": "Assets/_Project/Audio/Generated/Surface/Default_run_2.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.2,
+      "peak": 0.82,
+      "rms": 0.1514,
+      "bytes": 8864
+    },
+    {
+      "key": "surface.Default.jump",
+      "path": "Assets/_Project/Audio/Generated/Surface/Default_jump.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.22,
+      "peak": 0.7,
+      "rms": 0.1229,
+      "bytes": 9746
+    },
+    {
+      "key": "surface.Default.land",
+      "path": "Assets/_Project/Audio/Generated/Surface/Default_land.wav",
+      "category": "Surface",
+      "loop": false,
+      "rate": 22050,
+      "seconds": 0.4,
+      "peak": 0.9,
+      "rms": 0.1796,
+      "bytes": 17684
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+name: Android APK Build
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main, master ]
+    paths:
+      - "IronFront/Assets/**"
+      - "IronFront/Packages/**"
+      - "IronFront/ProjectSettings/**"
+      - "IronFront/.github/workflows/android-build.yml"
+
+jobs:
+  build-android:
+    name: Build Android APK
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          lfs: false
+
+      - name: Cache Library
+        uses: actions/cache@v4
+        with:
+          path: IronFront/Library
+          key: Library-Android-${{ hashFiles('IronFront/Packages/manifest.json') }}
+          restore-keys: |
+            Library-Android-
+            Library-
+
+      # Requires Unity license secrets: UNITY_LICENSE + UNITY_EMAIL + UNITY_PASSWORD
+      # (Personal .ulf) or UNITY_SERIAL + UNITY_EMAIL + UNITY_PASSWORD (Pro/Plus).
+      - name: Build with game-ci/unity-builder (full setup + Android APK)
+        uses: game-ci/unity-builder@v4
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+          UNITY_SERIAL: ${{ secrets.UNITY_SERIAL }}
+        with:
+          projectPath: IronFront
+          targetPlatform: Android
+          buildMethod: IronFront.Editor.CiBuild.BuildAndroid
+          androidAppBundle: false
+          buildName: IronFront
+          allowDirtyBuild: true
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: IronFront-Android-APK
+          path: build/Android/**/*.apk
+          if-no-files-found: error

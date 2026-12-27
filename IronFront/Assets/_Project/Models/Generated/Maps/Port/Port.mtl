@@ -1,0 +1,129 @@
+# IronFront ModelForge material library
+newmtl MP_Port_floor
+Kd 0.4863 0.5216 0.5216
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 34.4
+d 1.0
+illum 2
+
+newmtl MP_Port_floor_alt
+Kd 0.5412 0.5765 0.5725
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 38.8
+d 1.0
+illum 2
+
+newmtl MP_Port_floor_line
+Kd 0.8510 0.6941 0.2902
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 65.2
+d 1.0
+illum 2
+
+newmtl MP_Port_accent
+Kd 0.1843 0.6627 0.6275
+Ka 0.08 0.08 0.08
+Ks 0.215 0.215 0.215
+Ns 100.4
+d 1.0
+illum 2
+
+newmtl MP_Port_trim
+Kd 0.1843 0.2353 0.2549
+Ka 0.08 0.08 0.08
+Ks 0.247 0.247 0.247
+Ns 91.6
+d 1.0
+illum 2
+
+newmtl MP_Port_wall
+Kd 0.3765 0.4431 0.4706
+Ka 0.08 0.08 0.08
+Ks 0.182 0.182 0.182
+Ns 43.2
+d 1.0
+illum 2
+
+newmtl MP_Port_barrel
+Kd 0.3020 0.4784 0.4157
+Ka 0.08 0.08 0.08
+Ks 0.377 0.377 0.377
+Ns 113.6
+d 1.0
+illum 2
+
+newmtl MP_Port_metal
+Kd 0.5961 0.6431 0.6588
+Ka 0.08 0.08 0.08
+Ks 0.683 0.683 0.683
+Ns 153.2
+d 1.0
+illum 2
+
+newmtl MP_Port_crate
+Kd 0.5569 0.4784 0.3333
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 47.6
+d 1.0
+illum 2
+
+newmtl MP_Port_crate_trim
+Kd 0.2784 0.2314 0.1569
+Ka 0.08 0.08 0.08
+Ks 0.267 0.267 0.267
+Ns 91.6
+d 1.0
+illum 2
+
+newmtl MP_Port_special
+Kd 0.7137 0.3333 0.2275
+Ka 0.08 0.08 0.08
+Ks 0.182 0.182 0.182
+Ns 47.6
+d 1.0
+illum 2
+
+newmtl MP_Port_special_trim
+Kd 0.4863 0.2157 0.1529
+Ka 0.08 0.08 0.08
+Ks 0.247 0.247 0.247
+Ns 78.4
+d 1.0
+illum 2
+
+newmtl MP_Port_special_top
+Kd 0.1843 0.4980 0.5333
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 38.8
+d 1.0
+illum 2
+
+newmtl MP_Port_perimeter
+Kd 0.4784 0.5137 0.5098
+Ka 0.08 0.08 0.08
+Ks 0.169 0.169 0.169
+Ns 38.8
+d 1.0
+illum 2
+
+newmtl MP_Port_pillar
+Kd 0.5490 0.5882 0.5882
+Ka 0.08 0.08 0.08
+Ks 0.176 0.176 0.176
+Ns 52.0
+d 1.0
+illum 2
+
+newmtl MP_Port_barrier
+Kd 0.8157 0.5412 0.2353
+Ka 0.08 0.08 0.08
+Ks 0.182 0.182 0.182
+Ns 65.2
+d 1.0
+illum 2
+

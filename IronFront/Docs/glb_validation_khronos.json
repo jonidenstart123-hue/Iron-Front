@@ -1,0 +1,197 @@
+{
+ "validator": "gltf-validator 2.0.0-dev.3.10",
+ "date_utc": "2026-12-27T15:30:15.261Z",
+ "files": [
+  {
+   "agent": "Viper",
+   "file": "Viper.glb",
+   "bytes": 1340400,
+   "errors": 0,
+   "warnings": 0,
+   "infos": 0,
+   "hints": 0,
+   "messages": {},
+   "gltf": {
+    "version": "2.0",
+    "generator": "IronFront ModelForge 2.0 (pure Python)",
+    "animationCount": 18,
+    "materialCount": 17,
+    "drawCallCount": 17,
+    "hasSkins": true,
+    "totalTriangleCount": 21196
+   }
+  },
+  {
+   "agent": "Ghost",
+   "file": "Ghost.glb",
+   "bytes": 1321792,
+   "errors": 0,
+   "warnings": 0,
+   "infos": 0,
+   "hints": 0,
+   "messages": {},
+   "gltf": {
+    "version": "2.0",
+    "generator": "IronFront ModelForge 2.0 (pure Python)",
+    "animationCount": 18,
+    "materialCount": 17,
+    "drawCallCount": 17,
+    "hasSkins": true,
+    "totalTriangleCount": 21348
+   }
+  },
+  {
+   "agent": "Ranger",
+   "file": "Ranger.glb",
+   "bytes": 1739152,
+   "errors": 0,
+   "warnings": 0,
+   "infos": 0,
+   "hints": 0,
+   "messages": {},
+   "gltf": {
+    "version": "2.0",
+    "generator": "IronFront ModelForge 2.0 (pure Python)",
+    "animationCount": 18,
+    "materialCount": 29,
+    "drawCallCount": 29,
+    "hasSkins": true,
+    "totalTriangleCount": 32376
+   }
+  },
+  {
+   "agent": "Falcon",
+   "file": "Falcon.glb",
+   "bytes": 1417316,
+   "errors": 0,
+   "warnings": 0,
+   "infos": 0,
+   "hints": 0,
+   "messages": {},
+   "gltf": {
+    "version": "2.0",
+    "generator": "IronFront ModelForge 2.0 (pure Python)",
+    "animationCount": 18,
+    "materialCount": 25,
+    "drawCallCount": 25,
+    "hasSkins": true,
+    "totalTriangleCount": 23136
+   }
+  },
+  {
+   "agent": "Titan",
+   "file": "Titan.glb",
+   "bytes": 1375864,
+   "errors": 0,
+   "warnings": 0,
+   "infos": 0,
+   "hints": 0,
+   "messages": {},
+   "gltf": {
+    "version": "2.0",
+    "generator": "IronFront ModelForge 2.0 (pure Python)",
+    "animationCount": 18,
+    "materialCount": 17,
+    "drawCallCount": 17,
+    "hasSkins": true,
+    "totalTriangleCount": 22068
+   }
+  },
+  {
+   "agent": "Shadow",
+   "file": "Shadow.glb",
+   "bytes": 1243368,
+   "errors": 0,
+   "warnings": 0,
+   "infos": 0,
+   "hints": 0,
+   "messages": {},
+   "gltf": {
+    "version": "2.0",
+    "generator": "IronFront ModelForge 2.0 (pure Python)",
+    "animationCount": 18,
+    "materialCount": 17,
+    "drawCallCount": 17,
+    "hasSkins": true,
+    "totalTriangleCount": 19752
+   }
+  },
+  {
+   "agent": "Rogue",
+   "file": "Rogue.glb",
+   "bytes": 1271236,
+   "errors": 0,
+   "warnings": 0,
+   "infos": 0,
+   "hints": 0,
+   "messages": {},
+   "gltf": {
+    "version": "2.0",
+    "generator": "IronFront ModelForge 2.0 (pure Python)",
+    "animationCount": 18,
+    "materialCount": 22,
+    "drawCallCount": 22,
+    "hasSkins": true,
+    "totalTriangleCount": 19978
+   }
+  },
+  {
+   "agent": "Nomad",
+   "file": "Nomad.glb",
+   "bytes": 1327972,
+   "errors": 0,
+   "warnings": 0,
+   "infos": 0,
+   "hints": 0,
+   "messages": {},
+   "gltf": {
+    "version": "2.0",
+    "generator": "IronFront ModelForge 2.0 (pure Python)",
+    "animationCount": 18,
+    "materialCount": 18,
+    "drawCallCount": 18,
+    "hasSkins": true,
+    "totalTriangleCount": 20896
+   }
+  },
+  {
+   "agent": "Hunter",
+   "file": "Hunter.glb",
+   "bytes": 1408536,
+   "errors": 0,
+   "warnings": 0,
+   "infos": 0,
+   "hints": 0,
+   "messages": {},
+   "gltf": {
+    "version": "2.0",
+    "generator": "IronFront ModelForge 2.0 (pure Python)",
+    "animationCount": 18,
+    "materialCount": 24,
+    "drawCallCount": 24,
+    "hasSkins": true,
+    "totalTriangleCount": 22920
+   }
+  },
+  {
+   "agent": "Reaper",
+   "file": "Reaper.glb",
+   "bytes": 1408108,
+   "errors": 0,
+   "warnings": 0,
+   "infos": 0,
+   "hints": 0,
+   "messages": {},
+   "gltf": {
+    "version": "2.0",
+    "generator": "IronFront ModelForge 2.0 (pure Python)",
+    "animationCount": 18,
+    "materialCount": 17,
+    "drawCallCount": 17,
+    "hasSkins": true,
+    "totalTriangleCount": 23176
+   }
+  }
+ ],
+ "all_ok": true
+}

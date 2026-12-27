@@ -1,0 +1,4640 @@
+{
+ "id": "Factory",
+ "displayName": "Factory",
+ "description": "Industrial plant: boiler rooms, machine halls, pipes and a central loading bay between twin smokestacks.",
+ "theme": "Factory",
+ "tileSize": 4.0,
+ "cols": 15,
+ "rows": 13,
+ "width": 60.0,
+ "depth": 52.0,
+ "ground": {
+  "material": "MP_Factory_floor",
+  "surface": "Concrete"
+ },
+ "audio": {
+  "ambienceKey": "amb_factory_hum",
+  "musicKey": "matchMusic"
+ },
+ "environment": {
+  "fogColor": [
+   0.62,
+   0.53,
+   0.44
+  ],
+  "fogDensity": 0.011,
+  "ambientColor": [
+   0.44,
+   0.41,
+   0.38
+  ],
+  "sunColor": [
+   1.0,
+   0.86,
+   0.68
+  ],
+  "sunEuler": [
+   47.0,
+   -40.0,
+   0.0
+  ],
+  "sunIntensity": 1.1
+ },
+ "preview": {
+  "yaw": 36.0,
+  "pitch": 48.0,
+  "fovY": 28.0,
+  "bgTint": [
+   26,
+   21,
+   17
+  ],
+  "bgGlow": [
+   86,
+   58,
+   36
+  ],
+  "key": [
+   1.0,
+   0.9,
+   0.76
+  ],
+  "fill": [
+   0.72,
+   0.62,
+   0.54
+  ],
+  "rim": [
+   1.0,
+   0.68,
+   0.4
+  ]
+ },
+ "materials": [
+  {
+   "name": "MP_Factory_floor",
+   "color": [
+    0.4118,
+    0.4039,
+    0.3843
+   ],
+   "metallic": 0.0,
+   "roughness": 0.88,
+   "surface": "Concrete"
+  },
+  {
+   "name": "MP_Factory_floor_alt",
+   "color": [
+    0.4824,
+    0.4706,
+    0.4431
+   ],
+   "metallic": 0.0,
+   "roughness": 0.86,
+   "surface": "Concrete"
+  },
+  {
+   "name": "MP_Factory_floor_line",
+   "color": [
+    0.851,
+    0.6039,
+    0.2078
+   ],
+   "metallic": 0.0,
+   "roughness": 0.74,
+   "surface": "Concrete"
+  },
+  {
+   "name": "MP_Factory_wall",
+   "color": [
+    0.4824,
+    0.3647,
+    0.2784
+   ],
+   "metallic": 0.05,
+   "roughness": 0.84,
+   "surface": "Concrete"
+  },
+  {
+   "name": "MP_Factory_trim",
+   "color": [
+    0.2431,
+    0.1922,
+    0.1608
+   ],
+   "metallic": 0.15,
+   "roughness": 0.62,
+   "surface": "Concrete"
+  },
+  {
+   "name": "MP_Factory_perimeter",
+   "color": [
+    0.3686,
+    0.3412,
+    0.3059
+   ],
+   "metallic": 0.03,
+   "roughness": 0.86,
+   "surface": "Concrete"
+  },
+  {
+   "name": "MP_Factory_crate",
+   "color": [
+    0.5608,
+    0.4196,
+    0.2314
+   ],
+   "metallic": 0.0,
+   "roughness": 0.82,
+   "surface": "Metal"
+  },
+  {
+   "name": "MP_Factory_crate_trim",
+   "color": [
+    0.2745,
+    0.2,
+    0.1176
+   ],
+   "metallic": 0.18,
+   "roughness": 0.62,
+   "surface": "Metal"
+  },
+  {
+   "name": "MP_Factory_barrel",
+   "color": [
+    0.2471,
+    0.4784,
+    0.4627
+   ],
+   "metallic": 0.35,
+   "roughness": 0.52,
+   "surface": "Metal"
+  },
+  {
+   "name": "MP_Factory_barrier",
+   "color": [
+    0.7529,
+    0.4784,
+    0.1725
+   ],
+   "metallic": 0.05,
+   "roughness": 0.74,
+   "surface": "Concrete"
+  },
+  {
+   "name": "MP_Factory_pillar",
+   "color": [
+    0.5451,
+    0.4863,
+    0.4157
+   ],
+   "metallic": 0.04,
+   "roughness": 0.8,
+   "surface": "Concrete"
+  },
+  {
+   "name": "MP_Factory_accent",
+   "color": [
+    0.898,
+    0.5373,
+    0.1843
+   ],
+   "metallic": 0.1,
+   "roughness": 0.58,
+   "surface": "Concrete"
+  },
+  {
+   "name": "MP_Factory_metal",
+   "color": [
+    0.6039,
+    0.6314,
+    0.6471
+   ],
+   "metallic": 0.82,
+   "roughness": 0.34,
+   "surface": "Metal"
+  },
+  {
+   "name": "MP_Factory_glass",
+   "color": [
+    0.3608,
+    0.4784,
+    0.502
+   ],
+   "metallic": 0.4,
+   "roughness": 0.14,
+   "surface": "Glass"
+  },
+  {
+   "name": "MP_Factory_special",
+   "color": [
+    0.3412,
+    0.4157,
+    0.4549
+   ],
+   "metallic": 0.05,
+   "roughness": 0.82,
+   "surface": "Metal"
+  },
+  {
+   "name": "MP_Factory_special_trim",
+   "color": [
+    0.1843,
+    0.2275,
+    0.2549
+   ],
+   "metallic": 0.15,
+   "roughness": 0.68,
+   "surface": "Metal"
+  },
+  {
+   "name": "MP_Factory_special_top",
+   "color": [
+    0.8392,
+    0.5412,
+    0.1804
+   ],
+   "metallic": 0.0,
+   "roughness": 0.86,
+   "surface": "Metal"
+  },
+  {
+   "name": "MP_Factory_roof",
+   "color": [
+    0.2549,
+    0.2275,
+    0.2039
+   ],
+   "metallic": 0.05,
+   "roughness": 0.76,
+   "surface": "Concrete"
+  }
+ ],
+ "boxes": [
+  {
+   "name": "Floor_LoadingLane",
+   "center": [
+    0.0,
+    0.008,
+    0.0
+   ],
+   "size": [
+    6.8,
+    0.02,
+    49.0
+   ],
+   "material": "MP_Factory_floor_alt",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Floor_HazardL",
+   "center": [
+    -2.95,
+    0.008,
+    0.0
+   ],
+   "size": [
+    0.3,
+    0.02,
+    49.0
+   ],
+   "material": "MP_Factory_floor_line",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Floor_HazardR",
+   "center": [
+    2.95,
+    0.008,
+    0.0
+   ],
+   "size": [
+    0.3,
+    0.02,
+    49.0
+   ],
+   "material": "MP_Factory_floor_line",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Floor_BayMark_0",
+   "center": [
+    0.0,
+    0.008,
+    -16.0
+   ],
+   "size": [
+    56.0,
+    0.02,
+    0.28
+   ],
+   "material": "MP_Factory_floor_line",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Floor_BayMark_1",
+   "center": [
+    0.0,
+    0.008,
+    -8.0
+   ],
+   "size": [
+    56.0,
+    0.02,
+    0.28
+   ],
+   "material": "MP_Factory_floor_line",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Floor_BayMark_2",
+   "center": [
+    0.0,
+    0.008,
+    0.0
+   ],
+   "size": [
+    56.0,
+    0.02,
+    0.28
+   ],
+   "material": "MP_Factory_floor_line",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Floor_BayMark_3",
+   "center": [
+    0.0,
+    0.008,
+    8.0
+   ],
+   "size": [
+    56.0,
+    0.02,
+    0.28
+   ],
+   "material": "MP_Factory_floor_line",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Floor_BayMark_4",
+   "center": [
+    0.0,
+    0.008,
+    16.0
+   ],
+   "size": [
+    56.0,
+    0.02,
+    0.28
+   ],
+   "material": "MP_Factory_floor_line",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePad_A",
+   "center": [
+    26.0,
+    0.011,
+    -8.0
+   ],
+   "size": [
+    5.2,
+    0.022,
+    5.2
+   ],
+   "material": "MP_Factory_accent",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePost_A_-1_-1",
+   "center": [
+    23.55,
+    0.5,
+    -10.45
+   ],
+   "size": [
+    0.2,
+    1.0,
+    0.2
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePostCap_A_-1_-1",
+   "center": [
+    23.55,
+    1.04,
+    -10.45
+   ],
+   "size": [
+    0.3,
+    0.1,
+    0.3
+   ],
+   "material": "MP_Factory_accent",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePost_A_-1_1",
+   "center": [
+    23.55,
+    0.5,
+    -5.55
+   ],
+   "size": [
+    0.2,
+    1.0,
+    0.2
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePostCap_A_-1_1",
+   "center": [
+    23.55,
+    1.04,
+    -5.55
+   ],
+   "size": [
+    0.3,
+    0.1,
+    0.3
+   ],
+   "material": "MP_Factory_accent",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePost_A_1_-1",
+   "center": [
+    28.45,
+    0.5,
+    -10.45
+   ],
+   "size": [
+    0.2,
+    1.0,
+    0.2
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePostCap_A_1_-1",
+   "center": [
+    28.45,
+    1.04,
+    -10.45
+   ],
+   "size": [
+    0.3,
+    0.1,
+    0.3
+   ],
+   "material": "MP_Factory_accent",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePost_A_1_1",
+   "center": [
+    28.45,
+    0.5,
+    -5.55
+   ],
+   "size": [
+    0.2,
+    1.0,
+    0.2
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePostCap_A_1_1",
+   "center": [
+    28.45,
+    1.04,
+    -5.55
+   ],
+   "size": [
+    0.3,
+    0.1,
+    0.3
+   ],
+   "material": "MP_Factory_accent",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePad_B",
+   "center": [
+    -26.0,
+    0.011,
+    -8.0
+   ],
+   "size": [
+    5.2,
+    0.022,
+    5.2
+   ],
+   "material": "MP_Factory_accent",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePost_B_-1_-1",
+   "center": [
+    -28.45,
+    0.5,
+    -10.45
+   ],
+   "size": [
+    0.2,
+    1.0,
+    0.2
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePostCap_B_-1_-1",
+   "center": [
+    -28.45,
+    1.04,
+    -10.45
+   ],
+   "size": [
+    0.3,
+    0.1,
+    0.3
+   ],
+   "material": "MP_Factory_accent",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePost_B_-1_1",
+   "center": [
+    -28.45,
+    0.5,
+    -5.55
+   ],
+   "size": [
+    0.2,
+    1.0,
+    0.2
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePostCap_B_-1_1",
+   "center": [
+    -28.45,
+    1.04,
+    -5.55
+   ],
+   "size": [
+    0.3,
+    0.1,
+    0.3
+   ],
+   "material": "MP_Factory_accent",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePost_B_1_-1",
+   "center": [
+    -23.55,
+    0.5,
+    -10.45
+   ],
+   "size": [
+    0.2,
+    1.0,
+    0.2
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePostCap_B_1_-1",
+   "center": [
+    -23.55,
+    1.04,
+    -10.45
+   ],
+   "size": [
+    0.3,
+    0.1,
+    0.3
+   ],
+   "material": "MP_Factory_accent",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePost_B_1_1",
+   "center": [
+    -23.55,
+    0.5,
+    -5.55
+   ],
+   "size": [
+    0.2,
+    1.0,
+    0.2
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePostCap_B_1_1",
+   "center": [
+    -23.55,
+    1.04,
+    -5.55
+   ],
+   "size": [
+    0.3,
+    0.1,
+    0.3
+   ],
+   "material": "MP_Factory_accent",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_0_4",
+   "center": [
+    -12.0,
+    1.8,
+    24.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_0_4",
+   "center": [
+    -12.0,
+    3.675,
+    24.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_0_4",
+   "center": [
+    -12.0,
+    0.16,
+    24.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_0_5",
+   "center": [
+    -8.0,
+    1.8,
+    24.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_0_5",
+   "center": [
+    -8.0,
+    3.675,
+    24.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_0_5",
+   "center": [
+    -8.0,
+    0.16,
+    24.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_0_9",
+   "center": [
+    8.0,
+    1.8,
+    24.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_0_9",
+   "center": [
+    8.0,
+    3.675,
+    24.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_0_9",
+   "center": [
+    8.0,
+    0.16,
+    24.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_0_10",
+   "center": [
+    12.0,
+    1.8,
+    24.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_0_10",
+   "center": [
+    12.0,
+    3.675,
+    24.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_0_10",
+   "center": [
+    12.0,
+    0.16,
+    24.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Crate_1_3",
+   "center": [
+    -16.0,
+    0.75,
+    20.0
+   ],
+   "size": [
+    1.55,
+    1.5,
+    1.55
+   ],
+   "material": "MP_Factory_crate",
+   "collider": true,
+   "surface": "Metal"
+  },
+  {
+   "name": "CrateBand_1_3",
+   "center": [
+    -16.0,
+    1.06,
+    20.0
+   ],
+   "size": [
+    1.61,
+    0.16,
+    1.61
+   ],
+   "material": "MP_Factory_crate_trim",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "CrateLid_1_3",
+   "center": [
+    -16.0,
+    1.53,
+    20.0
+   ],
+   "size": [
+    1.64,
+    0.12,
+    1.64
+   ],
+   "material": "MP_Factory_crate_trim",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "Wall_1_4",
+   "center": [
+    -12.0,
+    1.8,
+    20.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_1_4",
+   "center": [
+    -12.0,
+    3.675,
+    20.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_1_4",
+   "center": [
+    -12.0,
+    0.16,
+    20.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Pillar_1_7",
+   "center": [
+    0.0,
+    2.075,
+    20.0
+   ],
+   "size": [
+    1.08,
+    4.15,
+    1.08
+   ],
+   "material": "MP_Factory_pillar",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PillarBase_1_7",
+   "center": [
+    0.0,
+    0.2,
+    20.0
+   ],
+   "size": [
+    1.34,
+    0.4,
+    1.34
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PillarCap_1_7",
+   "center": [
+    0.0,
+    4.29,
+    20.0
+   ],
+   "size": [
+    1.4,
+    0.28,
+    1.4
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_1_10",
+   "center": [
+    12.0,
+    1.8,
+    20.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_1_10",
+   "center": [
+    12.0,
+    3.675,
+    20.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_1_10",
+   "center": [
+    12.0,
+    0.16,
+    20.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Crate_1_11",
+   "center": [
+    16.0,
+    0.75,
+    20.0
+   ],
+   "size": [
+    1.55,
+    1.5,
+    1.55
+   ],
+   "material": "MP_Factory_crate",
+   "collider": true,
+   "surface": "Metal"
+  },
+  {
+   "name": "CrateBand_1_11",
+   "center": [
+    16.0,
+    1.06,
+    20.0
+   ],
+   "size": [
+    1.61,
+    0.16,
+    1.61
+   ],
+   "material": "MP_Factory_crate_trim",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "CrateLid_1_11",
+   "center": [
+    16.0,
+    1.53,
+    20.0
+   ],
+   "size": [
+    1.64,
+    0.12,
+    1.64
+   ],
+   "material": "MP_Factory_crate_trim",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "Wall_2_2",
+   "center": [
+    -20.0,
+    1.8,
+    16.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_2_2",
+   "center": [
+    -20.0,
+    3.675,
+    16.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_2_2",
+   "center": [
+    -20.0,
+    0.16,
+    16.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_2_3",
+   "center": [
+    -16.0,
+    1.8,
+    16.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_2_3",
+   "center": [
+    -16.0,
+    3.675,
+    16.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_2_3",
+   "center": [
+    -16.0,
+    0.16,
+    16.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_2_4",
+   "center": [
+    -12.0,
+    1.8,
+    16.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_2_4",
+   "center": [
+    -12.0,
+    3.675,
+    16.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_2_4",
+   "center": [
+    -12.0,
+    0.16,
+    16.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_2_10",
+   "center": [
+    12.0,
+    1.8,
+    16.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_2_10",
+   "center": [
+    12.0,
+    3.675,
+    16.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_2_10",
+   "center": [
+    12.0,
+    0.16,
+    16.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_2_11",
+   "center": [
+    16.0,
+    1.8,
+    16.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_2_11",
+   "center": [
+    16.0,
+    3.675,
+    16.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_2_11",
+   "center": [
+    16.0,
+    0.16,
+    16.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_2_13",
+   "center": [
+    24.0,
+    1.8,
+    16.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_2_13",
+   "center": [
+    24.0,
+    3.675,
+    16.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_2_13",
+   "center": [
+    24.0,
+    0.16,
+    16.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_3_0",
+   "center": [
+    -28.0,
+    1.8,
+    12.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_3_0",
+   "center": [
+    -28.0,
+    3.675,
+    12.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_3_0",
+   "center": [
+    -28.0,
+    0.16,
+    12.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_3_2",
+   "center": [
+    -20.0,
+    1.8,
+    12.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_3_2",
+   "center": [
+    -20.0,
+    3.675,
+    12.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_3_2",
+   "center": [
+    -20.0,
+    0.16,
+    12.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Crate_3_5",
+   "center": [
+    -8.0,
+    0.75,
+    12.0
+   ],
+   "size": [
+    1.55,
+    1.5,
+    1.55
+   ],
+   "material": "MP_Factory_crate",
+   "collider": true,
+   "surface": "Metal"
+  },
+  {
+   "name": "CrateBand_3_5",
+   "center": [
+    -8.0,
+    1.06,
+    12.0
+   ],
+   "size": [
+    1.61,
+    0.16,
+    1.61
+   ],
+   "material": "MP_Factory_crate_trim",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "CrateLid_3_5",
+   "center": [
+    -8.0,
+    1.53,
+    12.0
+   ],
+   "size": [
+    1.64,
+    0.12,
+    1.64
+   ],
+   "material": "MP_Factory_crate_trim",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "Crate_3_7",
+   "center": [
+    0.0,
+    0.75,
+    12.0
+   ],
+   "size": [
+    1.55,
+    1.5,
+    1.55
+   ],
+   "material": "MP_Factory_crate",
+   "collider": true,
+   "surface": "Metal"
+  },
+  {
+   "name": "CrateBand_3_7",
+   "center": [
+    0.0,
+    1.06,
+    12.0
+   ],
+   "size": [
+    1.61,
+    0.16,
+    1.61
+   ],
+   "material": "MP_Factory_crate_trim",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "CrateLid_3_7",
+   "center": [
+    0.0,
+    1.53,
+    12.0
+   ],
+   "size": [
+    1.64,
+    0.12,
+    1.64
+   ],
+   "material": "MP_Factory_crate_trim",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "Wall_3_11",
+   "center": [
+    16.0,
+    1.8,
+    12.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_3_11",
+   "center": [
+    16.0,
+    3.675,
+    12.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_3_11",
+   "center": [
+    16.0,
+    0.16,
+    12.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_3_13",
+   "center": [
+    24.0,
+    1.8,
+    12.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_3_13",
+   "center": [
+    24.0,
+    3.675,
+    12.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_3_13",
+   "center": [
+    24.0,
+    0.16,
+    12.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_4_0",
+   "center": [
+    -28.0,
+    1.8,
+    8.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_4_0",
+   "center": [
+    -28.0,
+    3.675,
+    8.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_4_0",
+   "center": [
+    -28.0,
+    0.16,
+    8.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_4_4",
+   "center": [
+    -12.0,
+    1.8,
+    8.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_4_4",
+   "center": [
+    -12.0,
+    3.675,
+    8.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_4_4",
+   "center": [
+    -12.0,
+    0.16,
+    8.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_4_5",
+   "center": [
+    -8.0,
+    1.8,
+    8.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_4_5",
+   "center": [
+    -8.0,
+    3.675,
+    8.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_4_5",
+   "center": [
+    -8.0,
+    0.16,
+    8.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_4_9",
+   "center": [
+    8.0,
+    1.8,
+    8.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_4_9",
+   "center": [
+    8.0,
+    3.675,
+    8.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_4_9",
+   "center": [
+    8.0,
+    0.16,
+    8.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_4_13",
+   "center": [
+    24.0,
+    1.8,
+    8.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_4_13",
+   "center": [
+    24.0,
+    3.675,
+    8.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_4_13",
+   "center": [
+    24.0,
+    0.16,
+    8.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_4_14",
+   "center": [
+    28.0,
+    1.8,
+    8.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_4_14",
+   "center": [
+    28.0,
+    3.675,
+    8.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_4_14",
+   "center": [
+    28.0,
+    0.16,
+    8.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_5_0",
+   "center": [
+    -28.0,
+    1.8,
+    4.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_5_0",
+   "center": [
+    -28.0,
+    3.675,
+    4.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_5_0",
+   "center": [
+    -28.0,
+    0.16,
+    4.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_5_1",
+   "center": [
+    -24.0,
+    1.8,
+    4.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_5_1",
+   "center": [
+    -24.0,
+    3.675,
+    4.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_5_1",
+   "center": [
+    -24.0,
+    0.16,
+    4.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_5_4",
+   "center": [
+    -12.0,
+    1.8,
+    4.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_5_4",
+   "center": [
+    -12.0,
+    3.675,
+    4.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_5_4",
+   "center": [
+    -12.0,
+    0.16,
+    4.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Barrier_5_7",
+   "center": [
+    0.0,
+    0.53,
+    4.0
+   ],
+   "size": [
+    2.9,
+    1.06,
+    0.72
+   ],
+   "material": "MP_Factory_barrier",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "BarrierCap_5_7",
+   "center": [
+    0.0,
+    1.1,
+    4.0
+   ],
+   "size": [
+    3.02,
+    0.14,
+    0.82
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_5_10",
+   "center": [
+    12.0,
+    1.8,
+    4.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_5_10",
+   "center": [
+    12.0,
+    3.675,
+    4.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_5_10",
+   "center": [
+    12.0,
+    0.16,
+    4.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_5_13",
+   "center": [
+    24.0,
+    1.8,
+    4.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_5_13",
+   "center": [
+    24.0,
+    3.675,
+    4.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_5_13",
+   "center": [
+    24.0,
+    0.16,
+    4.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_5_14",
+   "center": [
+    28.0,
+    1.8,
+    4.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_5_14",
+   "center": [
+    28.0,
+    3.675,
+    4.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_5_14",
+   "center": [
+    28.0,
+    0.16,
+    4.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Crate_6_3",
+   "center": [
+    -16.0,
+    0.75,
+    0.0
+   ],
+   "size": [
+    1.55,
+    1.5,
+    1.55
+   ],
+   "material": "MP_Factory_crate",
+   "collider": true,
+   "surface": "Metal"
+  },
+  {
+   "name": "CrateBand_6_3",
+   "center": [
+    -16.0,
+    1.06,
+    0.0
+   ],
+   "size": [
+    1.61,
+    0.16,
+    1.61
+   ],
+   "material": "MP_Factory_crate_trim",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "CrateLid_6_3",
+   "center": [
+    -16.0,
+    1.53,
+    0.0
+   ],
+   "size": [
+    1.64,
+    0.12,
+    1.64
+   ],
+   "material": "MP_Factory_crate_trim",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "Wall_6_6",
+   "center": [
+    -4.0,
+    1.8,
+    0.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_6_6",
+   "center": [
+    -4.0,
+    3.675,
+    0.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_6_6",
+   "center": [
+    -4.0,
+    0.16,
+    0.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_6_7",
+   "center": [
+    0.0,
+    1.8,
+    0.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_6_7",
+   "center": [
+    0.0,
+    3.675,
+    0.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_6_7",
+   "center": [
+    0.0,
+    0.16,
+    0.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_6_8",
+   "center": [
+    4.0,
+    1.8,
+    0.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_6_8",
+   "center": [
+    4.0,
+    3.675,
+    0.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_6_8",
+   "center": [
+    4.0,
+    0.16,
+    0.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Crate_6_11",
+   "center": [
+    16.0,
+    0.75,
+    0.0
+   ],
+   "size": [
+    1.55,
+    1.5,
+    1.55
+   ],
+   "material": "MP_Factory_crate",
+   "collider": true,
+   "surface": "Metal"
+  },
+  {
+   "name": "CrateBand_6_11",
+   "center": [
+    16.0,
+    1.06,
+    0.0
+   ],
+   "size": [
+    1.61,
+    0.16,
+    1.61
+   ],
+   "material": "MP_Factory_crate_trim",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "CrateLid_6_11",
+   "center": [
+    16.0,
+    1.53,
+    0.0
+   ],
+   "size": [
+    1.64,
+    0.12,
+    1.64
+   ],
+   "material": "MP_Factory_crate_trim",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "Wall_7_5",
+   "center": [
+    -8.0,
+    1.8,
+    -4.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_7_5",
+   "center": [
+    -8.0,
+    3.675,
+    -4.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_7_5",
+   "center": [
+    -8.0,
+    0.16,
+    -4.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_7_9",
+   "center": [
+    8.0,
+    1.8,
+    -4.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_7_9",
+   "center": [
+    8.0,
+    3.675,
+    -4.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_7_9",
+   "center": [
+    8.0,
+    0.16,
+    -4.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Crate_8_2",
+   "center": [
+    -20.0,
+    0.75,
+    -8.0
+   ],
+   "size": [
+    1.55,
+    1.5,
+    1.55
+   ],
+   "material": "MP_Factory_crate",
+   "collider": true,
+   "surface": "Metal"
+  },
+  {
+   "name": "CrateBand_8_2",
+   "center": [
+    -20.0,
+    1.06,
+    -8.0
+   ],
+   "size": [
+    1.61,
+    0.16,
+    1.61
+   ],
+   "material": "MP_Factory_crate_trim",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "CrateLid_8_2",
+   "center": [
+    -20.0,
+    1.53,
+    -8.0
+   ],
+   "size": [
+    1.64,
+    0.12,
+    1.64
+   ],
+   "material": "MP_Factory_crate_trim",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "Wall_8_6",
+   "center": [
+    -4.0,
+    1.8,
+    -8.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_8_6",
+   "center": [
+    -4.0,
+    3.675,
+    -8.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_8_6",
+   "center": [
+    -4.0,
+    0.16,
+    -8.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Pillar_8_7",
+   "center": [
+    0.0,
+    2.075,
+    -8.0
+   ],
+   "size": [
+    1.08,
+    4.15,
+    1.08
+   ],
+   "material": "MP_Factory_pillar",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PillarBase_8_7",
+   "center": [
+    0.0,
+    0.2,
+    -8.0
+   ],
+   "size": [
+    1.34,
+    0.4,
+    1.34
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PillarCap_8_7",
+   "center": [
+    0.0,
+    4.29,
+    -8.0
+   ],
+   "size": [
+    1.4,
+    0.28,
+    1.4
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_8_8",
+   "center": [
+    4.0,
+    1.8,
+    -8.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_8_8",
+   "center": [
+    4.0,
+    3.675,
+    -8.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_8_8",
+   "center": [
+    4.0,
+    0.16,
+    -8.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Crate_8_12",
+   "center": [
+    20.0,
+    0.75,
+    -8.0
+   ],
+   "size": [
+    1.55,
+    1.5,
+    1.55
+   ],
+   "material": "MP_Factory_crate",
+   "collider": true,
+   "surface": "Metal"
+  },
+  {
+   "name": "CrateBand_8_12",
+   "center": [
+    20.0,
+    1.06,
+    -8.0
+   ],
+   "size": [
+    1.61,
+    0.16,
+    1.61
+   ],
+   "material": "MP_Factory_crate_trim",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "CrateLid_8_12",
+   "center": [
+    20.0,
+    1.53,
+    -8.0
+   ],
+   "size": [
+    1.64,
+    0.12,
+    1.64
+   ],
+   "material": "MP_Factory_crate_trim",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "Pillar_9_7",
+   "center": [
+    0.0,
+    2.075,
+    -12.0
+   ],
+   "size": [
+    1.08,
+    4.15,
+    1.08
+   ],
+   "material": "MP_Factory_pillar",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PillarBase_9_7",
+   "center": [
+    0.0,
+    0.2,
+    -12.0
+   ],
+   "size": [
+    1.34,
+    0.4,
+    1.34
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PillarCap_9_7",
+   "center": [
+    0.0,
+    4.29,
+    -12.0
+   ],
+   "size": [
+    1.4,
+    0.28,
+    1.4
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_10_0",
+   "center": [
+    -28.0,
+    1.8,
+    -16.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_10_0",
+   "center": [
+    -28.0,
+    3.675,
+    -16.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_10_0",
+   "center": [
+    -28.0,
+    0.16,
+    -16.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_10_2",
+   "center": [
+    -20.0,
+    1.8,
+    -16.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_10_2",
+   "center": [
+    -20.0,
+    3.675,
+    -16.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_10_2",
+   "center": [
+    -20.0,
+    0.16,
+    -16.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_10_3",
+   "center": [
+    -16.0,
+    1.8,
+    -16.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_10_3",
+   "center": [
+    -16.0,
+    3.675,
+    -16.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_10_3",
+   "center": [
+    -16.0,
+    0.16,
+    -16.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Crate_10_6",
+   "center": [
+    -4.0,
+    0.75,
+    -16.0
+   ],
+   "size": [
+    1.55,
+    1.5,
+    1.55
+   ],
+   "material": "MP_Factory_crate",
+   "collider": true,
+   "surface": "Metal"
+  },
+  {
+   "name": "CrateBand_10_6",
+   "center": [
+    -4.0,
+    1.06,
+    -16.0
+   ],
+   "size": [
+    1.61,
+    0.16,
+    1.61
+   ],
+   "material": "MP_Factory_crate_trim",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "CrateLid_10_6",
+   "center": [
+    -4.0,
+    1.53,
+    -16.0
+   ],
+   "size": [
+    1.64,
+    0.12,
+    1.64
+   ],
+   "material": "MP_Factory_crate_trim",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "Crate_10_8",
+   "center": [
+    4.0,
+    0.75,
+    -16.0
+   ],
+   "size": [
+    1.55,
+    1.5,
+    1.55
+   ],
+   "material": "MP_Factory_crate",
+   "collider": true,
+   "surface": "Metal"
+  },
+  {
+   "name": "CrateBand_10_8",
+   "center": [
+    4.0,
+    1.06,
+    -16.0
+   ],
+   "size": [
+    1.61,
+    0.16,
+    1.61
+   ],
+   "material": "MP_Factory_crate_trim",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "CrateLid_10_8",
+   "center": [
+    4.0,
+    1.53,
+    -16.0
+   ],
+   "size": [
+    1.64,
+    0.12,
+    1.64
+   ],
+   "material": "MP_Factory_crate_trim",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "Wall_10_11",
+   "center": [
+    16.0,
+    1.8,
+    -16.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_10_11",
+   "center": [
+    16.0,
+    3.675,
+    -16.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_10_11",
+   "center": [
+    16.0,
+    0.16,
+    -16.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_10_12",
+   "center": [
+    20.0,
+    1.8,
+    -16.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_10_12",
+   "center": [
+    20.0,
+    3.675,
+    -16.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_10_12",
+   "center": [
+    20.0,
+    0.16,
+    -16.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_10_14",
+   "center": [
+    28.0,
+    1.8,
+    -16.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_10_14",
+   "center": [
+    28.0,
+    3.675,
+    -16.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_10_14",
+   "center": [
+    28.0,
+    0.16,
+    -16.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_11_0",
+   "center": [
+    -28.0,
+    1.8,
+    -20.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_11_0",
+   "center": [
+    -28.0,
+    3.675,
+    -20.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_11_0",
+   "center": [
+    -28.0,
+    0.16,
+    -20.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_11_5",
+   "center": [
+    -8.0,
+    1.8,
+    -20.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_11_5",
+   "center": [
+    -8.0,
+    3.675,
+    -20.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_11_5",
+   "center": [
+    -8.0,
+    0.16,
+    -20.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_11_9",
+   "center": [
+    8.0,
+    1.8,
+    -20.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_11_9",
+   "center": [
+    8.0,
+    3.675,
+    -20.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_11_9",
+   "center": [
+    8.0,
+    0.16,
+    -20.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_11_14",
+   "center": [
+    28.0,
+    1.8,
+    -20.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_11_14",
+   "center": [
+    28.0,
+    3.675,
+    -20.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_11_14",
+   "center": [
+    28.0,
+    0.16,
+    -20.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_12_4",
+   "center": [
+    -12.0,
+    1.8,
+    -24.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_12_4",
+   "center": [
+    -12.0,
+    3.675,
+    -24.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_12_4",
+   "center": [
+    -12.0,
+    0.16,
+    -24.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_12_5",
+   "center": [
+    -8.0,
+    1.8,
+    -24.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_12_5",
+   "center": [
+    -8.0,
+    3.675,
+    -24.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_12_5",
+   "center": [
+    -8.0,
+    0.16,
+    -24.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_12_9",
+   "center": [
+    8.0,
+    1.8,
+    -24.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_12_9",
+   "center": [
+    8.0,
+    3.675,
+    -24.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_12_9",
+   "center": [
+    8.0,
+    0.16,
+    -24.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_12_10",
+   "center": [
+    12.0,
+    1.8,
+    -24.0
+   ],
+   "size": [
+    3.94,
+    3.6,
+    3.94
+   ],
+   "material": "MP_Factory_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_12_10",
+   "center": [
+    12.0,
+    3.675,
+    -24.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_12_10",
+   "center": [
+    12.0,
+    0.16,
+    -24.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Perimeter_N",
+   "center": [
+    0.0,
+    2.1,
+    26.36
+   ],
+   "size": [
+    61.44,
+    4.2,
+    0.72
+   ],
+   "material": "MP_Factory_perimeter",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Perimeter_S",
+   "center": [
+    0.0,
+    2.1,
+    -26.36
+   ],
+   "size": [
+    61.44,
+    4.2,
+    0.72
+   ],
+   "material": "MP_Factory_perimeter",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Perimeter_E",
+   "center": [
+    30.36,
+    2.1,
+    0.0
+   ],
+   "size": [
+    0.72,
+    4.2,
+    52.0
+   ],
+   "material": "MP_Factory_perimeter",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Perimeter_W",
+   "center": [
+    -30.36,
+    2.1,
+    0.0
+   ],
+   "size": [
+    0.72,
+    4.2,
+    52.0
+   ],
+   "material": "MP_Factory_perimeter",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PerimeterTrim_N",
+   "center": [
+    0.0,
+    4.28,
+    26.36
+   ],
+   "size": [
+    61.56,
+    0.16,
+    0.84
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PerimeterTrim_S",
+   "center": [
+    0.0,
+    4.28,
+    -26.36
+   ],
+   "size": [
+    61.56,
+    0.16,
+    0.84
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PerimeterTrim_E",
+   "center": [
+    30.36,
+    4.28,
+    0.0
+   ],
+   "size": [
+    0.84,
+    0.16,
+    52.12
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PerimeterTrim_W",
+   "center": [
+    -30.36,
+    4.28,
+    0.0
+   ],
+   "size": [
+    0.84,
+    0.16,
+    52.12
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CornerPost_-1_-1",
+   "center": [
+    -30.42,
+    2.45,
+    -26.42
+   ],
+   "size": [
+    1.25,
+    4.9,
+    1.25
+   ],
+   "material": "MP_Factory_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CornerPostCap_-1_-1",
+   "center": [
+    -30.42,
+    5.06,
+    -26.42
+   ],
+   "size": [
+    1.45,
+    0.22,
+    1.45
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CornerPost_-1_1",
+   "center": [
+    -30.42,
+    2.45,
+    26.42
+   ],
+   "size": [
+    1.25,
+    4.9,
+    1.25
+   ],
+   "material": "MP_Factory_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CornerPostCap_-1_1",
+   "center": [
+    -30.42,
+    5.06,
+    26.42
+   ],
+   "size": [
+    1.45,
+    0.22,
+    1.45
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CornerPost_1_-1",
+   "center": [
+    30.42,
+    2.45,
+    -26.42
+   ],
+   "size": [
+    1.25,
+    4.9,
+    1.25
+   ],
+   "material": "MP_Factory_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CornerPostCap_1_-1",
+   "center": [
+    30.42,
+    5.06,
+    -26.42
+   ],
+   "size": [
+    1.45,
+    0.22,
+    1.45
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CornerPost_1_1",
+   "center": [
+    30.42,
+    2.45,
+    26.42
+   ],
+   "size": [
+    1.25,
+    4.9,
+    1.25
+   ],
+   "material": "MP_Factory_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CornerPostCap_1_1",
+   "center": [
+    30.42,
+    5.06,
+    26.42
+   ],
+   "size": [
+    1.45,
+    0.22,
+    1.45
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "BoilerHouse",
+   "center": [
+    -32.4,
+    2.1,
+    -6.0
+   ],
+   "size": [
+    3.6,
+    4.2,
+    9.0
+   ],
+   "material": "MP_Factory_wall",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "BoilerRoof",
+   "center": [
+    -32.4,
+    4.35,
+    -6.0
+   ],
+   "size": [
+    4.0,
+    0.3,
+    9.4
+   ],
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "BoilerWindowA",
+   "center": [
+    -30.56,
+    2.5,
+    -8.2
+   ],
+   "size": [
+    0.1,
+    1.1,
+    1.8
+   ],
+   "material": "MP_Factory_glass",
+   "collider": false,
+   "surface": "Glass"
+  },
+  {
+   "name": "BoilerWindowB",
+   "center": [
+    -30.56,
+    2.5,
+    -3.8
+   ],
+   "size": [
+    0.1,
+    1.1,
+    1.8
+   ],
+   "material": "MP_Factory_glass",
+   "collider": false,
+   "surface": "Glass"
+  }
+ ],
+ "cylinders": [
+  {
+   "name": "Barrel_8_4",
+   "center": [
+    -12.0,
+    0.66,
+    -8.0
+   ],
+   "radius": 0.56,
+   "height": 1.32,
+   "segments": 12,
+   "material": "MP_Factory_barrel",
+   "collider": true,
+   "surface": "Metal"
+  },
+  {
+   "name": "BarrelRing_8_4_0",
+   "center": [
+    -12.0,
+    0.255,
+    -8.0
+   ],
+   "radius": 0.61,
+   "height": 0.11,
+   "segments": 12,
+   "material": "MP_Factory_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "BarrelRing_8_4_1",
+   "center": [
+    -12.0,
+    1.075,
+    -8.0
+   ],
+   "radius": 0.61,
+   "height": 0.11,
+   "segments": 12,
+   "material": "MP_Factory_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "Barrel_8_10",
+   "center": [
+    12.0,
+    0.66,
+    -8.0
+   ],
+   "radius": 0.56,
+   "height": 1.32,
+   "segments": 12,
+   "material": "MP_Factory_barrel",
+   "collider": true,
+   "surface": "Metal"
+  },
+  {
+   "name": "BarrelRing_8_10_0",
+   "center": [
+    12.0,
+    0.255,
+    -8.0
+   ],
+   "radius": 0.61,
+   "height": 0.11,
+   "segments": 12,
+   "material": "MP_Factory_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "BarrelRing_8_10_1",
+   "center": [
+    12.0,
+    1.075,
+    -8.0
+   ],
+   "radius": 0.61,
+   "height": 0.11,
+   "segments": 12,
+   "material": "MP_Factory_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "Smokestack_0",
+   "center": [
+    -24.0,
+    5.5,
+    28.6
+   ],
+   "radius": 1.15,
+   "height": 11.0,
+   "segments": 16,
+   "material": "MP_Factory_wall",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SmokestackBand_0_0",
+   "center": [
+    -24.0,
+    2.38,
+    28.6
+   ],
+   "radius": 1.22,
+   "height": 0.36,
+   "segments": 16,
+   "material": "MP_Factory_barrier",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SmokestackBand_0_1",
+   "center": [
+    -24.0,
+    5.38,
+    28.6
+   ],
+   "radius": 1.22,
+   "height": 0.36,
+   "segments": 16,
+   "material": "MP_Factory_barrier",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SmokestackBand_0_2",
+   "center": [
+    -24.0,
+    8.38,
+    28.6
+   ],
+   "radius": 1.22,
+   "height": 0.36,
+   "segments": 16,
+   "material": "MP_Factory_barrier",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SmokestackLip_0",
+   "center": [
+    -24.0,
+    11.025,
+    28.6
+   ],
+   "radius": 1.3,
+   "height": 0.45,
+   "segments": 16,
+   "material": "MP_Factory_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "Smokestack_1",
+   "center": [
+    24.0,
+    5.5,
+    28.6
+   ],
+   "radius": 1.15,
+   "height": 11.0,
+   "segments": 16,
+   "material": "MP_Factory_wall",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SmokestackBand_1_0",
+   "center": [
+    24.0,
+    2.38,
+    28.6
+   ],
+   "radius": 1.22,
+   "height": 0.36,
+   "segments": 16,
+   "material": "MP_Factory_barrier",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SmokestackBand_1_1",
+   "center": [
+    24.0,
+    5.38,
+    28.6
+   ],
+   "radius": 1.22,
+   "height": 0.36,
+   "segments": 16,
+   "material": "MP_Factory_barrier",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SmokestackBand_1_2",
+   "center": [
+    24.0,
+    8.38,
+    28.6
+   ],
+   "radius": 1.22,
+   "height": 0.36,
+   "segments": 16,
+   "material": "MP_Factory_barrier",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SmokestackLip_1",
+   "center": [
+    24.0,
+    11.025,
+    28.6
+   ],
+   "radius": 1.3,
+   "height": 0.45,
+   "segments": 16,
+   "material": "MP_Factory_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "BoilerPipe_A",
+   "center": [
+    -31.6,
+    2.9,
+    -6.0
+   ],
+   "radius": 0.34,
+   "height": 5.8,
+   "segments": 10,
+   "material": "MP_Factory_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "BoilerPipe_B",
+   "center": [
+    -31.6,
+    3.2,
+    -3.0
+   ],
+   "radius": 0.26,
+   "height": 6.4,
+   "segments": 10,
+   "material": "MP_Factory_barrier",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "StorageTank_0",
+   "center": [
+    32.4,
+    2.3,
+    -8.0
+   ],
+   "radius": 1.6,
+   "height": 4.6,
+   "segments": 18,
+   "material": "MP_Factory_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "StorageTankBand_0",
+   "center": [
+    32.4,
+    2.65,
+    -8.0
+   ],
+   "radius": 1.66,
+   "height": 0.3,
+   "segments": 18,
+   "material": "MP_Factory_barrier",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "StorageTankCap_0",
+   "center": [
+    32.4,
+    4.72,
+    -8.0
+   ],
+   "radius": 1.25,
+   "height": 0.24,
+   "segments": 18,
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "StorageTank_1",
+   "center": [
+    32.4,
+    2.3,
+    2.0
+   ],
+   "radius": 1.6,
+   "height": 4.6,
+   "segments": 18,
+   "material": "MP_Factory_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "StorageTankBand_1",
+   "center": [
+    32.4,
+    2.65,
+    2.0
+   ],
+   "radius": 1.66,
+   "height": 0.3,
+   "segments": 18,
+   "material": "MP_Factory_barrier",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "StorageTankCap_1",
+   "center": [
+    32.4,
+    4.72,
+    2.0
+   ],
+   "radius": 1.25,
+   "height": 0.24,
+   "segments": 18,
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "StorageTank_2",
+   "center": [
+    32.4,
+    2.3,
+    11.0
+   ],
+   "radius": 1.6,
+   "height": 4.6,
+   "segments": 18,
+   "material": "MP_Factory_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "StorageTankBand_2",
+   "center": [
+    32.4,
+    2.65,
+    11.0
+   ],
+   "radius": 1.66,
+   "height": 0.3,
+   "segments": 18,
+   "material": "MP_Factory_barrier",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "StorageTankCap_2",
+   "center": [
+    32.4,
+    4.72,
+    11.0
+   ],
+   "radius": 1.25,
+   "height": 0.24,
+   "segments": 18,
+   "material": "MP_Factory_trim",
+   "collider": false,
+   "surface": "Concrete"
+  }
+ ],
+ "spawns": [
+  {
+   "team": "CT",
+   "x": -28.0,
+   "y": 0.05,
+   "z": 24.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "CT",
+   "x": -24.0,
+   "y": 0.05,
+   "z": 24.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "CT",
+   "x": 24.0,
+   "y": 0.05,
+   "z": 24.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "CT",
+   "x": 28.0,
+   "y": 0.05,
+   "z": 24.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "CT",
+   "x": -28.0,
+   "y": 0.05,
+   "z": 20.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "CT",
+   "x": 28.0,
+   "y": 0.05,
+   "z": 20.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "CT",
+   "x": -28.0,
+   "y": 0.05,
+   "z": 16.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "CT",
+   "x": 28.0,
+   "y": 0.05,
+   "z": 16.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "T",
+   "x": -28.0,
+   "y": 0.05,
+   "z": -24.0,
+   "yaw": 0.0
+  },
+  {
+   "team": "T",
+   "x": -24.0,
+   "y": 0.05,
+   "z": -24.0,
+   "yaw": 0.0
+  },
+  {
+   "team": "T",
+   "x": 24.0,
+   "y": 0.05,
+   "z": -24.0,
+   "yaw": 0.0
+  },
+  {
+   "team": "T",
+   "x": 28.0,
+   "y": 0.05,
+   "z": -24.0,
+   "yaw": 0.0
+  },
+  {
+   "team": "None",
+   "x": 0.0,
+   "y": 0.05,
+   "z": 8.0,
+   "yaw": 0.0
+  },
+  {
+   "team": "None",
+   "x": -16.0,
+   "y": 0.05,
+   "z": -24.0,
+   "yaw": 90.0
+  },
+  {
+   "team": "None",
+   "x": 16.0,
+   "y": 0.05,
+   "z": -20.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "None",
+   "x": -24.0,
+   "y": 0.05,
+   "z": 8.0,
+   "yaw": 270.0
+  },
+  {
+   "team": "None",
+   "x": 16.0,
+   "y": 0.05,
+   "z": 24.0,
+   "yaw": 0.0
+  },
+  {
+   "team": "None",
+   "x": 20.0,
+   "y": 0.05,
+   "z": 4.0,
+   "yaw": 90.0
+  },
+  {
+   "team": "None",
+   "x": -16.0,
+   "y": 0.05,
+   "z": 24.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "None",
+   "x": -8.0,
+   "y": 0.05,
+   "z": -8.0,
+   "yaw": 270.0
+  }
+ ],
+ "sites": [
+  {
+   "name": "A",
+   "x": 26.0,
+   "y": 1.0,
+   "z": -8.0,
+   "radius": 5.0
+  },
+  {
+   "name": "B",
+   "x": -26.0,
+   "y": 1.0,
+   "z": -8.0,
+   "radius": 5.0
+  }
+ ],
+ "lights": [
+  {
+   "name": "PlantLamp_0",
+   "pos": [
+    -9.0,
+    3.3,
+    -10.0
+   ],
+   "color": [
+    1.0,
+    0.74,
+    0.48
+   ],
+   "range": 16.0,
+   "intensity": 1.3
+  },
+  {
+   "name": "PlantLamp_1",
+   "pos": [
+    9.0,
+    3.3,
+    10.0
+   ],
+   "color": [
+    1.0,
+    0.74,
+    0.48
+   ],
+   "range": 16.0,
+   "intensity": 1.3
+  },
+  {
+   "name": "PlantLamp_2",
+   "pos": [
+    0.0,
+    3.3,
+    0.0
+   ],
+   "color": [
+    1.0,
+    0.74,
+    0.48
+   ],
+   "range": 16.0,
+   "intensity": 1.3
+  },
+  {
+   "name": "PlantLamp_3",
+   "pos": [
+    0.0,
+    3.3,
+    18.0
+   ],
+   "color": [
+    1.0,
+    0.74,
+    0.48
+   ],
+   "range": 16.0,
+   "intensity": 1.3
+  }
+ ],
+ "boundsMin": [
+  -34.4,
+  -0.5,
+  -27.145
+ ],
+ "boundsMax": [
+  34.06,
+  11.25,
+  29.9
+ ],
+ "stats": {
+  "boxes": 234,
+  "cylinders": 27,
+  "lights": 4,
+  "vertices": 7350,
+  "triangles": 4476,
+  "colliders": 70,
+  "spawnsCT": 8,
+  "spawnsT": 4,
+  "spawnsFFA": 8
+ }
+}

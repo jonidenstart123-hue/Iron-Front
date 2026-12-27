@@ -1,0 +1,4837 @@
+{
+ "id": "Mansion",
+ "displayName": "Mansion",
+ "description": "Walled garden estate: clipped hedge maze, stone colonnades, fountains and two gravel bomb courts.",
+ "theme": "Mansion",
+ "tileSize": 4.0,
+ "cols": 15,
+ "rows": 13,
+ "width": 60.0,
+ "depth": 52.0,
+ "ground": {
+  "material": "MP_Mansion_floor",
+  "surface": "Concrete"
+ },
+ "audio": {
+  "ambienceKey": "amb_mansion_garden",
+  "musicKey": "matchMusic"
+ },
+ "environment": {
+  "fogColor": [
+   0.78,
+   0.74,
+   0.62
+  ],
+  "fogDensity": 0.008,
+  "ambientColor": [
+   0.53,
+   0.54,
+   0.45
+  ],
+  "sunColor": [
+   1.0,
+   0.9,
+   0.72
+  ],
+  "sunEuler": [
+   50.0,
+   -22.0,
+   0.0
+  ],
+  "sunIntensity": 1.2
+ },
+ "preview": {
+  "yaw": 33.0,
+  "pitch": 49.0,
+  "fovY": 28.0,
+  "bgTint": [
+   24,
+   27,
+   19
+  ],
+  "bgGlow": [
+   74,
+   82,
+   48
+  ],
+  "key": [
+   1.0,
+   0.94,
+   0.8
+  ],
+  "fill": [
+   0.7,
+   0.78,
+   0.62
+  ],
+  "rim": [
+   1.0,
+   0.84,
+   0.58
+  ]
+ },
+ "materials": [
+  {
+   "name": "MP_Mansion_floor",
+   "color": [
+    0.7255,
+    0.6784,
+    0.5725
+   ],
+   "metallic": 0.0,
+   "roughness": 0.88,
+   "surface": "Concrete"
+  },
+  {
+   "name": "MP_Mansion_floor_alt",
+   "color": [
+    0.6588,
+    0.6078,
+    0.4941
+   ],
+   "metallic": 0.0,
+   "roughness": 0.86,
+   "surface": "Concrete"
+  },
+  {
+   "name": "MP_Mansion_floor_line",
+   "color": [
+    0.4902,
+    0.4235,
+    0.3137
+   ],
+   "metallic": 0.0,
+   "roughness": 0.74,
+   "surface": "Concrete"
+  },
+  {
+   "name": "MP_Mansion_wall",
+   "color": [
+    0.7843,
+    0.7255,
+    0.6118
+   ],
+   "metallic": 0.05,
+   "roughness": 0.84,
+   "surface": "Concrete"
+  },
+  {
+   "name": "MP_Mansion_trim",
+   "color": [
+    0.4902,
+    0.4275,
+    0.3333
+   ],
+   "metallic": 0.15,
+   "roughness": 0.62,
+   "surface": "Concrete"
+  },
+  {
+   "name": "MP_Mansion_perimeter",
+   "color": [
+    0.651,
+    0.5882,
+    0.4745
+   ],
+   "metallic": 0.03,
+   "roughness": 0.86,
+   "surface": "Concrete"
+  },
+  {
+   "name": "MP_Mansion_crate",
+   "color": [
+    0.4784,
+    0.3647,
+    0.2353
+   ],
+   "metallic": 0.0,
+   "roughness": 0.82,
+   "surface": "Wood"
+  },
+  {
+   "name": "MP_Mansion_crate_trim",
+   "color": [
+    0.2784,
+    0.2039,
+    0.1216
+   ],
+   "metallic": 0.18,
+   "roughness": 0.62,
+   "surface": "Wood"
+  },
+  {
+   "name": "MP_Mansion_barrel",
+   "color": [
+    0.5529,
+    0.4784,
+    0.3765
+   ],
+   "metallic": 0.35,
+   "roughness": 0.52,
+   "surface": "Metal"
+  },
+  {
+   "name": "MP_Mansion_barrier",
+   "color": [
+    0.8118,
+    0.7647,
+    0.6667
+   ],
+   "metallic": 0.05,
+   "roughness": 0.74,
+   "surface": "Concrete"
+  },
+  {
+   "name": "MP_Mansion_pillar",
+   "color": [
+    0.8235,
+    0.7765,
+    0.6784
+   ],
+   "metallic": 0.04,
+   "roughness": 0.8,
+   "surface": "Concrete"
+  },
+  {
+   "name": "MP_Mansion_accent",
+   "color": [
+    0.8392,
+    0.6588,
+    0.2902
+   ],
+   "metallic": 0.1,
+   "roughness": 0.58,
+   "surface": "Concrete"
+  },
+  {
+   "name": "MP_Mansion_metal",
+   "color": [
+    0.6078,
+    0.6275,
+    0.6314
+   ],
+   "metallic": 0.82,
+   "roughness": 0.34,
+   "surface": "Metal"
+  },
+  {
+   "name": "MP_Mansion_glass",
+   "color": [
+    0.3373,
+    0.4902,
+    0.5216
+   ],
+   "metallic": 0.4,
+   "roughness": 0.14,
+   "surface": "Glass"
+  },
+  {
+   "name": "MP_Mansion_special",
+   "color": [
+    0.302,
+    0.4784,
+    0.2824
+   ],
+   "metallic": 0.05,
+   "roughness": 0.82,
+   "surface": "Wood"
+  },
+  {
+   "name": "MP_Mansion_special_trim",
+   "color": [
+    0.2118,
+    0.3529,
+    0.2039
+   ],
+   "metallic": 0.15,
+   "roughness": 0.68,
+   "surface": "Wood"
+  },
+  {
+   "name": "MP_Mansion_special_top",
+   "color": [
+    0.4275,
+    0.6235,
+    0.3725
+   ],
+   "metallic": 0.0,
+   "roughness": 0.86,
+   "surface": "Wood"
+  },
+  {
+   "name": "MP_Mansion_roof",
+   "color": [
+    0.6078,
+    0.3569,
+    0.2627
+   ],
+   "metallic": 0.05,
+   "roughness": 0.76,
+   "surface": "Concrete"
+  }
+ ],
+ "boxes": [
+  {
+   "name": "Floor_GrandWalkNS",
+   "center": [
+    0.0,
+    0.008,
+    0.0
+   ],
+   "size": [
+    3.6,
+    0.02,
+    50.0
+   ],
+   "material": "MP_Mansion_floor_alt",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Floor_GrandWalkEW",
+   "center": [
+    0.0,
+    0.008,
+    0.0
+   ],
+   "size": [
+    58.0,
+    0.02,
+    3.2
+   ],
+   "material": "MP_Mansion_floor_alt",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Floor_CourtBorderN",
+   "center": [
+    0.0,
+    0.008,
+    3.175
+   ],
+   "size": [
+    16.0,
+    0.02,
+    0.35
+   ],
+   "material": "MP_Mansion_floor_line",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Floor_CourtBorderS",
+   "center": [
+    0.0,
+    0.008,
+    -3.175
+   ],
+   "size": [
+    16.0,
+    0.02,
+    0.35
+   ],
+   "material": "MP_Mansion_floor_line",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Floor_CourtCenter",
+   "center": [
+    0.0,
+    0.008,
+    0.0
+   ],
+   "size": [
+    8.0,
+    0.02,
+    8.0
+   ],
+   "material": "MP_Mansion_floor_line",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePad_A",
+   "center": [
+    26.0,
+    0.011,
+    -8.0
+   ],
+   "size": [
+    5.2,
+    0.022,
+    5.2
+   ],
+   "material": "MP_Mansion_accent",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePost_A_-1_-1",
+   "center": [
+    23.55,
+    0.5,
+    -10.45
+   ],
+   "size": [
+    0.2,
+    1.0,
+    0.2
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePostCap_A_-1_-1",
+   "center": [
+    23.55,
+    1.04,
+    -10.45
+   ],
+   "size": [
+    0.3,
+    0.1,
+    0.3
+   ],
+   "material": "MP_Mansion_accent",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePost_A_-1_1",
+   "center": [
+    23.55,
+    0.5,
+    -5.55
+   ],
+   "size": [
+    0.2,
+    1.0,
+    0.2
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePostCap_A_-1_1",
+   "center": [
+    23.55,
+    1.04,
+    -5.55
+   ],
+   "size": [
+    0.3,
+    0.1,
+    0.3
+   ],
+   "material": "MP_Mansion_accent",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePost_A_1_-1",
+   "center": [
+    28.45,
+    0.5,
+    -10.45
+   ],
+   "size": [
+    0.2,
+    1.0,
+    0.2
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePostCap_A_1_-1",
+   "center": [
+    28.45,
+    1.04,
+    -10.45
+   ],
+   "size": [
+    0.3,
+    0.1,
+    0.3
+   ],
+   "material": "MP_Mansion_accent",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePost_A_1_1",
+   "center": [
+    28.45,
+    0.5,
+    -5.55
+   ],
+   "size": [
+    0.2,
+    1.0,
+    0.2
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePostCap_A_1_1",
+   "center": [
+    28.45,
+    1.04,
+    -5.55
+   ],
+   "size": [
+    0.3,
+    0.1,
+    0.3
+   ],
+   "material": "MP_Mansion_accent",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePad_B",
+   "center": [
+    -26.0,
+    0.011,
+    -8.0
+   ],
+   "size": [
+    5.2,
+    0.022,
+    5.2
+   ],
+   "material": "MP_Mansion_accent",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePost_B_-1_-1",
+   "center": [
+    -28.45,
+    0.5,
+    -10.45
+   ],
+   "size": [
+    0.2,
+    1.0,
+    0.2
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePostCap_B_-1_-1",
+   "center": [
+    -28.45,
+    1.04,
+    -10.45
+   ],
+   "size": [
+    0.3,
+    0.1,
+    0.3
+   ],
+   "material": "MP_Mansion_accent",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePost_B_-1_1",
+   "center": [
+    -28.45,
+    0.5,
+    -5.55
+   ],
+   "size": [
+    0.2,
+    1.0,
+    0.2
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePostCap_B_-1_1",
+   "center": [
+    -28.45,
+    1.04,
+    -5.55
+   ],
+   "size": [
+    0.3,
+    0.1,
+    0.3
+   ],
+   "material": "MP_Mansion_accent",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePost_B_1_-1",
+   "center": [
+    -23.55,
+    0.5,
+    -10.45
+   ],
+   "size": [
+    0.2,
+    1.0,
+    0.2
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePostCap_B_1_-1",
+   "center": [
+    -23.55,
+    1.04,
+    -10.45
+   ],
+   "size": [
+    0.3,
+    0.1,
+    0.3
+   ],
+   "material": "MP_Mansion_accent",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePost_B_1_1",
+   "center": [
+    -23.55,
+    0.5,
+    -5.55
+   ],
+   "size": [
+    0.2,
+    1.0,
+    0.2
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePostCap_B_1_1",
+   "center": [
+    -23.55,
+    1.04,
+    -5.55
+   ],
+   "size": [
+    0.3,
+    0.1,
+    0.3
+   ],
+   "material": "MP_Mansion_accent",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_0_3",
+   "center": [
+    -16.0,
+    1.5,
+    24.0
+   ],
+   "size": [
+    3.94,
+    3.0,
+    3.94
+   ],
+   "material": "MP_Mansion_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_0_3",
+   "center": [
+    -16.0,
+    3.075,
+    24.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_0_3",
+   "center": [
+    -16.0,
+    0.16,
+    24.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_0_4",
+   "center": [
+    -12.0,
+    1.5,
+    24.0
+   ],
+   "size": [
+    3.94,
+    3.0,
+    3.94
+   ],
+   "material": "MP_Mansion_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_0_4",
+   "center": [
+    -12.0,
+    3.075,
+    24.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_0_4",
+   "center": [
+    -12.0,
+    0.16,
+    24.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_0_5",
+   "center": [
+    -8.0,
+    1.5,
+    24.0
+   ],
+   "size": [
+    3.94,
+    3.0,
+    3.94
+   ],
+   "material": "MP_Mansion_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_0_5",
+   "center": [
+    -8.0,
+    3.075,
+    24.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_0_5",
+   "center": [
+    -8.0,
+    0.16,
+    24.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_0_6",
+   "center": [
+    -4.0,
+    1.5,
+    24.0
+   ],
+   "size": [
+    3.94,
+    3.0,
+    3.94
+   ],
+   "material": "MP_Mansion_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_0_6",
+   "center": [
+    -4.0,
+    3.075,
+    24.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_0_6",
+   "center": [
+    -4.0,
+    0.16,
+    24.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_0_8",
+   "center": [
+    4.0,
+    1.5,
+    24.0
+   ],
+   "size": [
+    3.94,
+    3.0,
+    3.94
+   ],
+   "material": "MP_Mansion_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_0_8",
+   "center": [
+    4.0,
+    3.075,
+    24.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_0_8",
+   "center": [
+    4.0,
+    0.16,
+    24.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_0_9",
+   "center": [
+    8.0,
+    1.5,
+    24.0
+   ],
+   "size": [
+    3.94,
+    3.0,
+    3.94
+   ],
+   "material": "MP_Mansion_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_0_9",
+   "center": [
+    8.0,
+    3.075,
+    24.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_0_9",
+   "center": [
+    8.0,
+    0.16,
+    24.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_0_10",
+   "center": [
+    12.0,
+    1.5,
+    24.0
+   ],
+   "size": [
+    3.94,
+    3.0,
+    3.94
+   ],
+   "material": "MP_Mansion_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_0_10",
+   "center": [
+    12.0,
+    3.075,
+    24.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_0_10",
+   "center": [
+    12.0,
+    0.16,
+    24.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_0_11",
+   "center": [
+    16.0,
+    1.5,
+    24.0
+   ],
+   "size": [
+    3.94,
+    3.0,
+    3.94
+   ],
+   "material": "MP_Mansion_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_0_11",
+   "center": [
+    16.0,
+    3.075,
+    24.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_0_11",
+   "center": [
+    16.0,
+    0.16,
+    24.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_1_3",
+   "center": [
+    -16.0,
+    1.5,
+    20.0
+   ],
+   "size": [
+    3.94,
+    3.0,
+    3.94
+   ],
+   "material": "MP_Mansion_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_1_3",
+   "center": [
+    -16.0,
+    3.075,
+    20.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_1_3",
+   "center": [
+    -16.0,
+    0.16,
+    20.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_1_11",
+   "center": [
+    16.0,
+    1.5,
+    20.0
+   ],
+   "size": [
+    3.94,
+    3.0,
+    3.94
+   ],
+   "material": "MP_Mansion_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_1_11",
+   "center": [
+    16.0,
+    3.075,
+    20.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_1_11",
+   "center": [
+    16.0,
+    0.16,
+    20.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Hedge_2_2",
+   "center": [
+    -20.0,
+    0.82,
+    16.0
+   ],
+   "size": [
+    3.45,
+    1.64,
+    2.7
+   ],
+   "material": "MP_Mansion_special",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeTop_2_2",
+   "center": [
+    -20.0,
+    1.72,
+    16.0
+   ],
+   "size": [
+    3.15,
+    0.24,
+    2.4
+   ],
+   "material": "MP_Mansion_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeCurb_2_2",
+   "center": [
+    -20.0,
+    0.08,
+    16.0
+   ],
+   "size": [
+    3.55,
+    0.16,
+    2.8
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Pillar_2_5",
+   "center": [
+    -8.0,
+    1.775,
+    16.0
+   ],
+   "size": [
+    1.08,
+    3.55,
+    1.08
+   ],
+   "material": "MP_Mansion_pillar",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PillarBase_2_5",
+   "center": [
+    -8.0,
+    0.2,
+    16.0
+   ],
+   "size": [
+    1.34,
+    0.4,
+    1.34
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PillarCap_2_5",
+   "center": [
+    -8.0,
+    3.69,
+    16.0
+   ],
+   "size": [
+    1.4,
+    0.28,
+    1.4
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Pillar_2_9",
+   "center": [
+    8.0,
+    1.775,
+    16.0
+   ],
+   "size": [
+    1.08,
+    3.55,
+    1.08
+   ],
+   "material": "MP_Mansion_pillar",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PillarBase_2_9",
+   "center": [
+    8.0,
+    0.2,
+    16.0
+   ],
+   "size": [
+    1.34,
+    0.4,
+    1.34
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PillarCap_2_9",
+   "center": [
+    8.0,
+    3.69,
+    16.0
+   ],
+   "size": [
+    1.4,
+    0.28,
+    1.4
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Hedge_2_12",
+   "center": [
+    20.0,
+    0.82,
+    16.0
+   ],
+   "size": [
+    3.45,
+    1.64,
+    2.7
+   ],
+   "material": "MP_Mansion_special",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeTop_2_12",
+   "center": [
+    20.0,
+    1.72,
+    16.0
+   ],
+   "size": [
+    3.15,
+    0.24,
+    2.4
+   ],
+   "material": "MP_Mansion_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeCurb_2_12",
+   "center": [
+    20.0,
+    0.08,
+    16.0
+   ],
+   "size": [
+    3.55,
+    0.16,
+    2.8
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_3_0",
+   "center": [
+    -28.0,
+    1.5,
+    12.0
+   ],
+   "size": [
+    3.94,
+    3.0,
+    3.94
+   ],
+   "material": "MP_Mansion_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_3_0",
+   "center": [
+    -28.0,
+    3.075,
+    12.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_3_0",
+   "center": [
+    -28.0,
+    0.16,
+    12.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Hedge_3_3",
+   "center": [
+    -16.0,
+    0.82,
+    12.0
+   ],
+   "size": [
+    3.45,
+    1.64,
+    2.7
+   ],
+   "material": "MP_Mansion_special",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeTop_3_3",
+   "center": [
+    -16.0,
+    1.72,
+    12.0
+   ],
+   "size": [
+    3.15,
+    0.24,
+    2.4
+   ],
+   "material": "MP_Mansion_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeCurb_3_3",
+   "center": [
+    -16.0,
+    0.08,
+    12.0
+   ],
+   "size": [
+    3.55,
+    0.16,
+    2.8
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Hedge_3_5",
+   "center": [
+    -8.0,
+    0.82,
+    12.0
+   ],
+   "size": [
+    3.45,
+    1.64,
+    2.7
+   ],
+   "material": "MP_Mansion_special",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeTop_3_5",
+   "center": [
+    -8.0,
+    1.72,
+    12.0
+   ],
+   "size": [
+    3.15,
+    0.24,
+    2.4
+   ],
+   "material": "MP_Mansion_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeCurb_3_5",
+   "center": [
+    -8.0,
+    0.08,
+    12.0
+   ],
+   "size": [
+    3.55,
+    0.16,
+    2.8
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Barrier_3_7",
+   "center": [
+    0.0,
+    0.53,
+    12.0
+   ],
+   "size": [
+    2.9,
+    1.06,
+    0.72
+   ],
+   "material": "MP_Mansion_barrier",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "BarrierCap_3_7",
+   "center": [
+    0.0,
+    1.1,
+    12.0
+   ],
+   "size": [
+    3.02,
+    0.14,
+    0.82
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Hedge_3_9",
+   "center": [
+    8.0,
+    0.82,
+    12.0
+   ],
+   "size": [
+    3.45,
+    1.64,
+    2.7
+   ],
+   "material": "MP_Mansion_special",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeTop_3_9",
+   "center": [
+    8.0,
+    1.72,
+    12.0
+   ],
+   "size": [
+    3.15,
+    0.24,
+    2.4
+   ],
+   "material": "MP_Mansion_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeCurb_3_9",
+   "center": [
+    8.0,
+    0.08,
+    12.0
+   ],
+   "size": [
+    3.55,
+    0.16,
+    2.8
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Hedge_3_11",
+   "center": [
+    16.0,
+    0.82,
+    12.0
+   ],
+   "size": [
+    3.45,
+    1.64,
+    2.7
+   ],
+   "material": "MP_Mansion_special",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeTop_3_11",
+   "center": [
+    16.0,
+    1.72,
+    12.0
+   ],
+   "size": [
+    3.15,
+    0.24,
+    2.4
+   ],
+   "material": "MP_Mansion_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeCurb_3_11",
+   "center": [
+    16.0,
+    0.08,
+    12.0
+   ],
+   "size": [
+    3.55,
+    0.16,
+    2.8
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_3_14",
+   "center": [
+    28.0,
+    1.5,
+    12.0
+   ],
+   "size": [
+    3.94,
+    3.0,
+    3.94
+   ],
+   "material": "MP_Mansion_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_3_14",
+   "center": [
+    28.0,
+    3.075,
+    12.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_3_14",
+   "center": [
+    28.0,
+    0.16,
+    12.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_4_0",
+   "center": [
+    -28.0,
+    1.5,
+    8.0
+   ],
+   "size": [
+    3.94,
+    3.0,
+    3.94
+   ],
+   "material": "MP_Mansion_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_4_0",
+   "center": [
+    -28.0,
+    3.075,
+    8.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_4_0",
+   "center": [
+    -28.0,
+    0.16,
+    8.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Hedge_4_4",
+   "center": [
+    -12.0,
+    0.82,
+    8.0
+   ],
+   "size": [
+    3.45,
+    1.64,
+    2.7
+   ],
+   "material": "MP_Mansion_special",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeTop_4_4",
+   "center": [
+    -12.0,
+    1.72,
+    8.0
+   ],
+   "size": [
+    3.15,
+    0.24,
+    2.4
+   ],
+   "material": "MP_Mansion_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeCurb_4_4",
+   "center": [
+    -12.0,
+    0.08,
+    8.0
+   ],
+   "size": [
+    3.55,
+    0.16,
+    2.8
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Hedge_4_10",
+   "center": [
+    12.0,
+    0.82,
+    8.0
+   ],
+   "size": [
+    3.45,
+    1.64,
+    2.7
+   ],
+   "material": "MP_Mansion_special",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeTop_4_10",
+   "center": [
+    12.0,
+    1.72,
+    8.0
+   ],
+   "size": [
+    3.15,
+    0.24,
+    2.4
+   ],
+   "material": "MP_Mansion_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeCurb_4_10",
+   "center": [
+    12.0,
+    0.08,
+    8.0
+   ],
+   "size": [
+    3.55,
+    0.16,
+    2.8
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_4_14",
+   "center": [
+    28.0,
+    1.5,
+    8.0
+   ],
+   "size": [
+    3.94,
+    3.0,
+    3.94
+   ],
+   "material": "MP_Mansion_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_4_14",
+   "center": [
+    28.0,
+    3.075,
+    8.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_4_14",
+   "center": [
+    28.0,
+    0.16,
+    8.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_5_0",
+   "center": [
+    -28.0,
+    1.5,
+    4.0
+   ],
+   "size": [
+    3.94,
+    3.0,
+    3.94
+   ],
+   "material": "MP_Mansion_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_5_0",
+   "center": [
+    -28.0,
+    3.075,
+    4.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_5_0",
+   "center": [
+    -28.0,
+    0.16,
+    4.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_5_1",
+   "center": [
+    -24.0,
+    1.5,
+    4.0
+   ],
+   "size": [
+    3.94,
+    3.0,
+    3.94
+   ],
+   "material": "MP_Mansion_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_5_1",
+   "center": [
+    -24.0,
+    3.075,
+    4.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_5_1",
+   "center": [
+    -24.0,
+    0.16,
+    4.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Crate_5_6",
+   "center": [
+    -4.0,
+    0.75,
+    4.0
+   ],
+   "size": [
+    1.55,
+    1.5,
+    1.55
+   ],
+   "material": "MP_Mansion_crate",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateBand_5_6",
+   "center": [
+    -4.0,
+    1.06,
+    4.0
+   ],
+   "size": [
+    1.61,
+    0.16,
+    1.61
+   ],
+   "material": "MP_Mansion_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateLid_5_6",
+   "center": [
+    -4.0,
+    1.53,
+    4.0
+   ],
+   "size": [
+    1.64,
+    0.12,
+    1.64
+   ],
+   "material": "MP_Mansion_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Crate_5_8",
+   "center": [
+    4.0,
+    0.75,
+    4.0
+   ],
+   "size": [
+    1.55,
+    1.5,
+    1.55
+   ],
+   "material": "MP_Mansion_crate",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateBand_5_8",
+   "center": [
+    4.0,
+    1.06,
+    4.0
+   ],
+   "size": [
+    1.61,
+    0.16,
+    1.61
+   ],
+   "material": "MP_Mansion_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateLid_5_8",
+   "center": [
+    4.0,
+    1.53,
+    4.0
+   ],
+   "size": [
+    1.64,
+    0.12,
+    1.64
+   ],
+   "material": "MP_Mansion_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Wall_5_13",
+   "center": [
+    24.0,
+    1.5,
+    4.0
+   ],
+   "size": [
+    3.94,
+    3.0,
+    3.94
+   ],
+   "material": "MP_Mansion_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_5_13",
+   "center": [
+    24.0,
+    3.075,
+    4.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_5_13",
+   "center": [
+    24.0,
+    0.16,
+    4.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_5_14",
+   "center": [
+    28.0,
+    1.5,
+    4.0
+   ],
+   "size": [
+    3.94,
+    3.0,
+    3.94
+   ],
+   "material": "MP_Mansion_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_5_14",
+   "center": [
+    28.0,
+    3.075,
+    4.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_5_14",
+   "center": [
+    28.0,
+    0.16,
+    4.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Hedge_6_3",
+   "center": [
+    -16.0,
+    0.82,
+    0.0
+   ],
+   "size": [
+    3.45,
+    1.64,
+    2.7
+   ],
+   "material": "MP_Mansion_special",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeTop_6_3",
+   "center": [
+    -16.0,
+    1.72,
+    0.0
+   ],
+   "size": [
+    3.15,
+    0.24,
+    2.4
+   ],
+   "material": "MP_Mansion_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeCurb_6_3",
+   "center": [
+    -16.0,
+    0.08,
+    0.0
+   ],
+   "size": [
+    3.55,
+    0.16,
+    2.8
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_6_6",
+   "center": [
+    -4.0,
+    1.5,
+    0.0
+   ],
+   "size": [
+    3.94,
+    3.0,
+    3.94
+   ],
+   "material": "MP_Mansion_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_6_6",
+   "center": [
+    -4.0,
+    3.075,
+    0.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_6_6",
+   "center": [
+    -4.0,
+    0.16,
+    0.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_6_8",
+   "center": [
+    4.0,
+    1.5,
+    0.0
+   ],
+   "size": [
+    3.94,
+    3.0,
+    3.94
+   ],
+   "material": "MP_Mansion_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_6_8",
+   "center": [
+    4.0,
+    3.075,
+    0.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_6_8",
+   "center": [
+    4.0,
+    0.16,
+    0.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Hedge_6_11",
+   "center": [
+    16.0,
+    0.82,
+    0.0
+   ],
+   "size": [
+    3.45,
+    1.64,
+    2.7
+   ],
+   "material": "MP_Mansion_special",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeTop_6_11",
+   "center": [
+    16.0,
+    1.72,
+    0.0
+   ],
+   "size": [
+    3.15,
+    0.24,
+    2.4
+   ],
+   "material": "MP_Mansion_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeCurb_6_11",
+   "center": [
+    16.0,
+    0.08,
+    0.0
+   ],
+   "size": [
+    3.55,
+    0.16,
+    2.8
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Hedge_7_3",
+   "center": [
+    -16.0,
+    0.82,
+    -4.0
+   ],
+   "size": [
+    3.45,
+    1.64,
+    2.7
+   ],
+   "material": "MP_Mansion_special",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeTop_7_3",
+   "center": [
+    -16.0,
+    1.72,
+    -4.0
+   ],
+   "size": [
+    3.15,
+    0.24,
+    2.4
+   ],
+   "material": "MP_Mansion_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeCurb_7_3",
+   "center": [
+    -16.0,
+    0.08,
+    -4.0
+   ],
+   "size": [
+    3.55,
+    0.16,
+    2.8
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_7_5",
+   "center": [
+    -8.0,
+    1.5,
+    -4.0
+   ],
+   "size": [
+    3.94,
+    3.0,
+    3.94
+   ],
+   "material": "MP_Mansion_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_7_5",
+   "center": [
+    -8.0,
+    3.075,
+    -4.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_7_5",
+   "center": [
+    -8.0,
+    0.16,
+    -4.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Pillar_7_7",
+   "center": [
+    0.0,
+    1.775,
+    -4.0
+   ],
+   "size": [
+    1.08,
+    3.55,
+    1.08
+   ],
+   "material": "MP_Mansion_pillar",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PillarBase_7_7",
+   "center": [
+    0.0,
+    0.2,
+    -4.0
+   ],
+   "size": [
+    1.34,
+    0.4,
+    1.34
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PillarCap_7_7",
+   "center": [
+    0.0,
+    3.69,
+    -4.0
+   ],
+   "size": [
+    1.4,
+    0.28,
+    1.4
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_7_9",
+   "center": [
+    8.0,
+    1.5,
+    -4.0
+   ],
+   "size": [
+    3.94,
+    3.0,
+    3.94
+   ],
+   "material": "MP_Mansion_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_7_9",
+   "center": [
+    8.0,
+    3.075,
+    -4.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_7_9",
+   "center": [
+    8.0,
+    0.16,
+    -4.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Hedge_7_11",
+   "center": [
+    16.0,
+    0.82,
+    -4.0
+   ],
+   "size": [
+    3.45,
+    1.64,
+    2.7
+   ],
+   "material": "MP_Mansion_special",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeTop_7_11",
+   "center": [
+    16.0,
+    1.72,
+    -4.0
+   ],
+   "size": [
+    3.15,
+    0.24,
+    2.4
+   ],
+   "material": "MP_Mansion_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeCurb_7_11",
+   "center": [
+    16.0,
+    0.08,
+    -4.0
+   ],
+   "size": [
+    3.55,
+    0.16,
+    2.8
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Crate_9_2",
+   "center": [
+    -20.0,
+    0.75,
+    -12.0
+   ],
+   "size": [
+    1.55,
+    1.5,
+    1.55
+   ],
+   "material": "MP_Mansion_crate",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateBand_9_2",
+   "center": [
+    -20.0,
+    1.06,
+    -12.0
+   ],
+   "size": [
+    1.61,
+    0.16,
+    1.61
+   ],
+   "material": "MP_Mansion_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateLid_9_2",
+   "center": [
+    -20.0,
+    1.53,
+    -12.0
+   ],
+   "size": [
+    1.64,
+    0.12,
+    1.64
+   ],
+   "material": "MP_Mansion_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Hedge_9_4",
+   "center": [
+    -12.0,
+    0.82,
+    -12.0
+   ],
+   "size": [
+    3.45,
+    1.64,
+    2.7
+   ],
+   "material": "MP_Mansion_special",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeTop_9_4",
+   "center": [
+    -12.0,
+    1.72,
+    -12.0
+   ],
+   "size": [
+    3.15,
+    0.24,
+    2.4
+   ],
+   "material": "MP_Mansion_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeCurb_9_4",
+   "center": [
+    -12.0,
+    0.08,
+    -12.0
+   ],
+   "size": [
+    3.55,
+    0.16,
+    2.8
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Hedge_9_5",
+   "center": [
+    -8.0,
+    0.82,
+    -12.0
+   ],
+   "size": [
+    3.45,
+    1.64,
+    2.7
+   ],
+   "material": "MP_Mansion_special",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeTop_9_5",
+   "center": [
+    -8.0,
+    1.72,
+    -12.0
+   ],
+   "size": [
+    3.15,
+    0.24,
+    2.4
+   ],
+   "material": "MP_Mansion_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeCurb_9_5",
+   "center": [
+    -8.0,
+    0.08,
+    -12.0
+   ],
+   "size": [
+    3.55,
+    0.16,
+    2.8
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Barrier_9_7",
+   "center": [
+    0.0,
+    0.53,
+    -12.0
+   ],
+   "size": [
+    2.9,
+    1.06,
+    0.72
+   ],
+   "material": "MP_Mansion_barrier",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "BarrierCap_9_7",
+   "center": [
+    0.0,
+    1.1,
+    -12.0
+   ],
+   "size": [
+    3.02,
+    0.14,
+    0.82
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Hedge_9_9",
+   "center": [
+    8.0,
+    0.82,
+    -12.0
+   ],
+   "size": [
+    3.45,
+    1.64,
+    2.7
+   ],
+   "material": "MP_Mansion_special",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeTop_9_9",
+   "center": [
+    8.0,
+    1.72,
+    -12.0
+   ],
+   "size": [
+    3.15,
+    0.24,
+    2.4
+   ],
+   "material": "MP_Mansion_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeCurb_9_9",
+   "center": [
+    8.0,
+    0.08,
+    -12.0
+   ],
+   "size": [
+    3.55,
+    0.16,
+    2.8
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Hedge_9_10",
+   "center": [
+    12.0,
+    0.82,
+    -12.0
+   ],
+   "size": [
+    3.45,
+    1.64,
+    2.7
+   ],
+   "material": "MP_Mansion_special",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeTop_9_10",
+   "center": [
+    12.0,
+    1.72,
+    -12.0
+   ],
+   "size": [
+    3.15,
+    0.24,
+    2.4
+   ],
+   "material": "MP_Mansion_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeCurb_9_10",
+   "center": [
+    12.0,
+    0.08,
+    -12.0
+   ],
+   "size": [
+    3.55,
+    0.16,
+    2.8
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Crate_9_12",
+   "center": [
+    20.0,
+    0.75,
+    -12.0
+   ],
+   "size": [
+    1.55,
+    1.5,
+    1.55
+   ],
+   "material": "MP_Mansion_crate",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateBand_9_12",
+   "center": [
+    20.0,
+    1.06,
+    -12.0
+   ],
+   "size": [
+    1.61,
+    0.16,
+    1.61
+   ],
+   "material": "MP_Mansion_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateLid_9_12",
+   "center": [
+    20.0,
+    1.53,
+    -12.0
+   ],
+   "size": [
+    1.64,
+    0.12,
+    1.64
+   ],
+   "material": "MP_Mansion_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Wall_10_0",
+   "center": [
+    -28.0,
+    1.5,
+    -16.0
+   ],
+   "size": [
+    3.94,
+    3.0,
+    3.94
+   ],
+   "material": "MP_Mansion_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_10_0",
+   "center": [
+    -28.0,
+    3.075,
+    -16.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_10_0",
+   "center": [
+    -28.0,
+    0.16,
+    -16.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_10_14",
+   "center": [
+    28.0,
+    1.5,
+    -16.0
+   ],
+   "size": [
+    3.94,
+    3.0,
+    3.94
+   ],
+   "material": "MP_Mansion_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_10_14",
+   "center": [
+    28.0,
+    3.075,
+    -16.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_10_14",
+   "center": [
+    28.0,
+    0.16,
+    -16.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_11_0",
+   "center": [
+    -28.0,
+    1.5,
+    -20.0
+   ],
+   "size": [
+    3.94,
+    3.0,
+    3.94
+   ],
+   "material": "MP_Mansion_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_11_0",
+   "center": [
+    -28.0,
+    3.075,
+    -20.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_11_0",
+   "center": [
+    -28.0,
+    0.16,
+    -20.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Crate_11_2",
+   "center": [
+    -20.0,
+    0.75,
+    -20.0
+   ],
+   "size": [
+    1.55,
+    1.5,
+    1.55
+   ],
+   "material": "MP_Mansion_crate",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateBand_11_2",
+   "center": [
+    -20.0,
+    1.06,
+    -20.0
+   ],
+   "size": [
+    1.61,
+    0.16,
+    1.61
+   ],
+   "material": "MP_Mansion_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateLid_11_2",
+   "center": [
+    -20.0,
+    1.53,
+    -20.0
+   ],
+   "size": [
+    1.64,
+    0.12,
+    1.64
+   ],
+   "material": "MP_Mansion_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Hedge_11_4",
+   "center": [
+    -12.0,
+    0.82,
+    -20.0
+   ],
+   "size": [
+    3.45,
+    1.64,
+    2.7
+   ],
+   "material": "MP_Mansion_special",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeTop_11_4",
+   "center": [
+    -12.0,
+    1.72,
+    -20.0
+   ],
+   "size": [
+    3.15,
+    0.24,
+    2.4
+   ],
+   "material": "MP_Mansion_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeCurb_11_4",
+   "center": [
+    -12.0,
+    0.08,
+    -20.0
+   ],
+   "size": [
+    3.55,
+    0.16,
+    2.8
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Crate_11_7",
+   "center": [
+    0.0,
+    0.75,
+    -20.0
+   ],
+   "size": [
+    1.55,
+    1.5,
+    1.55
+   ],
+   "material": "MP_Mansion_crate",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateBand_11_7",
+   "center": [
+    0.0,
+    1.06,
+    -20.0
+   ],
+   "size": [
+    1.61,
+    0.16,
+    1.61
+   ],
+   "material": "MP_Mansion_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateLid_11_7",
+   "center": [
+    0.0,
+    1.53,
+    -20.0
+   ],
+   "size": [
+    1.64,
+    0.12,
+    1.64
+   ],
+   "material": "MP_Mansion_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Hedge_11_10",
+   "center": [
+    12.0,
+    0.82,
+    -20.0
+   ],
+   "size": [
+    3.45,
+    1.64,
+    2.7
+   ],
+   "material": "MP_Mansion_special",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeTop_11_10",
+   "center": [
+    12.0,
+    1.72,
+    -20.0
+   ],
+   "size": [
+    3.15,
+    0.24,
+    2.4
+   ],
+   "material": "MP_Mansion_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "HedgeCurb_11_10",
+   "center": [
+    12.0,
+    0.08,
+    -20.0
+   ],
+   "size": [
+    3.55,
+    0.16,
+    2.8
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Crate_11_12",
+   "center": [
+    20.0,
+    0.75,
+    -20.0
+   ],
+   "size": [
+    1.55,
+    1.5,
+    1.55
+   ],
+   "material": "MP_Mansion_crate",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateBand_11_12",
+   "center": [
+    20.0,
+    1.06,
+    -20.0
+   ],
+   "size": [
+    1.61,
+    0.16,
+    1.61
+   ],
+   "material": "MP_Mansion_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateLid_11_12",
+   "center": [
+    20.0,
+    1.53,
+    -20.0
+   ],
+   "size": [
+    1.64,
+    0.12,
+    1.64
+   ],
+   "material": "MP_Mansion_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Wall_11_14",
+   "center": [
+    28.0,
+    1.5,
+    -20.0
+   ],
+   "size": [
+    3.94,
+    3.0,
+    3.94
+   ],
+   "material": "MP_Mansion_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_11_14",
+   "center": [
+    28.0,
+    3.075,
+    -20.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_11_14",
+   "center": [
+    28.0,
+    0.16,
+    -20.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_12_4",
+   "center": [
+    -12.0,
+    1.5,
+    -24.0
+   ],
+   "size": [
+    3.94,
+    3.0,
+    3.94
+   ],
+   "material": "MP_Mansion_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_12_4",
+   "center": [
+    -12.0,
+    3.075,
+    -24.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_12_4",
+   "center": [
+    -12.0,
+    0.16,
+    -24.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_12_5",
+   "center": [
+    -8.0,
+    1.5,
+    -24.0
+   ],
+   "size": [
+    3.94,
+    3.0,
+    3.94
+   ],
+   "material": "MP_Mansion_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_12_5",
+   "center": [
+    -8.0,
+    3.075,
+    -24.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_12_5",
+   "center": [
+    -8.0,
+    0.16,
+    -24.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_12_9",
+   "center": [
+    8.0,
+    1.5,
+    -24.0
+   ],
+   "size": [
+    3.94,
+    3.0,
+    3.94
+   ],
+   "material": "MP_Mansion_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_12_9",
+   "center": [
+    8.0,
+    3.075,
+    -24.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_12_9",
+   "center": [
+    8.0,
+    0.16,
+    -24.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_12_10",
+   "center": [
+    12.0,
+    1.5,
+    -24.0
+   ],
+   "size": [
+    3.94,
+    3.0,
+    3.94
+   ],
+   "material": "MP_Mansion_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_12_10",
+   "center": [
+    12.0,
+    3.075,
+    -24.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_12_10",
+   "center": [
+    12.0,
+    0.16,
+    -24.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Perimeter_N",
+   "center": [
+    0.0,
+    1.9,
+    26.36
+   ],
+   "size": [
+    61.44,
+    3.8,
+    0.72
+   ],
+   "material": "MP_Mansion_perimeter",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Perimeter_S",
+   "center": [
+    0.0,
+    1.9,
+    -26.36
+   ],
+   "size": [
+    61.44,
+    3.8,
+    0.72
+   ],
+   "material": "MP_Mansion_perimeter",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Perimeter_E",
+   "center": [
+    30.36,
+    1.9,
+    0.0
+   ],
+   "size": [
+    0.72,
+    3.8,
+    52.0
+   ],
+   "material": "MP_Mansion_perimeter",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Perimeter_W",
+   "center": [
+    -30.36,
+    1.9,
+    0.0
+   ],
+   "size": [
+    0.72,
+    3.8,
+    52.0
+   ],
+   "material": "MP_Mansion_perimeter",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PerimeterTrim_N",
+   "center": [
+    0.0,
+    3.88,
+    26.36
+   ],
+   "size": [
+    61.56,
+    0.16,
+    0.84
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PerimeterTrim_S",
+   "center": [
+    0.0,
+    3.88,
+    -26.36
+   ],
+   "size": [
+    61.56,
+    0.16,
+    0.84
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PerimeterTrim_E",
+   "center": [
+    30.36,
+    3.88,
+    0.0
+   ],
+   "size": [
+    0.84,
+    0.16,
+    52.12
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PerimeterTrim_W",
+   "center": [
+    -30.36,
+    3.88,
+    0.0
+   ],
+   "size": [
+    0.84,
+    0.16,
+    52.12
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CornerPost_-1_-1",
+   "center": [
+    -30.42,
+    2.25,
+    -26.42
+   ],
+   "size": [
+    1.25,
+    4.5,
+    1.25
+   ],
+   "material": "MP_Mansion_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CornerPostCap_-1_-1",
+   "center": [
+    -30.42,
+    4.66,
+    -26.42
+   ],
+   "size": [
+    1.45,
+    0.22,
+    1.45
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CornerPost_-1_1",
+   "center": [
+    -30.42,
+    2.25,
+    26.42
+   ],
+   "size": [
+    1.25,
+    4.5,
+    1.25
+   ],
+   "material": "MP_Mansion_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CornerPostCap_-1_1",
+   "center": [
+    -30.42,
+    4.66,
+    26.42
+   ],
+   "size": [
+    1.45,
+    0.22,
+    1.45
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CornerPost_1_-1",
+   "center": [
+    30.42,
+    2.25,
+    -26.42
+   ],
+   "size": [
+    1.25,
+    4.5,
+    1.25
+   ],
+   "material": "MP_Mansion_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CornerPostCap_1_-1",
+   "center": [
+    30.42,
+    4.66,
+    -26.42
+   ],
+   "size": [
+    1.45,
+    0.22,
+    1.45
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CornerPost_1_1",
+   "center": [
+    30.42,
+    2.25,
+    26.42
+   ],
+   "size": [
+    1.25,
+    4.5,
+    1.25
+   ],
+   "material": "MP_Mansion_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CornerPostCap_1_1",
+   "center": [
+    30.42,
+    4.66,
+    26.42
+   ],
+   "size": [
+    1.45,
+    0.22,
+    1.45
+   ],
+   "material": "MP_Mansion_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionRoofLow_-1_-1",
+   "center": [
+    -32.2,
+    3.7,
+    -28.2
+   ],
+   "size": [
+    2.8,
+    0.28,
+    2.8
+   ],
+   "material": "MP_Mansion_roof",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionRoofMid_-1_-1",
+   "center": [
+    -32.2,
+    4.05,
+    -28.2
+   ],
+   "size": [
+    2.1,
+    0.34,
+    2.1
+   ],
+   "material": "MP_Mansion_roof",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionRoofTop_-1_-1",
+   "center": [
+    -32.2,
+    4.42,
+    -28.2
+   ],
+   "size": [
+    1.2,
+    0.36,
+    1.2
+   ],
+   "material": "MP_Mansion_roof",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionRoofLow_-1_1",
+   "center": [
+    -32.2,
+    3.7,
+    28.2
+   ],
+   "size": [
+    2.8,
+    0.28,
+    2.8
+   ],
+   "material": "MP_Mansion_roof",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionRoofMid_-1_1",
+   "center": [
+    -32.2,
+    4.05,
+    28.2
+   ],
+   "size": [
+    2.1,
+    0.34,
+    2.1
+   ],
+   "material": "MP_Mansion_roof",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionRoofTop_-1_1",
+   "center": [
+    -32.2,
+    4.42,
+    28.2
+   ],
+   "size": [
+    1.2,
+    0.36,
+    1.2
+   ],
+   "material": "MP_Mansion_roof",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionRoofLow_1_-1",
+   "center": [
+    32.2,
+    3.7,
+    -28.2
+   ],
+   "size": [
+    2.8,
+    0.28,
+    2.8
+   ],
+   "material": "MP_Mansion_roof",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionRoofMid_1_-1",
+   "center": [
+    32.2,
+    4.05,
+    -28.2
+   ],
+   "size": [
+    2.1,
+    0.34,
+    2.1
+   ],
+   "material": "MP_Mansion_roof",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionRoofTop_1_-1",
+   "center": [
+    32.2,
+    4.42,
+    -28.2
+   ],
+   "size": [
+    1.2,
+    0.36,
+    1.2
+   ],
+   "material": "MP_Mansion_roof",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionRoofLow_1_1",
+   "center": [
+    32.2,
+    3.7,
+    28.2
+   ],
+   "size": [
+    2.8,
+    0.28,
+    2.8
+   ],
+   "material": "MP_Mansion_roof",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionRoofMid_1_1",
+   "center": [
+    32.2,
+    4.05,
+    28.2
+   ],
+   "size": [
+    2.1,
+    0.34,
+    2.1
+   ],
+   "material": "MP_Mansion_roof",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionRoofTop_1_1",
+   "center": [
+    32.2,
+    4.42,
+    28.2
+   ],
+   "size": [
+    1.2,
+    0.36,
+    1.2
+   ],
+   "material": "MP_Mansion_roof",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "OuterHedge_-1_0",
+   "center": [
+    -31.8,
+    0.95,
+    -14.0
+   ],
+   "size": [
+    1.5,
+    1.9,
+    9.5
+   ],
+   "material": "MP_Mansion_special",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "OuterHedgeTop_-1_0",
+   "center": [
+    -31.8,
+    1.98,
+    -14.0
+   ],
+   "size": [
+    1.2,
+    0.18,
+    9.1
+   ],
+   "material": "MP_Mansion_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "OuterHedge_-1_1",
+   "center": [
+    -31.8,
+    0.95,
+    0.0
+   ],
+   "size": [
+    1.5,
+    1.9,
+    9.5
+   ],
+   "material": "MP_Mansion_special",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "OuterHedgeTop_-1_1",
+   "center": [
+    -31.8,
+    1.98,
+    0.0
+   ],
+   "size": [
+    1.2,
+    0.18,
+    9.1
+   ],
+   "material": "MP_Mansion_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "OuterHedge_-1_2",
+   "center": [
+    -31.8,
+    0.95,
+    14.0
+   ],
+   "size": [
+    1.5,
+    1.9,
+    9.5
+   ],
+   "material": "MP_Mansion_special",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "OuterHedgeTop_-1_2",
+   "center": [
+    -31.8,
+    1.98,
+    14.0
+   ],
+   "size": [
+    1.2,
+    0.18,
+    9.1
+   ],
+   "material": "MP_Mansion_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "OuterHedge_1_0",
+   "center": [
+    31.8,
+    0.95,
+    -14.0
+   ],
+   "size": [
+    1.5,
+    1.9,
+    9.5
+   ],
+   "material": "MP_Mansion_special",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "OuterHedgeTop_1_0",
+   "center": [
+    31.8,
+    1.98,
+    -14.0
+   ],
+   "size": [
+    1.2,
+    0.18,
+    9.1
+   ],
+   "material": "MP_Mansion_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "OuterHedge_1_1",
+   "center": [
+    31.8,
+    0.95,
+    0.0
+   ],
+   "size": [
+    1.5,
+    1.9,
+    9.5
+   ],
+   "material": "MP_Mansion_special",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "OuterHedgeTop_1_1",
+   "center": [
+    31.8,
+    1.98,
+    0.0
+   ],
+   "size": [
+    1.2,
+    0.18,
+    9.1
+   ],
+   "material": "MP_Mansion_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "OuterHedge_1_2",
+   "center": [
+    31.8,
+    0.95,
+    14.0
+   ],
+   "size": [
+    1.5,
+    1.9,
+    9.5
+   ],
+   "material": "MP_Mansion_special",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "OuterHedgeTop_1_2",
+   "center": [
+    31.8,
+    1.98,
+    14.0
+   ],
+   "size": [
+    1.2,
+    0.18,
+    9.1
+   ],
+   "material": "MP_Mansion_special_top",
+   "collider": false,
+   "surface": "Wood"
+  }
+ ],
+ "cylinders": [
+  {
+   "name": "PavilionColumn_-1_-1_-8_-8",
+   "center": [
+    -33.05,
+    1.75,
+    -29.05
+   ],
+   "radius": 0.24,
+   "height": 3.5,
+   "segments": 10,
+   "material": "MP_Mansion_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionColumn_-1_-1_-8_8",
+   "center": [
+    -33.05,
+    1.75,
+    -27.35
+   ],
+   "radius": 0.24,
+   "height": 3.5,
+   "segments": 10,
+   "material": "MP_Mansion_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionColumn_-1_-1_8_-8",
+   "center": [
+    -31.35,
+    1.75,
+    -29.05
+   ],
+   "radius": 0.24,
+   "height": 3.5,
+   "segments": 10,
+   "material": "MP_Mansion_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionColumn_-1_-1_8_8",
+   "center": [
+    -31.35,
+    1.75,
+    -27.35
+   ],
+   "radius": 0.24,
+   "height": 3.5,
+   "segments": 10,
+   "material": "MP_Mansion_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionFinial_-1_-1",
+   "center": [
+    -32.2,
+    4.875,
+    -28.2
+   ],
+   "radius": 0.16,
+   "height": 0.55,
+   "segments": 8,
+   "material": "MP_Mansion_accent",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionColumn_-1_1_-8_-8",
+   "center": [
+    -33.05,
+    1.75,
+    27.35
+   ],
+   "radius": 0.24,
+   "height": 3.5,
+   "segments": 10,
+   "material": "MP_Mansion_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionColumn_-1_1_-8_8",
+   "center": [
+    -33.05,
+    1.75,
+    29.05
+   ],
+   "radius": 0.24,
+   "height": 3.5,
+   "segments": 10,
+   "material": "MP_Mansion_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionColumn_-1_1_8_-8",
+   "center": [
+    -31.35,
+    1.75,
+    27.35
+   ],
+   "radius": 0.24,
+   "height": 3.5,
+   "segments": 10,
+   "material": "MP_Mansion_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionColumn_-1_1_8_8",
+   "center": [
+    -31.35,
+    1.75,
+    29.05
+   ],
+   "radius": 0.24,
+   "height": 3.5,
+   "segments": 10,
+   "material": "MP_Mansion_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionFinial_-1_1",
+   "center": [
+    -32.2,
+    4.875,
+    28.2
+   ],
+   "radius": 0.16,
+   "height": 0.55,
+   "segments": 8,
+   "material": "MP_Mansion_accent",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionColumn_1_-1_-8_-8",
+   "center": [
+    31.35,
+    1.75,
+    -29.05
+   ],
+   "radius": 0.24,
+   "height": 3.5,
+   "segments": 10,
+   "material": "MP_Mansion_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionColumn_1_-1_-8_8",
+   "center": [
+    31.35,
+    1.75,
+    -27.35
+   ],
+   "radius": 0.24,
+   "height": 3.5,
+   "segments": 10,
+   "material": "MP_Mansion_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionColumn_1_-1_8_-8",
+   "center": [
+    33.05,
+    1.75,
+    -29.05
+   ],
+   "radius": 0.24,
+   "height": 3.5,
+   "segments": 10,
+   "material": "MP_Mansion_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionColumn_1_-1_8_8",
+   "center": [
+    33.05,
+    1.75,
+    -27.35
+   ],
+   "radius": 0.24,
+   "height": 3.5,
+   "segments": 10,
+   "material": "MP_Mansion_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionFinial_1_-1",
+   "center": [
+    32.2,
+    4.875,
+    -28.2
+   ],
+   "radius": 0.16,
+   "height": 0.55,
+   "segments": 8,
+   "material": "MP_Mansion_accent",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionColumn_1_1_-8_-8",
+   "center": [
+    31.35,
+    1.75,
+    27.35
+   ],
+   "radius": 0.24,
+   "height": 3.5,
+   "segments": 10,
+   "material": "MP_Mansion_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionColumn_1_1_-8_8",
+   "center": [
+    31.35,
+    1.75,
+    29.05
+   ],
+   "radius": 0.24,
+   "height": 3.5,
+   "segments": 10,
+   "material": "MP_Mansion_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionColumn_1_1_8_-8",
+   "center": [
+    33.05,
+    1.75,
+    27.35
+   ],
+   "radius": 0.24,
+   "height": 3.5,
+   "segments": 10,
+   "material": "MP_Mansion_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionColumn_1_1_8_8",
+   "center": [
+    33.05,
+    1.75,
+    29.05
+   ],
+   "radius": 0.24,
+   "height": 3.5,
+   "segments": 10,
+   "material": "MP_Mansion_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PavilionFinial_1_1",
+   "center": [
+    32.2,
+    4.875,
+    28.2
+   ],
+   "radius": 0.16,
+   "height": 0.55,
+   "segments": 8,
+   "material": "MP_Mansion_accent",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "UrnBase_-1_0",
+   "center": [
+    -7.5,
+    0.65,
+    -27.6
+   ],
+   "radius": 0.62,
+   "height": 1.3,
+   "segments": 12,
+   "material": "MP_Mansion_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "UrnCrown_-1_0",
+   "center": [
+    -7.5,
+    1.51,
+    -27.6
+   ],
+   "radius": 0.46,
+   "height": 0.42,
+   "segments": 12,
+   "material": "MP_Mansion_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "UrnBase_-1_1",
+   "center": [
+    0.0,
+    0.65,
+    -27.6
+   ],
+   "radius": 0.62,
+   "height": 1.3,
+   "segments": 12,
+   "material": "MP_Mansion_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "UrnCrown_-1_1",
+   "center": [
+    0.0,
+    1.51,
+    -27.6
+   ],
+   "radius": 0.46,
+   "height": 0.42,
+   "segments": 12,
+   "material": "MP_Mansion_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "UrnBase_-1_2",
+   "center": [
+    7.5,
+    0.65,
+    -27.6
+   ],
+   "radius": 0.62,
+   "height": 1.3,
+   "segments": 12,
+   "material": "MP_Mansion_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "UrnCrown_-1_2",
+   "center": [
+    7.5,
+    1.51,
+    -27.6
+   ],
+   "radius": 0.46,
+   "height": 0.42,
+   "segments": 12,
+   "material": "MP_Mansion_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "UrnBase_1_0",
+   "center": [
+    -7.5,
+    0.65,
+    27.6
+   ],
+   "radius": 0.62,
+   "height": 1.3,
+   "segments": 12,
+   "material": "MP_Mansion_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "UrnCrown_1_0",
+   "center": [
+    -7.5,
+    1.51,
+    27.6
+   ],
+   "radius": 0.46,
+   "height": 0.42,
+   "segments": 12,
+   "material": "MP_Mansion_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "UrnBase_1_1",
+   "center": [
+    0.0,
+    0.65,
+    27.6
+   ],
+   "radius": 0.62,
+   "height": 1.3,
+   "segments": 12,
+   "material": "MP_Mansion_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "UrnCrown_1_1",
+   "center": [
+    0.0,
+    1.51,
+    27.6
+   ],
+   "radius": 0.46,
+   "height": 0.42,
+   "segments": 12,
+   "material": "MP_Mansion_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "UrnBase_1_2",
+   "center": [
+    7.5,
+    0.65,
+    27.6
+   ],
+   "radius": 0.62,
+   "height": 1.3,
+   "segments": 12,
+   "material": "MP_Mansion_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "UrnCrown_1_2",
+   "center": [
+    7.5,
+    1.51,
+    27.6
+   ],
+   "radius": 0.46,
+   "height": 0.42,
+   "segments": 12,
+   "material": "MP_Mansion_special_top",
+   "collider": false,
+   "surface": "Wood"
+  }
+ ],
+ "spawns": [
+  {
+   "team": "CT",
+   "x": -28.0,
+   "y": 0.05,
+   "z": 24.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "CT",
+   "x": -24.0,
+   "y": 0.05,
+   "z": 24.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "CT",
+   "x": 24.0,
+   "y": 0.05,
+   "z": 24.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "CT",
+   "x": 28.0,
+   "y": 0.05,
+   "z": 24.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "CT",
+   "x": -28.0,
+   "y": 0.05,
+   "z": 20.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "CT",
+   "x": 28.0,
+   "y": 0.05,
+   "z": 20.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "CT",
+   "x": -28.0,
+   "y": 0.05,
+   "z": 16.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "CT",
+   "x": 28.0,
+   "y": 0.05,
+   "z": 16.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "T",
+   "x": -28.0,
+   "y": 0.05,
+   "z": -24.0,
+   "yaw": 0.0
+  },
+  {
+   "team": "T",
+   "x": -24.0,
+   "y": 0.05,
+   "z": -24.0,
+   "yaw": 0.0
+  },
+  {
+   "team": "T",
+   "x": 24.0,
+   "y": 0.05,
+   "z": -24.0,
+   "yaw": 0.0
+  },
+  {
+   "team": "T",
+   "x": 28.0,
+   "y": 0.05,
+   "z": -24.0,
+   "yaw": 0.0
+  },
+  {
+   "team": "None",
+   "x": 0.0,
+   "y": 0.05,
+   "z": 0.0,
+   "yaw": 0.0
+  },
+  {
+   "team": "None",
+   "x": -16.0,
+   "y": 0.05,
+   "z": -24.0,
+   "yaw": 90.0
+  },
+  {
+   "team": "None",
+   "x": 16.0,
+   "y": 0.05,
+   "z": -24.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "None",
+   "x": -24.0,
+   "y": 0.05,
+   "z": 8.0,
+   "yaw": 270.0
+  },
+  {
+   "team": "None",
+   "x": 24.0,
+   "y": 0.05,
+   "z": 8.0,
+   "yaw": 0.0
+  },
+  {
+   "team": "None",
+   "x": 0.0,
+   "y": 0.05,
+   "z": 24.0,
+   "yaw": 90.0
+  },
+  {
+   "team": "None",
+   "x": -16.0,
+   "y": 0.05,
+   "z": -8.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "None",
+   "x": 16.0,
+   "y": 0.05,
+   "z": -8.0,
+   "yaw": 270.0
+  }
+ ],
+ "sites": [
+  {
+   "name": "A",
+   "x": 26.0,
+   "y": 1.0,
+   "z": -8.0,
+   "radius": 5.0
+  },
+  {
+   "name": "B",
+   "x": -26.0,
+   "y": 1.0,
+   "z": -8.0,
+   "radius": 5.0
+  }
+ ],
+ "lights": [
+  {
+   "name": "Lantern_0",
+   "pos": [
+    -9.0,
+    3.0,
+    12.0
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.48
+   ],
+   "range": 14.0,
+   "intensity": 1.15
+  },
+  {
+   "name": "Lantern_1",
+   "pos": [
+    9.0,
+    3.0,
+    -12.0
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.48
+   ],
+   "range": 14.0,
+   "intensity": 1.15
+  },
+  {
+   "name": "Lantern_2",
+   "pos": [
+    0.0,
+    3.0,
+    0.0
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.48
+   ],
+   "range": 14.0,
+   "intensity": 1.15
+  },
+  {
+   "name": "Lantern_3",
+   "pos": [
+    0.0,
+    3.0,
+    14.0
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.48
+   ],
+   "range": 14.0,
+   "intensity": 1.15
+  },
+  {
+   "name": "Lantern_4",
+   "pos": [
+    0.0,
+    3.0,
+    -14.0
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.48
+   ],
+   "range": 14.0,
+   "intensity": 1.15
+  }
+ ],
+ "boundsMin": [
+  -33.6,
+  -0.5,
+  -29.6
+ ],
+ "boundsMax": [
+  33.6,
+  5.15,
+  29.6
+ ],
+ "stats": {
+  "boxes": 241,
+  "cylinders": 32,
+  "lights": 5,
+  "vertices": 7216,
+  "triangles": 4248,
+  "colliders": 65,
+  "spawnsCT": 8,
+  "spawnsT": 4,
+  "spawnsFFA": 8
+ }
+}

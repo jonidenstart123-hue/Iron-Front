@@ -1,0 +1,4518 @@
+{
+ "id": "DustTown",
+ "displayName": "Dust Town",
+ "description": "Sun-baked desert town: narrow adobe lanes, a central market well and two walled bomb courtyards.",
+ "theme": "DustTown",
+ "tileSize": 4.0,
+ "cols": 15,
+ "rows": 13,
+ "width": 60.0,
+ "depth": 52.0,
+ "ground": {
+  "material": "MP_DustTown_floor",
+  "surface": "Sand"
+ },
+ "audio": {
+  "ambienceKey": "amb_desert_wind",
+  "musicKey": "matchMusic"
+ },
+ "environment": {
+  "fogColor": [
+   0.86,
+   0.72,
+   0.52
+  ],
+  "fogDensity": 0.01,
+  "ambientColor": [
+   0.6,
+   0.51,
+   0.41
+  ],
+  "sunColor": [
+   1.0,
+   0.89,
+   0.72
+  ],
+  "sunEuler": [
+   52.0,
+   -32.0,
+   0.0
+  ],
+  "sunIntensity": 1.25
+ },
+ "preview": {
+  "yaw": 34.0,
+  "pitch": 49.0,
+  "fovY": 28.0,
+  "bgTint": [
+   35,
+   27,
+   19
+  ],
+  "bgGlow": [
+   108,
+   78,
+   45
+  ],
+  "key": [
+   1.0,
+   0.92,
+   0.8
+  ],
+  "fill": [
+   0.75,
+   0.68,
+   0.62
+  ],
+  "rim": [
+   1.0,
+   0.78,
+   0.54
+  ]
+ },
+ "materials": [
+  {
+   "name": "MP_DustTown_floor",
+   "color": [
+    0.6902,
+    0.5412,
+    0.3608
+   ],
+   "metallic": 0.0,
+   "roughness": 0.88,
+   "surface": "Sand"
+  },
+  {
+   "name": "MP_DustTown_floor_alt",
+   "color": [
+    0.7647,
+    0.6039,
+    0.4157
+   ],
+   "metallic": 0.0,
+   "roughness": 0.86,
+   "surface": "Sand"
+  },
+  {
+   "name": "MP_DustTown_floor_line",
+   "color": [
+    0.4863,
+    0.3725,
+    0.2392
+   ],
+   "metallic": 0.0,
+   "roughness": 0.74,
+   "surface": "Sand"
+  },
+  {
+   "name": "MP_DustTown_wall",
+   "color": [
+    0.7686,
+    0.6039,
+    0.4078
+   ],
+   "metallic": 0.05,
+   "roughness": 0.84,
+   "surface": "Concrete"
+  },
+  {
+   "name": "MP_DustTown_trim",
+   "color": [
+    0.5569,
+    0.4157,
+    0.2706
+   ],
+   "metallic": 0.15,
+   "roughness": 0.62,
+   "surface": "Concrete"
+  },
+  {
+   "name": "MP_DustTown_perimeter",
+   "color": [
+    0.702,
+    0.5412,
+    0.3608
+   ],
+   "metallic": 0.03,
+   "roughness": 0.86,
+   "surface": "Concrete"
+  },
+  {
+   "name": "MP_DustTown_crate",
+   "color": [
+    0.5412,
+    0.3922,
+    0.2118
+   ],
+   "metallic": 0.0,
+   "roughness": 0.82,
+   "surface": "Wood"
+  },
+  {
+   "name": "MP_DustTown_crate_trim",
+   "color": [
+    0.3647,
+    0.2627,
+    0.149
+   ],
+   "metallic": 0.18,
+   "roughness": 0.62,
+   "surface": "Wood"
+  },
+  {
+   "name": "MP_DustTown_barrel",
+   "color": [
+    0.4314,
+    0.4784,
+    0.2902
+   ],
+   "metallic": 0.35,
+   "roughness": 0.52,
+   "surface": "Metal"
+  },
+  {
+   "name": "MP_DustTown_barrier",
+   "color": [
+    0.6039,
+    0.4784,
+    0.3216
+   ],
+   "metallic": 0.05,
+   "roughness": 0.74,
+   "surface": "Sand"
+  },
+  {
+   "name": "MP_DustTown_pillar",
+   "color": [
+    0.7333,
+    0.5843,
+    0.3961
+   ],
+   "metallic": 0.04,
+   "roughness": 0.8,
+   "surface": "Concrete"
+  },
+  {
+   "name": "MP_DustTown_accent",
+   "color": [
+    0.8471,
+    0.698,
+    0.2902
+   ],
+   "metallic": 0.1,
+   "roughness": 0.58,
+   "surface": "Sand"
+  },
+  {
+   "name": "MP_DustTown_metal",
+   "color": [
+    0.4863,
+    0.5059,
+    0.498
+   ],
+   "metallic": 0.82,
+   "roughness": 0.34,
+   "surface": "Metal"
+  },
+  {
+   "name": "MP_DustTown_glass",
+   "color": [
+    0.3451,
+    0.4824,
+    0.4941
+   ],
+   "metallic": 0.4,
+   "roughness": 0.14,
+   "surface": "Glass"
+  },
+  {
+   "name": "MP_DustTown_special",
+   "color": [
+    0.6627,
+    0.5137,
+    0.349
+   ],
+   "metallic": 0.05,
+   "roughness": 0.82,
+   "surface": "Concrete"
+  },
+  {
+   "name": "MP_DustTown_special_trim",
+   "color": [
+    0.8392,
+    0.6902,
+    0.4667
+   ],
+   "metallic": 0.15,
+   "roughness": 0.68,
+   "surface": "Concrete"
+  },
+  {
+   "name": "MP_DustTown_special_top",
+   "color": [
+    0.4235,
+    0.502,
+    0.2745
+   ],
+   "metallic": 0.0,
+   "roughness": 0.86,
+   "surface": "Wood"
+  },
+  {
+   "name": "MP_DustTown_roof",
+   "color": [
+    0.4824,
+    0.3608,
+    0.2275
+   ],
+   "metallic": 0.05,
+   "roughness": 0.76,
+   "surface": "Concrete"
+  }
+ ],
+ "boxes": [
+  {
+   "name": "Floor_MarketLane",
+   "center": [
+    0.0,
+    0.008,
+    0.0
+   ],
+   "size": [
+    4.4,
+    0.02,
+    48.0
+   ],
+   "material": "MP_DustTown_floor_alt",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_MarketPlank_0",
+   "center": [
+    -1.2,
+    0.008,
+    0.0
+   ],
+   "size": [
+    0.24,
+    0.02,
+    32.0
+   ],
+   "material": "MP_DustTown_floor_line",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_MarketPlank_1",
+   "center": [
+    0.0,
+    0.008,
+    0.0
+   ],
+   "size": [
+    0.24,
+    0.02,
+    32.0
+   ],
+   "material": "MP_DustTown_floor_line",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_MarketPlank_2",
+   "center": [
+    1.2,
+    0.008,
+    0.0
+   ],
+   "size": [
+    0.24,
+    0.02,
+    32.0
+   ],
+   "material": "MP_DustTown_floor_line",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_MarketCross_0",
+   "center": [
+    0.0,
+    0.008,
+    -14.0
+   ],
+   "size": [
+    54.0,
+    0.02,
+    1.0
+   ],
+   "material": "MP_DustTown_floor_alt",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_MarketCross_1",
+   "center": [
+    0.0,
+    0.008,
+    -4.0
+   ],
+   "size": [
+    54.0,
+    0.02,
+    1.0
+   ],
+   "material": "MP_DustTown_floor_alt",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_MarketCross_2",
+   "center": [
+    0.0,
+    0.008,
+    6.0
+   ],
+   "size": [
+    54.0,
+    0.02,
+    1.0
+   ],
+   "material": "MP_DustTown_floor_alt",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_MarketCross_3",
+   "center": [
+    0.0,
+    0.008,
+    16.0
+   ],
+   "size": [
+    54.0,
+    0.02,
+    1.0
+   ],
+   "material": "MP_DustTown_floor_alt",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "SitePad_A",
+   "center": [
+    26.0,
+    0.011,
+    -8.0
+   ],
+   "size": [
+    5.2,
+    0.022,
+    5.2
+   ],
+   "material": "MP_DustTown_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "SitePost_A_-1_-1",
+   "center": [
+    23.55,
+    0.5,
+    -10.45
+   ],
+   "size": [
+    0.2,
+    1.0,
+    0.2
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePostCap_A_-1_-1",
+   "center": [
+    23.55,
+    1.04,
+    -10.45
+   ],
+   "size": [
+    0.3,
+    0.1,
+    0.3
+   ],
+   "material": "MP_DustTown_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "SitePost_A_-1_1",
+   "center": [
+    23.55,
+    0.5,
+    -5.55
+   ],
+   "size": [
+    0.2,
+    1.0,
+    0.2
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePostCap_A_-1_1",
+   "center": [
+    23.55,
+    1.04,
+    -5.55
+   ],
+   "size": [
+    0.3,
+    0.1,
+    0.3
+   ],
+   "material": "MP_DustTown_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "SitePost_A_1_-1",
+   "center": [
+    28.45,
+    0.5,
+    -10.45
+   ],
+   "size": [
+    0.2,
+    1.0,
+    0.2
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePostCap_A_1_-1",
+   "center": [
+    28.45,
+    1.04,
+    -10.45
+   ],
+   "size": [
+    0.3,
+    0.1,
+    0.3
+   ],
+   "material": "MP_DustTown_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "SitePost_A_1_1",
+   "center": [
+    28.45,
+    0.5,
+    -5.55
+   ],
+   "size": [
+    0.2,
+    1.0,
+    0.2
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePostCap_A_1_1",
+   "center": [
+    28.45,
+    1.04,
+    -5.55
+   ],
+   "size": [
+    0.3,
+    0.1,
+    0.3
+   ],
+   "material": "MP_DustTown_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "SitePad_B",
+   "center": [
+    -26.0,
+    0.011,
+    -8.0
+   ],
+   "size": [
+    5.2,
+    0.022,
+    5.2
+   ],
+   "material": "MP_DustTown_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "SitePost_B_-1_-1",
+   "center": [
+    -28.45,
+    0.5,
+    -10.45
+   ],
+   "size": [
+    0.2,
+    1.0,
+    0.2
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePostCap_B_-1_-1",
+   "center": [
+    -28.45,
+    1.04,
+    -10.45
+   ],
+   "size": [
+    0.3,
+    0.1,
+    0.3
+   ],
+   "material": "MP_DustTown_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "SitePost_B_-1_1",
+   "center": [
+    -28.45,
+    0.5,
+    -5.55
+   ],
+   "size": [
+    0.2,
+    1.0,
+    0.2
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePostCap_B_-1_1",
+   "center": [
+    -28.45,
+    1.04,
+    -5.55
+   ],
+   "size": [
+    0.3,
+    0.1,
+    0.3
+   ],
+   "material": "MP_DustTown_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "SitePost_B_1_-1",
+   "center": [
+    -23.55,
+    0.5,
+    -10.45
+   ],
+   "size": [
+    0.2,
+    1.0,
+    0.2
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePostCap_B_1_-1",
+   "center": [
+    -23.55,
+    1.04,
+    -10.45
+   ],
+   "size": [
+    0.3,
+    0.1,
+    0.3
+   ],
+   "material": "MP_DustTown_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "SitePost_B_1_1",
+   "center": [
+    -23.55,
+    0.5,
+    -5.55
+   ],
+   "size": [
+    0.2,
+    1.0,
+    0.2
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "SitePostCap_B_1_1",
+   "center": [
+    -23.55,
+    1.04,
+    -5.55
+   ],
+   "size": [
+    0.3,
+    0.1,
+    0.3
+   ],
+   "material": "MP_DustTown_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Wall_0_4",
+   "center": [
+    -12.0,
+    1.55,
+    24.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_0_4",
+   "center": [
+    -12.0,
+    3.175,
+    24.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_0_4",
+   "center": [
+    -12.0,
+    0.16,
+    24.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_0_10",
+   "center": [
+    12.0,
+    1.55,
+    24.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_0_10",
+   "center": [
+    12.0,
+    3.175,
+    24.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_0_10",
+   "center": [
+    12.0,
+    0.16,
+    24.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_1_3",
+   "center": [
+    -16.0,
+    1.55,
+    20.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_1_3",
+   "center": [
+    -16.0,
+    3.175,
+    20.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_1_3",
+   "center": [
+    -16.0,
+    0.16,
+    20.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_1_4",
+   "center": [
+    -12.0,
+    1.55,
+    20.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_1_4",
+   "center": [
+    -12.0,
+    3.175,
+    20.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_1_4",
+   "center": [
+    -12.0,
+    0.16,
+    20.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Crate_1_6",
+   "center": [
+    -4.0,
+    0.75,
+    20.0
+   ],
+   "size": [
+    1.55,
+    1.5,
+    1.55
+   ],
+   "material": "MP_DustTown_crate",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateBand_1_6",
+   "center": [
+    -4.0,
+    1.06,
+    20.0
+   ],
+   "size": [
+    1.61,
+    0.16,
+    1.61
+   ],
+   "material": "MP_DustTown_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateLid_1_6",
+   "center": [
+    -4.0,
+    1.53,
+    20.0
+   ],
+   "size": [
+    1.64,
+    0.12,
+    1.64
+   ],
+   "material": "MP_DustTown_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Crate_1_8",
+   "center": [
+    4.0,
+    0.75,
+    20.0
+   ],
+   "size": [
+    1.55,
+    1.5,
+    1.55
+   ],
+   "material": "MP_DustTown_crate",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateBand_1_8",
+   "center": [
+    4.0,
+    1.06,
+    20.0
+   ],
+   "size": [
+    1.61,
+    0.16,
+    1.61
+   ],
+   "material": "MP_DustTown_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateLid_1_8",
+   "center": [
+    4.0,
+    1.53,
+    20.0
+   ],
+   "size": [
+    1.64,
+    0.12,
+    1.64
+   ],
+   "material": "MP_DustTown_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Wall_1_10",
+   "center": [
+    12.0,
+    1.55,
+    20.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_1_10",
+   "center": [
+    12.0,
+    3.175,
+    20.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_1_10",
+   "center": [
+    12.0,
+    0.16,
+    20.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_1_11",
+   "center": [
+    16.0,
+    1.55,
+    20.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_1_11",
+   "center": [
+    16.0,
+    3.175,
+    20.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_1_11",
+   "center": [
+    16.0,
+    0.16,
+    20.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_2_3",
+   "center": [
+    -16.0,
+    1.55,
+    16.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_2_3",
+   "center": [
+    -16.0,
+    3.175,
+    16.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_2_3",
+   "center": [
+    -16.0,
+    0.16,
+    16.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_2_13",
+   "center": [
+    24.0,
+    1.55,
+    16.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_2_13",
+   "center": [
+    24.0,
+    3.175,
+    16.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_2_13",
+   "center": [
+    24.0,
+    0.16,
+    16.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_3_0",
+   "center": [
+    -28.0,
+    1.55,
+    12.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_3_0",
+   "center": [
+    -28.0,
+    3.175,
+    12.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_3_0",
+   "center": [
+    -28.0,
+    0.16,
+    12.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_3_1",
+   "center": [
+    -24.0,
+    1.55,
+    12.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_3_1",
+   "center": [
+    -24.0,
+    3.175,
+    12.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_3_1",
+   "center": [
+    -24.0,
+    0.16,
+    12.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_3_5",
+   "center": [
+    -8.0,
+    1.55,
+    12.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_3_5",
+   "center": [
+    -8.0,
+    3.175,
+    12.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_3_5",
+   "center": [
+    -8.0,
+    0.16,
+    12.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_3_6",
+   "center": [
+    -4.0,
+    1.55,
+    12.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_3_6",
+   "center": [
+    -4.0,
+    3.175,
+    12.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_3_6",
+   "center": [
+    -4.0,
+    0.16,
+    12.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_3_7",
+   "center": [
+    0.0,
+    1.55,
+    12.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_3_7",
+   "center": [
+    0.0,
+    3.175,
+    12.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_3_7",
+   "center": [
+    0.0,
+    0.16,
+    12.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_3_8",
+   "center": [
+    4.0,
+    1.55,
+    12.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_3_8",
+   "center": [
+    4.0,
+    3.175,
+    12.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_3_8",
+   "center": [
+    4.0,
+    0.16,
+    12.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_3_9",
+   "center": [
+    8.0,
+    1.55,
+    12.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_3_9",
+   "center": [
+    8.0,
+    3.175,
+    12.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_3_9",
+   "center": [
+    8.0,
+    0.16,
+    12.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_3_13",
+   "center": [
+    24.0,
+    1.55,
+    12.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_3_13",
+   "center": [
+    24.0,
+    3.175,
+    12.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_3_13",
+   "center": [
+    24.0,
+    0.16,
+    12.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_3_14",
+   "center": [
+    28.0,
+    1.55,
+    12.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_3_14",
+   "center": [
+    28.0,
+    3.175,
+    12.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_3_14",
+   "center": [
+    28.0,
+    0.16,
+    12.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_4_0",
+   "center": [
+    -28.0,
+    1.55,
+    8.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_4_0",
+   "center": [
+    -28.0,
+    3.175,
+    8.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_4_0",
+   "center": [
+    -28.0,
+    0.16,
+    8.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_4_3",
+   "center": [
+    -16.0,
+    1.55,
+    8.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_4_3",
+   "center": [
+    -16.0,
+    3.175,
+    8.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_4_3",
+   "center": [
+    -16.0,
+    0.16,
+    8.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_4_5",
+   "center": [
+    -8.0,
+    1.55,
+    8.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_4_5",
+   "center": [
+    -8.0,
+    3.175,
+    8.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_4_5",
+   "center": [
+    -8.0,
+    0.16,
+    8.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_4_9",
+   "center": [
+    8.0,
+    1.55,
+    8.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_4_9",
+   "center": [
+    8.0,
+    3.175,
+    8.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_4_9",
+   "center": [
+    8.0,
+    0.16,
+    8.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_4_11",
+   "center": [
+    16.0,
+    1.55,
+    8.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_4_11",
+   "center": [
+    16.0,
+    3.175,
+    8.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_4_11",
+   "center": [
+    16.0,
+    0.16,
+    8.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_4_14",
+   "center": [
+    28.0,
+    1.55,
+    8.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_4_14",
+   "center": [
+    28.0,
+    3.175,
+    8.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_4_14",
+   "center": [
+    28.0,
+    0.16,
+    8.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_5_0",
+   "center": [
+    -28.0,
+    1.55,
+    4.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_5_0",
+   "center": [
+    -28.0,
+    3.175,
+    4.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_5_0",
+   "center": [
+    -28.0,
+    0.16,
+    4.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Crate_5_2",
+   "center": [
+    -20.0,
+    0.75,
+    4.0
+   ],
+   "size": [
+    1.55,
+    1.5,
+    1.55
+   ],
+   "material": "MP_DustTown_crate",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateBand_5_2",
+   "center": [
+    -20.0,
+    1.06,
+    4.0
+   ],
+   "size": [
+    1.61,
+    0.16,
+    1.61
+   ],
+   "material": "MP_DustTown_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateLid_5_2",
+   "center": [
+    -20.0,
+    1.53,
+    4.0
+   ],
+   "size": [
+    1.64,
+    0.12,
+    1.64
+   ],
+   "material": "MP_DustTown_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Wall_5_3",
+   "center": [
+    -16.0,
+    1.55,
+    4.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_5_3",
+   "center": [
+    -16.0,
+    3.175,
+    4.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_5_3",
+   "center": [
+    -16.0,
+    0.16,
+    4.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Pillar_5_7",
+   "center": [
+    0.0,
+    1.825,
+    4.0
+   ],
+   "size": [
+    1.08,
+    3.65,
+    1.08
+   ],
+   "material": "MP_DustTown_pillar",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PillarBase_5_7",
+   "center": [
+    0.0,
+    0.2,
+    4.0
+   ],
+   "size": [
+    1.34,
+    0.4,
+    1.34
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PillarCap_5_7",
+   "center": [
+    0.0,
+    3.79,
+    4.0
+   ],
+   "size": [
+    1.4,
+    0.28,
+    1.4
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_5_11",
+   "center": [
+    16.0,
+    1.55,
+    4.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_5_11",
+   "center": [
+    16.0,
+    3.175,
+    4.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_5_11",
+   "center": [
+    16.0,
+    0.16,
+    4.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Crate_5_12",
+   "center": [
+    20.0,
+    0.75,
+    4.0
+   ],
+   "size": [
+    1.55,
+    1.5,
+    1.55
+   ],
+   "material": "MP_DustTown_crate",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateBand_5_12",
+   "center": [
+    20.0,
+    1.06,
+    4.0
+   ],
+   "size": [
+    1.61,
+    0.16,
+    1.61
+   ],
+   "material": "MP_DustTown_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateLid_5_12",
+   "center": [
+    20.0,
+    1.53,
+    4.0
+   ],
+   "size": [
+    1.64,
+    0.12,
+    1.64
+   ],
+   "material": "MP_DustTown_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Wall_5_14",
+   "center": [
+    28.0,
+    1.55,
+    4.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_5_14",
+   "center": [
+    28.0,
+    3.175,
+    4.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_5_14",
+   "center": [
+    28.0,
+    0.16,
+    4.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_6_0",
+   "center": [
+    -28.0,
+    1.55,
+    0.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_6_0",
+   "center": [
+    -28.0,
+    3.175,
+    0.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_6_0",
+   "center": [
+    -28.0,
+    0.16,
+    0.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_6_5",
+   "center": [
+    -8.0,
+    1.55,
+    0.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_6_5",
+   "center": [
+    -8.0,
+    3.175,
+    0.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_6_5",
+   "center": [
+    -8.0,
+    0.16,
+    0.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_6_9",
+   "center": [
+    8.0,
+    1.55,
+    0.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_6_9",
+   "center": [
+    8.0,
+    3.175,
+    0.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_6_9",
+   "center": [
+    8.0,
+    0.16,
+    0.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_6_14",
+   "center": [
+    28.0,
+    1.55,
+    0.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_6_14",
+   "center": [
+    28.0,
+    3.175,
+    0.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_6_14",
+   "center": [
+    28.0,
+    0.16,
+    0.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_7_3",
+   "center": [
+    -16.0,
+    1.55,
+    -4.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_7_3",
+   "center": [
+    -16.0,
+    3.175,
+    -4.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_7_3",
+   "center": [
+    -16.0,
+    0.16,
+    -4.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_7_7",
+   "center": [
+    0.0,
+    1.55,
+    -4.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_7_7",
+   "center": [
+    0.0,
+    3.175,
+    -4.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_7_7",
+   "center": [
+    0.0,
+    0.16,
+    -4.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_7_11",
+   "center": [
+    16.0,
+    1.55,
+    -4.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_7_11",
+   "center": [
+    16.0,
+    3.175,
+    -4.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_7_11",
+   "center": [
+    16.0,
+    0.16,
+    -4.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Crate_8_2",
+   "center": [
+    -20.0,
+    0.75,
+    -8.0
+   ],
+   "size": [
+    1.55,
+    1.5,
+    1.55
+   ],
+   "material": "MP_DustTown_crate",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateBand_8_2",
+   "center": [
+    -20.0,
+    1.06,
+    -8.0
+   ],
+   "size": [
+    1.61,
+    0.16,
+    1.61
+   ],
+   "material": "MP_DustTown_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateLid_8_2",
+   "center": [
+    -20.0,
+    1.53,
+    -8.0
+   ],
+   "size": [
+    1.64,
+    0.12,
+    1.64
+   ],
+   "material": "MP_DustTown_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Wall_8_3",
+   "center": [
+    -16.0,
+    1.55,
+    -8.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_8_3",
+   "center": [
+    -16.0,
+    3.175,
+    -8.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_8_3",
+   "center": [
+    -16.0,
+    0.16,
+    -8.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Barrier_8_5",
+   "center": [
+    -8.0,
+    0.53,
+    -8.0
+   ],
+   "size": [
+    2.9,
+    1.06,
+    0.72
+   ],
+   "material": "MP_DustTown_barrier",
+   "collider": true,
+   "surface": "Sand"
+  },
+  {
+   "name": "BarrierCap_8_5",
+   "center": [
+    -8.0,
+    1.1,
+    -8.0
+   ],
+   "size": [
+    3.02,
+    0.14,
+    0.82
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Barrier_8_9",
+   "center": [
+    8.0,
+    0.53,
+    -8.0
+   ],
+   "size": [
+    2.9,
+    1.06,
+    0.72
+   ],
+   "material": "MP_DustTown_barrier",
+   "collider": true,
+   "surface": "Sand"
+  },
+  {
+   "name": "BarrierCap_8_9",
+   "center": [
+    8.0,
+    1.1,
+    -8.0
+   ],
+   "size": [
+    3.02,
+    0.14,
+    0.82
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_8_11",
+   "center": [
+    16.0,
+    1.55,
+    -8.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_8_11",
+   "center": [
+    16.0,
+    3.175,
+    -8.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_8_11",
+   "center": [
+    16.0,
+    0.16,
+    -8.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Crate_8_12",
+   "center": [
+    20.0,
+    0.75,
+    -8.0
+   ],
+   "size": [
+    1.55,
+    1.5,
+    1.55
+   ],
+   "material": "MP_DustTown_crate",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateBand_8_12",
+   "center": [
+    20.0,
+    1.06,
+    -8.0
+   ],
+   "size": [
+    1.61,
+    0.16,
+    1.61
+   ],
+   "material": "MP_DustTown_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateLid_8_12",
+   "center": [
+    20.0,
+    1.53,
+    -8.0
+   ],
+   "size": [
+    1.64,
+    0.12,
+    1.64
+   ],
+   "material": "MP_DustTown_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Wall_9_6",
+   "center": [
+    -4.0,
+    1.55,
+    -12.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_9_6",
+   "center": [
+    -4.0,
+    3.175,
+    -12.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_9_6",
+   "center": [
+    -4.0,
+    0.16,
+    -12.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_9_8",
+   "center": [
+    4.0,
+    1.55,
+    -12.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_9_8",
+   "center": [
+    4.0,
+    3.175,
+    -12.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_9_8",
+   "center": [
+    4.0,
+    0.16,
+    -12.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_10_0",
+   "center": [
+    -28.0,
+    1.55,
+    -16.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_10_0",
+   "center": [
+    -28.0,
+    3.175,
+    -16.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_10_0",
+   "center": [
+    -28.0,
+    0.16,
+    -16.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_10_3",
+   "center": [
+    -16.0,
+    1.55,
+    -16.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_10_3",
+   "center": [
+    -16.0,
+    3.175,
+    -16.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_10_3",
+   "center": [
+    -16.0,
+    0.16,
+    -16.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_10_4",
+   "center": [
+    -12.0,
+    1.55,
+    -16.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_10_4",
+   "center": [
+    -12.0,
+    3.175,
+    -16.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_10_4",
+   "center": [
+    -12.0,
+    0.16,
+    -16.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_10_10",
+   "center": [
+    12.0,
+    1.55,
+    -16.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_10_10",
+   "center": [
+    12.0,
+    3.175,
+    -16.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_10_10",
+   "center": [
+    12.0,
+    0.16,
+    -16.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_10_11",
+   "center": [
+    16.0,
+    1.55,
+    -16.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_10_11",
+   "center": [
+    16.0,
+    3.175,
+    -16.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_10_11",
+   "center": [
+    16.0,
+    0.16,
+    -16.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_10_14",
+   "center": [
+    28.0,
+    1.55,
+    -16.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_10_14",
+   "center": [
+    28.0,
+    3.175,
+    -16.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_10_14",
+   "center": [
+    28.0,
+    0.16,
+    -16.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_11_0",
+   "center": [
+    -28.0,
+    1.55,
+    -20.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_11_0",
+   "center": [
+    -28.0,
+    3.175,
+    -20.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_11_0",
+   "center": [
+    -28.0,
+    0.16,
+    -20.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Crate_11_1",
+   "center": [
+    -24.0,
+    0.75,
+    -20.0
+   ],
+   "size": [
+    1.55,
+    1.5,
+    1.55
+   ],
+   "material": "MP_DustTown_crate",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateBand_11_1",
+   "center": [
+    -24.0,
+    1.06,
+    -20.0
+   ],
+   "size": [
+    1.61,
+    0.16,
+    1.61
+   ],
+   "material": "MP_DustTown_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateLid_11_1",
+   "center": [
+    -24.0,
+    1.53,
+    -20.0
+   ],
+   "size": [
+    1.64,
+    0.12,
+    1.64
+   ],
+   "material": "MP_DustTown_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Crate_11_9",
+   "center": [
+    8.0,
+    0.75,
+    -20.0
+   ],
+   "size": [
+    1.55,
+    1.5,
+    1.55
+   ],
+   "material": "MP_DustTown_crate",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateBand_11_9",
+   "center": [
+    8.0,
+    1.06,
+    -20.0
+   ],
+   "size": [
+    1.61,
+    0.16,
+    1.61
+   ],
+   "material": "MP_DustTown_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateLid_11_9",
+   "center": [
+    8.0,
+    1.53,
+    -20.0
+   ],
+   "size": [
+    1.64,
+    0.12,
+    1.64
+   ],
+   "material": "MP_DustTown_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Crate_11_13",
+   "center": [
+    24.0,
+    0.75,
+    -20.0
+   ],
+   "size": [
+    1.55,
+    1.5,
+    1.55
+   ],
+   "material": "MP_DustTown_crate",
+   "collider": true,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateBand_11_13",
+   "center": [
+    24.0,
+    1.06,
+    -20.0
+   ],
+   "size": [
+    1.61,
+    0.16,
+    1.61
+   ],
+   "material": "MP_DustTown_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "CrateLid_11_13",
+   "center": [
+    24.0,
+    1.53,
+    -20.0
+   ],
+   "size": [
+    1.64,
+    0.12,
+    1.64
+   ],
+   "material": "MP_DustTown_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Wall_11_14",
+   "center": [
+    28.0,
+    1.55,
+    -20.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_11_14",
+   "center": [
+    28.0,
+    3.175,
+    -20.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_11_14",
+   "center": [
+    28.0,
+    0.16,
+    -20.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_12_4",
+   "center": [
+    -12.0,
+    1.55,
+    -24.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_12_4",
+   "center": [
+    -12.0,
+    3.175,
+    -24.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_12_4",
+   "center": [
+    -12.0,
+    0.16,
+    -24.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Wall_12_10",
+   "center": [
+    12.0,
+    1.55,
+    -24.0
+   ],
+   "size": [
+    3.94,
+    3.1,
+    3.94
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallCap_12_10",
+   "center": [
+    12.0,
+    3.175,
+    -24.0
+   ],
+   "size": [
+    3.98,
+    0.15,
+    3.98
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "WallBase_12_10",
+   "center": [
+    12.0,
+    0.16,
+    -24.0
+   ],
+   "size": [
+    4.04,
+    0.32,
+    4.04
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Perimeter_N",
+   "center": [
+    0.0,
+    1.9,
+    26.36
+   ],
+   "size": [
+    61.44,
+    3.8,
+    0.72
+   ],
+   "material": "MP_DustTown_perimeter",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Perimeter_S",
+   "center": [
+    0.0,
+    1.9,
+    -26.36
+   ],
+   "size": [
+    61.44,
+    3.8,
+    0.72
+   ],
+   "material": "MP_DustTown_perimeter",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Perimeter_E",
+   "center": [
+    30.36,
+    1.9,
+    0.0
+   ],
+   "size": [
+    0.72,
+    3.8,
+    52.0
+   ],
+   "material": "MP_DustTown_perimeter",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Perimeter_W",
+   "center": [
+    -30.36,
+    1.9,
+    0.0
+   ],
+   "size": [
+    0.72,
+    3.8,
+    52.0
+   ],
+   "material": "MP_DustTown_perimeter",
+   "collider": true,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PerimeterTrim_N",
+   "center": [
+    0.0,
+    3.88,
+    26.36
+   ],
+   "size": [
+    61.56,
+    0.16,
+    0.84
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PerimeterTrim_S",
+   "center": [
+    0.0,
+    3.88,
+    -26.36
+   ],
+   "size": [
+    61.56,
+    0.16,
+    0.84
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PerimeterTrim_E",
+   "center": [
+    30.36,
+    3.88,
+    0.0
+   ],
+   "size": [
+    0.84,
+    0.16,
+    52.12
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PerimeterTrim_W",
+   "center": [
+    -30.36,
+    3.88,
+    0.0
+   ],
+   "size": [
+    0.84,
+    0.16,
+    52.12
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CornerPost_-1_-1",
+   "center": [
+    -30.42,
+    2.25,
+    -26.42
+   ],
+   "size": [
+    1.25,
+    4.5,
+    1.25
+   ],
+   "material": "MP_DustTown_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CornerPostCap_-1_-1",
+   "center": [
+    -30.42,
+    4.66,
+    -26.42
+   ],
+   "size": [
+    1.45,
+    0.22,
+    1.45
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CornerPost_-1_1",
+   "center": [
+    -30.42,
+    2.25,
+    26.42
+   ],
+   "size": [
+    1.25,
+    4.5,
+    1.25
+   ],
+   "material": "MP_DustTown_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CornerPostCap_-1_1",
+   "center": [
+    -30.42,
+    4.66,
+    26.42
+   ],
+   "size": [
+    1.45,
+    0.22,
+    1.45
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CornerPost_1_-1",
+   "center": [
+    30.42,
+    2.25,
+    -26.42
+   ],
+   "size": [
+    1.25,
+    4.5,
+    1.25
+   ],
+   "material": "MP_DustTown_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CornerPostCap_1_-1",
+   "center": [
+    30.42,
+    4.66,
+    -26.42
+   ],
+   "size": [
+    1.45,
+    0.22,
+    1.45
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CornerPost_1_1",
+   "center": [
+    30.42,
+    2.25,
+    26.42
+   ],
+   "size": [
+    1.25,
+    4.5,
+    1.25
+   ],
+   "material": "MP_DustTown_pillar",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CornerPostCap_1_1",
+   "center": [
+    30.42,
+    4.66,
+    26.42
+   ],
+   "size": [
+    1.45,
+    0.22,
+    1.45
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "AdobeTower_-1_-1",
+   "center": [
+    -32.6,
+    3.1,
+    -28.2
+   ],
+   "size": [
+    3.2,
+    6.2,
+    3.2
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "AdobeTowerTrim_-1_-1",
+   "center": [
+    -32.6,
+    6.45,
+    -28.2
+   ],
+   "size": [
+    3.7,
+    0.35,
+    3.7
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "AdobeTowerBeam_-1_-1",
+   "center": [
+    -32.6,
+    5.55,
+    -28.2
+   ],
+   "size": [
+    3.85,
+    0.22,
+    3.85
+   ],
+   "material": "MP_DustTown_crate",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "AdobeTowerTop_-1_-1",
+   "center": [
+    -32.6,
+    7.0,
+    -28.2
+   ],
+   "size": [
+    2.2,
+    0.7,
+    2.2
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "AdobeTower_-1_1",
+   "center": [
+    -32.6,
+    3.1,
+    28.2
+   ],
+   "size": [
+    3.2,
+    6.2,
+    3.2
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "AdobeTowerTrim_-1_1",
+   "center": [
+    -32.6,
+    6.45,
+    28.2
+   ],
+   "size": [
+    3.7,
+    0.35,
+    3.7
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "AdobeTowerBeam_-1_1",
+   "center": [
+    -32.6,
+    5.55,
+    28.2
+   ],
+   "size": [
+    3.85,
+    0.22,
+    3.85
+   ],
+   "material": "MP_DustTown_crate",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "AdobeTowerTop_-1_1",
+   "center": [
+    -32.6,
+    7.0,
+    28.2
+   ],
+   "size": [
+    2.2,
+    0.7,
+    2.2
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "AdobeTower_1_-1",
+   "center": [
+    32.6,
+    3.1,
+    -28.2
+   ],
+   "size": [
+    3.2,
+    6.2,
+    3.2
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "AdobeTowerTrim_1_-1",
+   "center": [
+    32.6,
+    6.45,
+    -28.2
+   ],
+   "size": [
+    3.7,
+    0.35,
+    3.7
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "AdobeTowerBeam_1_-1",
+   "center": [
+    32.6,
+    5.55,
+    -28.2
+   ],
+   "size": [
+    3.85,
+    0.22,
+    3.85
+   ],
+   "material": "MP_DustTown_crate",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "AdobeTowerTop_1_-1",
+   "center": [
+    32.6,
+    7.0,
+    -28.2
+   ],
+   "size": [
+    2.2,
+    0.7,
+    2.2
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "AdobeTower_1_1",
+   "center": [
+    32.6,
+    3.1,
+    28.2
+   ],
+   "size": [
+    3.2,
+    6.2,
+    3.2
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "AdobeTowerTrim_1_1",
+   "center": [
+    32.6,
+    6.45,
+    28.2
+   ],
+   "size": [
+    3.7,
+    0.35,
+    3.7
+   ],
+   "material": "MP_DustTown_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "AdobeTowerBeam_1_1",
+   "center": [
+    32.6,
+    5.55,
+    28.2
+   ],
+   "size": [
+    3.85,
+    0.22,
+    3.85
+   ],
+   "material": "MP_DustTown_crate",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "AdobeTowerTop_1_1",
+   "center": [
+    32.6,
+    7.0,
+    28.2
+   ],
+   "size": [
+    2.2,
+    0.7,
+    2.2
+   ],
+   "material": "MP_DustTown_wall",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "AwningFrame_-1",
+   "center": [
+    0.0,
+    4.6,
+    -28.0
+   ],
+   "size": [
+    6.4,
+    0.24,
+    1.8
+   ],
+   "material": "MP_DustTown_crate",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "AwningCloth_-1",
+   "center": [
+    0.0,
+    4.78,
+    -28.0
+   ],
+   "size": [
+    6.0,
+    0.08,
+    1.6
+   ],
+   "material": "MP_DustTown_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "AwningFrame_1",
+   "center": [
+    0.0,
+    4.6,
+    28.0
+   ],
+   "size": [
+    6.4,
+    0.24,
+    1.8
+   ],
+   "material": "MP_DustTown_crate",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "AwningCloth_1",
+   "center": [
+    0.0,
+    4.78,
+    28.0
+   ],
+   "size": [
+    6.0,
+    0.08,
+    1.6
+   ],
+   "material": "MP_DustTown_accent",
+   "collider": false,
+   "surface": "Sand"
+  }
+ ],
+ "cylinders": [
+  {
+   "name": "PalmTrunk_-1_-1",
+   "center": [
+    -30.7,
+    1.8,
+    -28.6
+   ],
+   "radius": 0.2,
+   "height": 3.6,
+   "segments": 8,
+   "material": "MP_DustTown_crate",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "PalmCrown_-1_-1",
+   "center": [
+    -30.7,
+    3.75,
+    -28.6
+   ],
+   "radius": 1.15,
+   "height": 0.3,
+   "segments": 10,
+   "material": "MP_DustTown_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "PalmCrownHi_-1_-1",
+   "center": [
+    -30.7,
+    4.01,
+    -28.6
+   ],
+   "radius": 0.72,
+   "height": 0.22,
+   "segments": 10,
+   "material": "MP_DustTown_barrel",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "PalmTrunk_-1_1",
+   "center": [
+    -30.7,
+    1.8,
+    28.6
+   ],
+   "radius": 0.2,
+   "height": 3.6,
+   "segments": 8,
+   "material": "MP_DustTown_crate",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "PalmCrown_-1_1",
+   "center": [
+    -30.7,
+    3.75,
+    28.6
+   ],
+   "radius": 1.15,
+   "height": 0.3,
+   "segments": 10,
+   "material": "MP_DustTown_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "PalmCrownHi_-1_1",
+   "center": [
+    -30.7,
+    4.01,
+    28.6
+   ],
+   "radius": 0.72,
+   "height": 0.22,
+   "segments": 10,
+   "material": "MP_DustTown_barrel",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "PalmTrunk_1_-1",
+   "center": [
+    30.7,
+    1.8,
+    -28.6
+   ],
+   "radius": 0.2,
+   "height": 3.6,
+   "segments": 8,
+   "material": "MP_DustTown_crate",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "PalmCrown_1_-1",
+   "center": [
+    30.7,
+    3.75,
+    -28.6
+   ],
+   "radius": 1.15,
+   "height": 0.3,
+   "segments": 10,
+   "material": "MP_DustTown_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "PalmCrownHi_1_-1",
+   "center": [
+    30.7,
+    4.01,
+    -28.6
+   ],
+   "radius": 0.72,
+   "height": 0.22,
+   "segments": 10,
+   "material": "MP_DustTown_barrel",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "PalmTrunk_1_1",
+   "center": [
+    30.7,
+    1.8,
+    28.6
+   ],
+   "radius": 0.2,
+   "height": 3.6,
+   "segments": 8,
+   "material": "MP_DustTown_crate",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "PalmCrown_1_1",
+   "center": [
+    30.7,
+    3.75,
+    28.6
+   ],
+   "radius": 1.15,
+   "height": 0.3,
+   "segments": 10,
+   "material": "MP_DustTown_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "PalmCrownHi_1_1",
+   "center": [
+    30.7,
+    4.01,
+    28.6
+   ],
+   "radius": 0.72,
+   "height": 0.22,
+   "segments": 10,
+   "material": "MP_DustTown_barrel",
+   "collider": false,
+   "surface": "Metal"
+  }
+ ],
+ "spawns": [
+  {
+   "team": "CT",
+   "x": -28.0,
+   "y": 0.05,
+   "z": 24.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "CT",
+   "x": -24.0,
+   "y": 0.05,
+   "z": 24.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "CT",
+   "x": 24.0,
+   "y": 0.05,
+   "z": 24.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "CT",
+   "x": 28.0,
+   "y": 0.05,
+   "z": 24.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "CT",
+   "x": -28.0,
+   "y": 0.05,
+   "z": 20.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "CT",
+   "x": -24.0,
+   "y": 0.05,
+   "z": 20.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "CT",
+   "x": 24.0,
+   "y": 0.05,
+   "z": 20.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "CT",
+   "x": 28.0,
+   "y": 0.05,
+   "z": 20.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "CT",
+   "x": -28.0,
+   "y": 0.05,
+   "z": 16.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "T",
+   "x": -28.0,
+   "y": 0.05,
+   "z": -24.0,
+   "yaw": 0.0
+  },
+  {
+   "team": "T",
+   "x": -24.0,
+   "y": 0.05,
+   "z": -24.0,
+   "yaw": 0.0
+  },
+  {
+   "team": "T",
+   "x": 24.0,
+   "y": 0.05,
+   "z": -24.0,
+   "yaw": 0.0
+  },
+  {
+   "team": "T",
+   "x": 28.0,
+   "y": 0.05,
+   "z": -24.0,
+   "yaw": 0.0
+  },
+  {
+   "team": "None",
+   "x": 0.0,
+   "y": 0.05,
+   "z": 0.0,
+   "yaw": 0.0
+  },
+  {
+   "team": "None",
+   "x": -16.0,
+   "y": 0.05,
+   "z": 24.0,
+   "yaw": 90.0
+  },
+  {
+   "team": "None",
+   "x": 16.0,
+   "y": 0.05,
+   "z": 24.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "None",
+   "x": -16.0,
+   "y": 0.05,
+   "z": -24.0,
+   "yaw": 270.0
+  },
+  {
+   "team": "None",
+   "x": 16.0,
+   "y": 0.05,
+   "z": -24.0,
+   "yaw": 0.0
+  },
+  {
+   "team": "None",
+   "x": -24.0,
+   "y": 0.05,
+   "z": 4.0,
+   "yaw": 90.0
+  },
+  {
+   "team": "None",
+   "x": 24.0,
+   "y": 0.05,
+   "z": 4.0,
+   "yaw": 180.0
+  },
+  {
+   "team": "None",
+   "x": 0.0,
+   "y": 0.05,
+   "z": 20.0,
+   "yaw": 270.0
+  }
+ ],
+ "sites": [
+  {
+   "name": "A",
+   "x": 26.0,
+   "y": 1.0,
+   "z": -8.0,
+   "radius": 5.0
+  },
+  {
+   "name": "B",
+   "x": -26.0,
+   "y": 1.0,
+   "z": -8.0,
+   "radius": 5.0
+  }
+ ],
+ "lights": [
+  {
+   "name": "MarketLamp_0",
+   "pos": [
+    -9.0,
+    3.0,
+    9.0
+   ],
+   "color": [
+    1.0,
+    0.82,
+    0.58
+   ],
+   "range": 16.0,
+   "intensity": 1.2
+  },
+  {
+   "name": "MarketLamp_1",
+   "pos": [
+    9.0,
+    3.0,
+    -9.0
+   ],
+   "color": [
+    1.0,
+    0.82,
+    0.58
+   ],
+   "range": 16.0,
+   "intensity": 1.2
+  },
+  {
+   "name": "MarketLamp_2",
+   "pos": [
+    0.0,
+    3.0,
+    0.0
+   ],
+   "color": [
+    1.0,
+    0.82,
+    0.58
+   ],
+   "range": 16.0,
+   "intensity": 1.2
+  }
+ ],
+ "boundsMin": [
+  -34.525,
+  -0.5,
+  -30.125
+ ],
+ "boundsMax": [
+  34.525,
+  7.35,
+  30.125
+ ],
+ "stats": {
+  "boxes": 240,
+  "cylinders": 12,
+  "lights": 3,
+  "vertices": 6256,
+  "triangles": 3340,
+  "colliders": 65,
+  "spawnsCT": 9,
+  "spawnsT": 4,
+  "spawnsFFA": 8
+ }
+}

@@ -1,0 +1,137 @@
+# IronFront ModelForge material library
+newmtl A_Titan_Cloth2
+Kd 0.1765 0.2118 0.2431
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 38.8
+d 1.0
+illum 2
+
+newmtl A_Titan_ClothHi
+Kd 0.3294 0.3686 0.4039
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 56.4
+d 1.0
+illum 2
+
+newmtl A_Titan_Gear
+Kd 0.1059 0.1255 0.1451
+Ka 0.08 0.08 0.08
+Ks 0.182 0.182 0.182
+Ns 65.2
+d 1.0
+illum 2
+
+newmtl A_Titan_Metal
+Kd 0.4784 0.5098 0.5412
+Ka 0.08 0.08 0.08
+Ks 0.722 0.722 0.722
+Ns 157.6
+d 1.0
+illum 2
+
+newmtl A_Titan_Armor
+Kd 0.1647 0.1961 0.2235
+Ka 0.08 0.08 0.08
+Ks 0.228 0.228 0.228
+Ns 91.6
+d 1.0
+illum 2
+
+newmtl A_Titan_Plate
+Kd 0.1255 0.1529 0.1765
+Ka 0.08 0.08 0.08
+Ks 0.293 0.293 0.293
+Ns 113.6
+d 1.0
+illum 2
+
+newmtl A_Titan_Accent
+Kd 0.8863 0.4510 0.2275
+Ka 0.08 0.08 0.08
+Ks 0.247 0.247 0.247
+Ns 118.0
+d 1.0
+illum 2
+
+newmtl A_Titan_DarkMetal
+Kd 0.1647 0.1843 0.2039
+Ka 0.08 0.08 0.08
+Ks 0.683 0.683 0.683
+Ns 144.4
+d 1.0
+illum 2
+
+newmtl A_Titan_Boot
+Kd 0.0667 0.0745 0.0863
+Ka 0.08 0.08 0.08
+Ks 0.202 0.202 0.202
+Ns 78.4
+d 1.0
+illum 2
+
+newmtl A_Titan_Sole
+Kd 0.0392 0.0431 0.0510
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 30.0
+d 1.0
+illum 2
+
+newmtl A_Titan_GearHi
+Kd 0.2471 0.2667 0.2824
+Ka 0.08 0.08 0.08
+Ks 0.176 0.176 0.176
+Ns 74.0
+d 1.0
+illum 2
+
+newmtl A_Titan_Cloth
+Kd 0.2314 0.2745 0.3137
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 47.6
+d 1.0
+illum 2
+
+newmtl A_Titan_Glove
+Kd 0.0863 0.0980 0.1137
+Ka 0.08 0.08 0.08
+Ks 0.182 0.182 0.182
+Ns 69.6
+d 1.0
+illum 2
+
+newmtl A_Titan_Stitch
+Kd 0.5529 0.5804 0.6039
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 34.4
+d 1.0
+illum 2
+
+newmtl A_Titan_Mask
+Kd 0.0941 0.1137 0.1294
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 41.0
+d 1.0
+illum 2
+
+newmtl A_Titan_Eye
+Kd 0.0431 0.0431 0.0510
+Ka 0.08 0.08 0.08
+Ks 0.150 0.150 0.150
+Ns 173.0
+d 1.0
+illum 2
+
+newmtl A_Titan_Visor
+Kd 0.1451 0.2902 0.4196
+Ka 0.08 0.08 0.08
+Ks 0.683 0.683 0.683
+Ns 206.0
+d 1.0
+illum 2
+
