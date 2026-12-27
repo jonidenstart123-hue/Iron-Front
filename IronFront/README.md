@@ -81,7 +81,7 @@ python3 Tools/ModelForge/preview.py --sheets    # static contact sheets from exi
 Khronos validation report: `Docs/glb_validation_khronos.json` (re-run with Node `gltf-validator` on `Assets/_Project/Models/Generated/Agents` after regenerating GLBs).
 
 ## Quick start (Unity)
-1. Open `IronFront` in Unity **2022.3.45f1** (LTS) with Android Build Support. Let UPM resolve packages (includes `com.unity.cloud.gltfast` 6.18.0, URP 14.0.11) and import the GLBs.
+1. Open `IronFront` in Unity **2022.3.62f3** (LTS) with Android Build Support. Let UPM resolve packages (includes `com.unity.cloud.gltfast` 6.18.0, URP 14.0.11) and import the GLBs.
 2. `IronFront > Setup > Create Base Scenes` — Boot, MainMenu + 8 `Match_<MapId>` scenes, registered in Build Settings.
 3. `IronFront > Setup > Create Default Config Assets` — agents, weapons, maps, modes.
 4. `IronFront > Setup > 3. Build Rigged Agent Prefabs & Animators`.
@@ -95,7 +95,7 @@ Details: `Docs/SETUP_AND_BUILD.md`.
 
 ## GitHub / APK
 - Workflows (repo root `.github/workflows/`): `android-build.yml`, `validate.yml`
-- `android-build.yml` uses Buildalon actions (`unity-setup@v3`, `activate-unity-license@v3`, `unity-action@v4`): installs Unity 2022.3.45f1 + Android module via the official Unity CLI (no Unity Hub, no `.ulf`), activates a Unity Personal license from a free Unity ID, runs `IronFront.Editor.CiBuild.BuildAndroid` (full setup chain + `BuildPipeline.BuildPlayer`) and uploads `build/Android/IronFront.apk`.
+- `android-build.yml` uses Buildalon actions (`unity-setup@v3`, `activate-unity-license@v3`, `unity-action@v4`): installs Unity 2022.3.62f3 + Android module via the official Unity CLI (no Unity Hub, no `.ulf`), activates a Unity Personal license from a free Unity ID, runs `IronFront.Editor.CiBuild.BuildAndroid` (full setup chain + `BuildPipeline.BuildPlayer`) and uploads `build/Android/IronFront.apk`.
 - Add repository secrets `UNITY_USERNAME` (Unity account e-mail) and `UNITY_PASSWORD`. No secrets are needed for Pro-only fields; `UNITY_SERIAL` is not required for Personal.
 - Run the workflow manually (Actions → Android APK Build → Run workflow) or push a change under `IronFront/Assets|Packages|ProjectSettings`, then download the `IronFront-Android-APK` artifact.
 

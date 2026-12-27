@@ -3,7 +3,7 @@
 > **Honest status:** none of the editor menu items, runtime scripts, URP asset generation, audio import, map runtime build or Android build below has been executed inside Unity in the authoring sandbox (no Unity Editor available). They are written against Unity 2022.3 LTS + URP 14.0.11 + glTFast 6.18.0 APIs. Watch the Console after each step.
 
 ## 1) Open project
-1. Install **Unity Hub** + **Unity 2022.3.45f1** (or compatible 2022.3 LTS).
+1. Install **Unity Hub** + **Unity 2022.3.62f3** (or compatible 2022.3 LTS).
 2. Add Android Build Support (SDK/NDK/OpenJDK) via Unity Hub.
 3. Open folder: `/IronFront`.
 4. Let Unity import packages (URP 14.0.11, glTFast 6.18.0, AI Navigation 1.1.5, ...). First import may take a while (GLBs, OBJs, 169 WAVs).
@@ -65,7 +65,7 @@ Then check/adjust references:
 ## 5) GitHub Actions build
 1. Create a GitHub repo whose root contains the `IronFront/` folder (the workflow files live in the repo root `.github/workflows/` and use `IronFront/...` paths) and push it.
 2. Add repository secrets `UNITY_USERNAME` (the e-mail of a free Unity ID) and `UNITY_PASSWORD` in repo Settings > Secrets and variables > Actions.
-   - `android-build.yml` installs Unity 2022.3.45f1 + Android Build Support with `buildalon/unity-setup@v3` (official Unity CLI, no Unity Hub, no `.ulf`), activates a Personal license with `buildalon/activate-unity-license@v3`, runs `IronFront.Editor.CiBuild.BuildAndroid` via `buildalon/unity-action@v4` (configs -> scenes -> audio -> prefabs -> URP/Android settings -> APK) and uploads `build/Android/IronFront.apk`.
+   - `android-build.yml` installs Unity 2022.3.62f3 + Android Build Support with `buildalon/unity-setup@v3` (official Unity CLI, no Unity Hub, no `.ulf`), activates a Personal license with `buildalon/activate-unity-license@v3`, runs `IronFront.Editor.CiBuild.BuildAndroid` via `buildalon/unity-action@v4` (configs -> scenes -> audio -> prefabs -> URP/Android settings -> APK) and uploads `build/Android/IronFront.apk`.
    - Manual personal `.alf` activation is no longer offered by Unity; the account-based activation above is used instead.
 3. Run workflow `Android APK Build` manually (workflow_dispatch) or push a change under `IronFront/Assets`, `IronFront/Packages` or `IronFront/ProjectSettings`.
 4. Download artifact `IronFront-Android-APK` (plus `Unity-Android-Build-Log` for diagnostics).
