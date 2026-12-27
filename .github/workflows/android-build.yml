@@ -3,48 +3,68 @@ name: Android APK Build
 on:
   workflow_dispatch:
   push:
-    branches: [ main, master ]
+    branches: [ main ]
     paths:
       - "IronFront/Assets/**"
       - "IronFront/Packages/**"
       - "IronFront/ProjectSettings/**"
-      - ".github/workflows/android-build.yml"
 
 jobs:
   build-android:
     name: Build Android APK
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 120
     steps:
       - name: Checkout
         uses: actions/checkout@v4
         with:
           lfs: false
 
-      - name: Cache Library
-        uses: actions/cache@v4
+      - name: Free disk space
+        uses: jlumbroso/free-disk-space@v2.0.0
         with:
-          path: IronFront/Library
-          key: Library-Android-${{ hashFiles('IronFront/Packages/manifest.json') }}
-          restore-keys: |
-            Library-Android-
-            Library-
+          android: true
+          dotnet: true
+          haskell: true
+          large-packages: true
+          docker-images: true
+          swap-storage: false
 
-      # Requires Unity license secrets: UNITY_LICENSE + UNITY_EMAIL + UNITY_PASSWORD
-      # (Personal .ulf) or UNITY_SERIAL + UNITY_EMAIL + UNITY_PASSWORD (Pro/Plus).
-      - name: Build with game-ci/unity-builder (full setup + Android APK)
-        uses: game-ci/unity-builder@v4
-        env:
-          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
-          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
-          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
-          UNITY_SERIAL: ${{ secrets.UNITY_SERIAL }}
+      # Installs Unity 2022.3.45f1 + Android Build Support through the official Unity CLI (no Unity Hub).
+      - name: Set up Unity (2022.3.45f1 + Android)
+        id: unity-setup
+        uses: buildalon/unity-setup@v3
         with:
-          projectPath: IronFront
-          targetPlatform: Android
-          buildMethod: IronFront.Editor.CiBuild.BuildAndroid
-          buildName: IronFront
-          allowDirtyBuild: true
+          version-file: IronFront/ProjectSettings/ProjectVersion.txt
+          build-targets: Android
+          cache-installation: true
+
+      # Activates the Unity Personal license in CI from a free Unity ID (no .ulf / Unity Hub needed).
+      # Secrets: UNITY_USERNAME = Unity account e-mail, UNITY_PASSWORD = Unity account password.
+      - name: Activate Unity Personal license
+        uses: buildalon/activate-unity-license@v3
+        with:
+          license: personal
+          username: ${{ secrets.UNITY_USERNAME || secrets.UNITY_EMAIL }}
+          password: ${{ secrets.UNITY_PASSWORD }}
+
+      # Runs IronFront.Editor.CiBuild.BuildAndroid: configs -> scenes -> audio -> agent prefabs ->
+      # weapon prefabs/materials -> URP + Android settings -> BuildPipeline.BuildPlayer -> build/Android/IronFront.apk
+      - name: Build Android APK (setup chain + build)
+        uses: buildalon/unity-action@v4
+        with:
+          build-target: Android
+          log-name: android-build
+          args: -quit -batchmode -executeMethod IronFront.Editor.CiBuild.BuildAndroid
+
+      - name: Upload Unity build log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: Unity-Android-Build-Log
+          path: IronFront/Builds/Logs/*.log
+          if-no-files-found: ignore
+          retention-days: 14
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4

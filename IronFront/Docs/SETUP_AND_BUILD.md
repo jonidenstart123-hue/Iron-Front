@@ -63,11 +63,12 @@ Then check/adjust references:
 5. Build APK (or AAB for Play Store).
 
 ## 5) GitHub Actions build
-1. Create a GitHub repo whose root contains the `IronFront/` folder (the workflow files use `IronFront/...` paths) and push it.
-2. Add secret `UNITY_LICENSE` (Personal license .ulf contents) in repo Settings > Secrets and variables > Actions.
-   - For Pro/Plus use `UNITY_EMAIL`, `UNITY_PASSWORD`, `UNITY_SERIAL` per game-ci docs.
-3. Push to `main` or run workflow manually.
-4. Download artifact `IronFront-Android-APK`.
+1. Create a GitHub repo whose root contains the `IronFront/` folder (the workflow files live in the repo root `.github/workflows/` and use `IronFront/...` paths) and push it.
+2. Add repository secrets `UNITY_USERNAME` (the e-mail of a free Unity ID) and `UNITY_PASSWORD` in repo Settings > Secrets and variables > Actions.
+   - `android-build.yml` installs Unity 2022.3.45f1 + Android Build Support with `buildalon/unity-setup@v3` (official Unity CLI, no Unity Hub, no `.ulf`), activates a Personal license with `buildalon/activate-unity-license@v3`, runs `IronFront.Editor.CiBuild.BuildAndroid` via `buildalon/unity-action@v4` (configs -> scenes -> audio -> prefabs -> URP/Android settings -> APK) and uploads `build/Android/IronFront.apk`.
+   - Manual personal `.alf` activation is no longer offered by Unity; the account-based activation above is used instead.
+3. Run workflow `Android APK Build` manually (workflow_dispatch) or push a change under `IronFront/Assets`, `IronFront/Packages` or `IronFront/ProjectSettings`.
+4. Download artifact `IronFront-Android-APK` (plus `Unity-Android-Build-Log` for diagnostics).
 5. `validate.yml` runs structure checks and the Python content checks (`maps.py --check`, `audio_synth.py --check`, `anim_check.py`, `lod.py --check`).
 
 ## 6) Install APK on Android
