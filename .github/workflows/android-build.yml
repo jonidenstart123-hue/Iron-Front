@@ -5,9 +5,10 @@ on:
   push:
     branches: [ main ]
     paths:
-      - "IronFront/Assets/**"
-      - "IronFront/Packages/**"
-      - "IronFront/ProjectSettings/**"
+      - "Assets/**"
+      - "Packages/**"
+      - "ProjectSettings/**"
+      - ".github/workflows/android-build.yml"
 
 jobs:
   build-android:
@@ -35,7 +36,7 @@ jobs:
         id: unity-setup
         uses: buildalon/unity-setup@v3
         with:
-          version-file: IronFront/ProjectSettings/ProjectVersion.txt
+          version-file: ProjectSettings/ProjectVersion.txt
           build-targets: Android
           cache-installation: true
 
@@ -62,7 +63,9 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: Unity-Android-Build-Log
-          path: IronFront/Builds/Logs/*.log
+          path: |
+            Builds/Logs/*.log
+            Logs/*.log
           if-no-files-found: ignore
           retention-days: 14
 

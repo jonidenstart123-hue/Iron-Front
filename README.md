@@ -97,7 +97,7 @@ Details: `Docs/SETUP_AND_BUILD.md`.
 - Workflows (repo root `.github/workflows/`): `android-build.yml`, `validate.yml`
 - `android-build.yml` uses Buildalon actions (`unity-setup@v3`, `activate-unity-license@v3`, `unity-action@v4`): installs Unity 2022.3.62f3 + Android module via the official Unity CLI (no Unity Hub, no `.ulf`), activates a Unity Personal license from a free Unity ID, runs `IronFront.Editor.CiBuild.BuildAndroid` (full setup chain + `BuildPipeline.BuildPlayer`) and uploads `build/Android/IronFront.apk`.
 - Add repository secrets `UNITY_USERNAME` (Unity account e-mail) and `UNITY_PASSWORD`. No secrets are needed for Pro-only fields; `UNITY_SERIAL` is not required for Personal.
-- Run the workflow manually (Actions → Android APK Build → Run workflow) or push a change under `IronFront/Assets|Packages|ProjectSettings`, then download the `IronFront-Android-APK` artifact.
+- Run the workflow manually (Actions → Android APK Build → Run workflow) or push a change under `Assets|Packages|ProjectSettings`, then download the `IronFront-Android-APK` artifact.
 
 ## Docs
 - `Docs/MODELS_AND_ANIMATIONS.md` — generated models, rig, 18 clips, LODs, Ranger hero face, 8 maps, procedural audio, validation, Unity integration

@@ -118,12 +118,12 @@ namespace IronFront.Editor
 
         private static string ResolveOutputPath()
         {
-            // Application.dataPath = <workspace>/IronFront/Assets; the workflow uploads <workspace>/build/Android/**/*.apk.
+            // The Unity project lives at the repository root: Application.dataPath = <repo>/Assets.
+            // The workflow uploads <repo>/build/Android/**/*.apk.
             string projectRoot = Path.GetFullPath(Path.Combine(Application.dataPath, ".."));
-            string repoRoot = Path.GetFullPath(Path.Combine(projectRoot, ".."));
             string env = Environment.GetEnvironmentVariable("IRONFRONT_APK_PATH");
             string path = string.IsNullOrEmpty(env)
-                ? Path.Combine(repoRoot, "build", "Android", ProductName + ".apk")
+                ? Path.Combine(projectRoot, "build", "Android", ProductName + ".apk")
                 : Path.GetFullPath(env);
             string dir = Path.GetDirectoryName(path);
             if (!string.IsNullOrEmpty(dir)) Directory.CreateDirectory(dir);

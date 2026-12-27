@@ -154,7 +154,7 @@ Polish details already applied in the generators: scope tubes/rings/lenses, rail
 
 ## 5. Regenerate / validate
 
-Run from the repo root (`IronFront/`), Python 3 standard library only:
+Run from the project root (repository root), Python 3 standard library only:
 
 ```bash
 python3 Tools/ModelForge/generate_all.py            # 32 OBJ/MTL + 10 GLB + 44 LOD OBJ/MTL + manifests

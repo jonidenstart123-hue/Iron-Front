@@ -1,2 +1,35 @@
+# Unity project (repository root is the Unity project root)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.idea/
+.vs/
+.gradle/
+*.apk
+*.aab
+*.keystore
+*.jks
+.DS_Store
+
+# Local deliverables kept in the workspace (not part of the repo)
 /IronFront_project.zip
-/README.md

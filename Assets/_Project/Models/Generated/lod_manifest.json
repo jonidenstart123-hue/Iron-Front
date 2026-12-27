@@ -1,6 +1,6 @@
 {
  "generator": "IronFront ModelForge lod.py (pure-Python vertex clustering)",
- "generated_utc": "2026-12-27T15:30:01Z",
+ "generated_utc": "2026-12-27T20:31:57Z",
  "method": "Uniform-grid vertex clustering with material + winding preservation; degenerate and duplicate triangles removed; grid resolution binary-searched per weapon for the target triangle ratio.",
  "targets": {
   "lod1_ratio": 0.52,
