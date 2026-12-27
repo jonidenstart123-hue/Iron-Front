@@ -1,0 +1,56 @@
+name: Unity Activation File (.alf)
+
+# Manual activation helper for Unity Personal when there is no PC with Unity Hub:
+#   1. Run this workflow -> download artifact "Unity-Activation-File-ALF" (.alf)
+#   2. Upload the .alf at https://license.unity3d.com/manual (sign in / create a free Unity account)
+#   3. Choose Unity Personal -> download the .ulf file
+#   4. Add repository secrets UNITY_LICENSE (.ulf contents), UNITY_EMAIL, UNITY_PASSWORD
+#   5. Run "Android APK Build"
+
+on:
+  workflow_dispatch:
+
+jobs:
+  request-alf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Free disk space
+        uses: jlumbroso/free-disk-space@v2.0.0
+        with:
+          android: true
+          dotnet: true
+          haskell: true
+          large-packages: true
+          docker-images: false
+
+      - name: Generate Unity manual activation file (.alf)
+        run: |
+          mkdir -p activation alf
+          set +e
+          docker run --rm \
+            -v "$PWD/activation:/activation" \
+            -w /activation \
+            unityci/editor:ubuntu-2022.3.45f1-base-3 \
+            unity-editor -nographics -createManualActivationFile -logFile /activation/unity-alf.log
+          code=$?
+          echo "unity-editor exit code: $code"
+          ls -la activation
+          if ls activation/*.alf >/dev/null 2>&1; then
+            cp activation/*.alf alf/
+            echo "ALF generated:"
+            ls -la alf
+          else
+            echo "No .alf generated; last 60 log lines:"
+            tail -n 60 activation/unity-alf.log 2>/dev/null || true
+            exit 1
+          fi
+
+      - name: Upload .alf artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Unity-Activation-File-ALF
+          path: alf/*.alf
+          if-no-files-found: error
