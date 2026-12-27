@@ -72,7 +72,7 @@ namespace IronFront.Core
                     QualitySettings.shadowProjection = ShadowProjection.StableFit;
                     QualitySettings.pixelLightCount = 2;
                     QualitySettings.antiAliasing = 0;
-                    QualitySettings.anisotropicFiltering = AnisotropicFiltering.PerTexture;
+                    QualitySettings.anisotropicFiltering = AnisotropicFiltering.Enable;
                     QualitySettings.lodBias = 1f;
                     QualitySettings.maximumLODLevel = 0;
                     QualitySettings.softParticles = false;
