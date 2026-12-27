@@ -43,7 +43,6 @@ jobs:
           projectPath: IronFront
           targetPlatform: Android
           buildMethod: IronFront.Editor.CiBuild.BuildAndroid
-          androidAppBundle: false
           buildName: IronFront
           allowDirtyBuild: true
 
