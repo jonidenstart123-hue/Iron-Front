@@ -56,13 +56,26 @@ namespace IronFront.Editor
             EnsureFolder(PrefabsRoot);
             AssetDatabase.Refresh();
 
+            // URP/Lit palette materials (agent A_* slots included). glTFast imports GLBs
+            // with Built-In shaders whenever no URP pipeline asset is assigned yet (fresh
+            // CI checkout), and URP skips those ForwardBase passes -> invisible agents.
+            var materials = WeaponPrefabSetup.EnsureGeneratedMaterials();
+
             int built = 0;
             int skipped = 0;
+            int remappedTotal = 0;
+            int slotsTotal = 0;
             foreach (var id in GameIds.Agents.All)
             {
                 try
                 {
-                    if (BuildAgent(id)) built++;
+                    int remapped, slots;
+                    if (BuildAgent(id, materials, out remapped, out slots))
+                    {
+                        built++;
+                        remappedTotal += remapped;
+                        slotsTotal += slots;
+                    }
                     else skipped++;
                 }
                 catch (Exception e)
@@ -73,7 +86,8 @@ namespace IronFront.Editor
             }
             AssetDatabase.SaveAssets();
             AssetDatabase.Refresh();
-            Debug.Log($"[IronFront] Rigged agent setup finished: {built} prefabs built, {skipped} skipped. " +
+            Debug.Log($"[IronFront] Rigged agent setup finished: {built} prefabs built, {skipped} skipped, " +
+                      $"URP material slots remapped {remappedTotal}/{slotsTotal}. " +
                       "If everything was skipped, make sure glTFast imported the GLBs without errors first.");
         }
 
@@ -104,8 +118,10 @@ namespace IronFront.Editor
             Debug.Log($"[IronFront] Generated model set: agents {agents}/10 (OBJ+MTL+GLB), weapons {weapons}/22 (OBJ+MTL), missing {missing}.");
         }
 
-        private static bool BuildAgent(string id)
+        private static bool BuildAgent(string id, Dictionary<string, Material> materials, out int remapped, out int slots)
         {
+            remapped = 0;
+            slots = 0;
             string glbPath = $"{AgentsRoot}/{id}/{id}.glb";
             var modelAsset = AssetDatabase.LoadAssetAtPath<GameObject>(glbPath);
             if (modelAsset == null)
@@ -160,6 +176,11 @@ namespace IronFront.Editor
                 PrefabUtility.UnpackPrefabInstance(instance, PrefabUnpackMode.Completely, InteractionMode.AutomatedAction);
             instance.name = "Agent_" + id;
 
+            // Swap the glTFast-imported materials for the generated URP/Lit palette set.
+            // glTFast picks its Built-In "glTF/*" shaders if no URP pipeline asset was
+            // assigned at import time; those passes are skipped by URP (invisible mesh).
+            remapped = RemapAgentMaterials(instance, materials, out slots);
+
             var animator = instance.GetComponent<Animator>();
             if (animator == null) animator = instance.AddComponent<Animator>();
             animator.runtimeAnimatorController = controller;
@@ -195,8 +216,82 @@ namespace IronFront.Editor
                 config.menuPreviewPrefab = config.characterPrefab;
                 EditorUtility.SetDirty(config);
             }
-            Debug.Log($"[IronFront] {id}: prefab '{prefabPath}' created with {clips.Count} imported clips -> {ClipOrder.Length - missingStates.Count} states.");
+            Debug.Log($"[IronFront] {id}: prefab '{prefabPath}' created with {clips.Count} imported clips -> {ClipOrder.Length - missingStates.Count} states, {remapped}/{slots} URP material slots remapped.");
             return true;
+        }
+
+        private static int RemapAgentMaterials(GameObject root, Dictionary<string, Material> materials, out int slots)
+        {
+            int remapped = 0;
+            slots = 0;
+            foreach (var renderer in root.GetComponentsInChildren<Renderer>(true))
+            {
+                var mats = renderer.sharedMaterials;
+                if (mats == null || mats.Length == 0) continue;
+                for (int i = 0; i < mats.Length; i++)
+                {
+                    slots++;
+                    var src = mats[i];
+                    if (src == null) continue;
+                    string key = CleanMaterialName(src.name);
+                    Material target = null;
+                    if (materials != null && !string.IsNullOrEmpty(key))
+                        materials.TryGetValue(key, out target);
+                    if (target == null) target = GetOrCreateFallbackMaterial(key, src);
+                    if (target == null) continue;
+                    mats[i] = target;
+                    remapped++;
+                }
+                renderer.sharedMaterials = mats;
+            }
+            return remapped;
+        }
+
+        private static string CleanMaterialName(string raw)
+        {
+            if (string.IsNullOrEmpty(raw)) return "";
+            int idx = raw.IndexOf(" (Instance)", StringComparison.Ordinal);
+            return (idx >= 0 ? raw.Substring(0, idx) : raw).Trim();
+        }
+
+        /// <summary>URP/Lit conversion for any imported agent material whose name is missing from the palette.</summary>
+        private static Material GetOrCreateFallbackMaterial(string key, Material src)
+        {
+            var shader = Shader.Find("Universal Render Pipeline/Lit") ?? Shader.Find("Standard");
+            if (shader == null) return null;
+            string safe = string.IsNullOrEmpty(key) ? "AgentDefault" : key.Replace('/', '_').Replace('\\', '_');
+            string dir = "Assets/_Project/Materials/Generated";
+            EnsureFolder("Assets/_Project/Materials");
+            EnsureFolder(dir);
+            string path = $"{dir}/Mat_Auto_{safe}.mat";
+            var mat = AssetDatabase.LoadAssetAtPath<Material>(path);
+            if (mat == null)
+            {
+                mat = new Material(shader) { name = safe };
+                AssetDatabase.CreateAsset(mat, path);
+            }
+            else if (mat.shader != shader)
+            {
+                mat.shader = shader;
+            }
+            Color c = Color.gray;
+            if (src.HasProperty("_BaseColor")) c = src.GetColor("_BaseColor");
+            else if (src.HasProperty("_Color")) c = src.GetColor("_Color");
+            else if (src.HasProperty("baseColorFactor")) c = src.GetColor("baseColorFactor");
+            float metallic = src.HasProperty("_Metallic") ? src.GetFloat("_Metallic")
+                : (src.HasProperty("metallicFactor") ? src.GetFloat("metallicFactor") : 0f);
+            float smooth = 0.35f;
+            if (src.HasProperty("_Smoothness")) smooth = src.GetFloat("_Smoothness");
+            else if (src.HasProperty("_Glossiness")) smooth = src.GetFloat("_Glossiness");
+            else if (src.HasProperty("roughnessFactor")) smooth = 1f - src.GetFloat("roughnessFactor");
+            if (mat.HasProperty("_BaseColor")) mat.SetColor("_BaseColor", c);
+            if (mat.HasProperty("_Color")) mat.SetColor("_Color", c);
+            if (mat.HasProperty("_Metallic")) mat.SetFloat("_Metallic", Mathf.Clamp01(metallic));
+            if (mat.HasProperty("_Smoothness")) mat.SetFloat("_Smoothness", Mathf.Clamp01(smooth));
+            if (mat.HasProperty("_Glossiness")) mat.SetFloat("_Glossiness", Mathf.Clamp01(smooth));
+            mat.enableInstancing = true;
+            EditorUtility.SetDirty(mat);
+            return mat;
         }
 
         /// <summary>Set looping / one-shot explicitly (Mecanim clip settings + legacy wrap mode).</summary>

@@ -44,6 +44,34 @@ namespace IronFront.Editor
             public float roughness;
         }
 
+        /// <summary>
+        /// Creates/updates every URP/Lit material from the ModelForge flat palette:
+        /// agent (A_*), weapon (W_*) and grenade (G_*) slots. Shared by the rigged
+        /// agent and weapon prefab builders so both render with the same URP material
+        /// set. This is required for agents: a fresh checkout has no URP pipeline asset
+        /// assigned yet, so glTFast imports the GLBs with Built-In "glTF/*" shaders
+        /// whose ForwardBase passes URP never draws (invisible skinned meshes).
+        /// </summary>
+        public static Dictionary<string, Material> EnsureGeneratedMaterials()
+        {
+            var empty = new Dictionary<string, Material>(StringComparer.OrdinalIgnoreCase);
+            EnsureFolder("Assets/_Project/Materials");
+            EnsureFolder(MaterialsRoot);
+            AssetDatabase.Refresh();
+            if (!File.Exists(PalettePath))
+            {
+                Debug.LogError($"[IronFront] Missing palette file '{PalettePath}'. Run: python3 Tools/ModelForge/generate_all.py");
+                return empty;
+            }
+            var palette = JsonUtility.FromJson<PaletteFile>(File.ReadAllText(PalettePath));
+            if (palette == null || palette.entries == null || palette.entries.Length == 0)
+            {
+                Debug.LogError("[IronFront] Palette file is empty or could not be parsed: " + PalettePath);
+                return empty;
+            }
+            return BuildMaterials(palette);
+        }
+
         [MenuItem("IronFront/Setup/4. Build Weapon Prefabs & Materials")]
         public static void BuildAll()
         {
@@ -53,19 +81,8 @@ namespace IronFront.Editor
             EnsureFolder(PrefabsRoot);
             AssetDatabase.Refresh();
 
-            if (!File.Exists(PalettePath))
-            {
-                Debug.LogError($"[IronFront] Missing palette file '{PalettePath}'. Run: python3 Tools/ModelForge/generate_all.py");
-                return;
-            }
-            var palette = JsonUtility.FromJson<PaletteFile>(File.ReadAllText(PalettePath));
-            if (palette == null || palette.entries == null || palette.entries.Length == 0)
-            {
-                Debug.LogError("[IronFront] Palette file is empty or could not be parsed: " + PalettePath);
-                return;
-            }
-
-            var materials = BuildMaterials(palette);
+            var materials = EnsureGeneratedMaterials();
+            if (materials.Count == 0) return;
             int built = 0;
             int skipped = 0;
             foreach (var id in GameIds.Weapons.All)
@@ -104,10 +121,7 @@ namespace IronFront.Editor
             foreach (var entry in palette.entries)
             {
                 if (entry == null || string.IsNullOrEmpty(entry.name)) continue;
-                // Only weapon materials (W_* guns, G_* grenades) are needed by the weapon prefabs.
-                if (!entry.name.StartsWith("W_", StringComparison.OrdinalIgnoreCase)
-                    && !entry.name.StartsWith("G_", StringComparison.OrdinalIgnoreCase)) continue;
-
+                // All palette slots (A_* agents, W_* guns, G_* grenades) are generated here.
                 string path = $"{MaterialsRoot}/Mat_{entry.name}.mat";
                 var mat = AssetDatabase.LoadAssetAtPath<Material>(path);
                 if (mat == null)
@@ -137,7 +151,7 @@ namespace IronFront.Editor
                 EditorUtility.SetDirty(mat);
                 result[entry.name] = mat;
             }
-            Debug.Log($"[IronFront] Generated weapon materials: {result.Count} total ({created} newly created) using shader '{shader.name}'.");
+            Debug.Log($"[IronFront] Generated URP materials: {result.Count} total ({created} newly created) using shader '{shader.name}'.");
             return result;
         }
 
