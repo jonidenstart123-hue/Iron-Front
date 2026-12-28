@@ -44,6 +44,8 @@ namespace IronFront.Maps
         private readonly Dictionary<string, Material> _materials = new Dictionary<string, Material>();
         private readonly Dictionary<string, List<Vector3>> _chunkVerts = new Dictionary<string, List<Vector3>>();
         private readonly Dictionary<string, List<int>> _chunkTris = new Dictionary<string, List<int>>();
+        private readonly Dictionary<string, List<Vector2>> _chunkUvs = new Dictionary<string, List<Vector2>>();
+        private readonly Dictionary<string, float> _uvScale = new Dictionary<string, float>();
 
         [Serializable] public class BoxJson
         {
@@ -233,6 +235,8 @@ namespace IronFront.Maps
                 float smooth = Mathf.Clamp01(1f - mj.roughness);
                 if (mat.HasProperty("_Smoothness")) mat.SetFloat("_Smoothness", smooth);
                 if (mat.HasProperty("_Glossiness")) mat.SetFloat("_Glossiness", smooth);
+                _uvScale[mj.name] = 1f / Mathf.Max(0.5f, ProceduralMaterials.TileSizeFor(mj.name, mj.surface));
+                ProceduralMaterials.Apply(mat, mj.name, mj.surface);
                 mat.enableInstancing = true;
                 _materials[mj.name] = mat;
             }
@@ -242,6 +246,12 @@ namespace IronFront.Maps
         {
             if (!string.IsNullOrEmpty(name) && _materials.TryGetValue(name, out var mat)) return mat;
             return null;
+        }
+
+        private float UvScale(string material)
+        {
+            if (!string.IsNullOrEmpty(material) && _uvScale.TryGetValue(material, out float k)) return k;
+            return 0.4f;
         }
 
         private static string CleanName(string materialName)
@@ -356,12 +366,34 @@ namespace IronFront.Maps
                 verts = new List<Vector3>(256);
                 _chunkVerts[material] = verts;
                 _chunkTris[material] = new List<int>(512);
+                _chunkUvs[material] = new List<Vector2>(256);
             }
             var tris = _chunkTris[material];
+            var uvs = _chunkUvs[material];
             int s = verts.Count;
             verts.Add(a); verts.Add(b); verts.Add(c); verts.Add(d);
+
+            // World-space planar UVs per dominant face axis: keeps masonry courses continuous
+            // across adjacent boxes of the same material and gives textures a real-world scale.
+            float k = UvScale(material);
+            Vector3 n = Vector3.Cross(b - a, c - a);
+            float ax = Mathf.Abs(n.x), ay = Mathf.Abs(n.y), az = Mathf.Abs(n.z);
+            bool topBottom = ay >= ax && ay >= az;
+            bool sideX = !topBottom && ax >= az;
+            AddProjectedUv(uvs, a, k, topBottom, sideX);
+            AddProjectedUv(uvs, b, k, topBottom, sideX);
+            AddProjectedUv(uvs, c, k, topBottom, sideX);
+            AddProjectedUv(uvs, d, k, topBottom, sideX);
+
             tris.Add(s); tris.Add(s + 1); tris.Add(s + 2);
             tris.Add(s); tris.Add(s + 2); tris.Add(s + 3);
+        }
+
+        private static void AddProjectedUv(List<Vector2> uvs, Vector3 p, float k, bool topBottom, bool sideX)
+        {
+            if (topBottom) uvs.Add(new Vector2(p.x * k, p.z * k));
+            else if (sideX) uvs.Add(new Vector2(p.z * k, p.y * k));
+            else uvs.Add(new Vector2(p.x * k, p.y * k));
         }
 
         private void AppendCylinder(string material, Vector3 center, float radius, float height, int seg)
@@ -371,9 +403,14 @@ namespace IronFront.Maps
                 verts = new List<Vector3>(256);
                 _chunkVerts[material] = verts;
                 _chunkTris[material] = new List<int>(512);
+                _chunkUvs[material] = new List<Vector2>(256);
             }
             var tris = _chunkTris[material];
+            var uvs = _chunkUvs[material];
+            float k = UvScale(material);
             float y0 = center.y - height * 0.5f, y1 = center.y + height * 0.5f;
+            float v0 = y0 * k, v1 = y1 * k;
+            float uTotal = 2f * Mathf.PI * radius * k;
             // side quads, each with its own 4 vertices for crisp edges
             for (int i = 0; i < seg; i++)
             {
@@ -381,11 +418,17 @@ namespace IronFront.Maps
                 float a1 = 2f * Mathf.PI * (i + 1) / seg;
                 Vector3 p0 = new Vector3(center.x + Mathf.Cos(a0) * radius, 0f, center.z + Mathf.Sin(a0) * radius);
                 Vector3 p1 = new Vector3(center.x + Mathf.Cos(a1) * radius, 0f, center.z + Mathf.Sin(a1) * radius);
+                float u0 = uTotal * i / seg;
+                float u1 = uTotal * (i + 1) / seg;
                 int s = verts.Count;
                 verts.Add(new Vector3(p1.x, y0, p1.z));
                 verts.Add(new Vector3(p0.x, y0, p0.z));
                 verts.Add(new Vector3(p0.x, y1, p0.z));
                 verts.Add(new Vector3(p1.x, y1, p1.z));
+                uvs.Add(new Vector2(u1, v0));
+                uvs.Add(new Vector2(u0, v0));
+                uvs.Add(new Vector2(u0, v1));
+                uvs.Add(new Vector2(u1, v1));
                 tris.Add(s); tris.Add(s + 1); tris.Add(s + 2);
                 tris.Add(s); tris.Add(s + 2); tris.Add(s + 3);
             }
@@ -400,11 +443,17 @@ namespace IronFront.Maps
                 Vector3 t1 = new Vector3(center.x + Mathf.Cos(a1) * radius, y1, center.z + Mathf.Sin(a1) * radius);
                 int s = verts.Count;
                 verts.Add(topC); verts.Add(t1); verts.Add(t0);
+                uvs.Add(new Vector2(topC.x * k, topC.z * k));
+                uvs.Add(new Vector2(t1.x * k, t1.z * k));
+                uvs.Add(new Vector2(t0.x * k, t0.z * k));
                 tris.Add(s); tris.Add(s + 1); tris.Add(s + 2);
                 int s2 = verts.Count;
                 Vector3 b0 = new Vector3(t0.x, y0, t0.z);
                 Vector3 b1 = new Vector3(t1.x, y0, t1.z);
                 verts.Add(botC); verts.Add(b0); verts.Add(b1);
+                uvs.Add(new Vector2(botC.x * k, botC.z * k));
+                uvs.Add(new Vector2(b0.x * k, b0.z * k));
+                uvs.Add(new Vector2(b1.x * k, b1.z * k));
                 tris.Add(s2); tris.Add(s2 + 1); tris.Add(s2 + 2);
             }
         }
@@ -422,9 +471,12 @@ namespace IronFront.Maps
                 go.isStatic = true;
                 var mesh = new Mesh { name = "MapChunk_" + CleanName(matName) };
                 if (verts.Count > 65000) mesh.indexFormat = IndexFormat.UInt32;
+                bool hasUv = _chunkUvs.TryGetValue(matName, out var uvs) && uvs != null && uvs.Count == verts.Count;
                 mesh.SetVertices(verts);
+                if (hasUv) mesh.SetUVs(0, uvs);
                 mesh.SetTriangles(tris, 0);
                 mesh.RecalculateNormals();
+                if (hasUv) mesh.RecalculateTangents();
                 mesh.RecalculateBounds();
                 go.AddComponent<MeshFilter>().sharedMesh = mesh;
                 var mr = go.AddComponent<MeshRenderer>();

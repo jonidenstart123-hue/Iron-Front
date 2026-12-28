@@ -36,6 +36,9 @@ namespace IronFront.Editor
         private const string GeneratedWeaponsRoot = "Assets/_Project/Models/Generated/Weapons";
         private const string DefaultPostProcessDataPath =
             "Packages/com.unity.render-pipelines.universal/Runtime/Data/PostProcessData.asset";
+        private const string KeywordKeeperDir = "Assets/_Project/Resources/Materials";
+        private const string KeywordKeeperMatPath = KeywordKeeperDir + "/RuntimeLitNormalKeeper.mat";
+        private const string KeywordKeeperTexPath = KeywordKeeperDir + "/RuntimeLitNormalDummy.asset";
 
         [MenuItem("IronFront/Setup/6. Optimization Setup")]
         public static void Apply()
@@ -66,6 +69,7 @@ namespace IronFront.Editor
             int serializedLevels = PersistQualityPipelines(pipeline);
 
             ApplyAndroidPlayerSettings();
+            EnsureLitNormalVariantKeeper();
             int compressed = ApplyWeaponMeshCompression();
 
             AssetDatabase.SaveAssets();
@@ -74,6 +78,42 @@ namespace IronFront.Editor
                       $"to Graphics + {qualityCount} quality levels ({serializedLevels} serialized in QualitySettings.asset); " +
                       $"Android: IL2CPP ARMv7/ARM64, OpenGLES3/Vulkan, ASTC, min SDK 24, stripping Medium, " +
                       $"color space {PlayerSettings.colorSpace}; weapon OBJ meshes reimported with Low compression: {compressed}.");
+        }
+
+        /// <summary>
+        /// Keeps the URP/Lit "_NORMALMAP" shader variant in the Android build. Runtime map materials
+        /// (MapRuntimeBuilder + ProceduralMaterials) bind normal maps generated in code, but URP strips
+        /// variants that no material asset references. This harmless Resources material references the
+        /// normal-mapped Lit variant (base map + shadows like the runtime materials).
+        /// </summary>
+        private static void EnsureLitNormalVariantKeeper()
+        {
+            var urpLit = Shader.Find("Universal Render Pipeline/Lit");
+            if (urpLit == null) return;
+            Directory.CreateDirectory(KeywordKeeperDir);
+            var tex = AssetDatabase.LoadAssetAtPath<Texture2D>(KeywordKeeperTexPath);
+            if (tex == null)
+            {
+                tex = new Texture2D(4, 4, TextureFormat.RGBA32, false, true) { name = "RuntimeLitNormalDummy" };
+                var px = new Color32[16];
+                for (int i = 0; i < 16; i++) px[i] = new Color32(128, 128, 255, 255);
+                tex.SetPixels32(px);
+                tex.Apply(false, false);
+                AssetDatabase.CreateAsset(tex, KeywordKeeperTexPath);
+            }
+            var mat = AssetDatabase.LoadAssetAtPath<Material>(KeywordKeeperMatPath);
+            if (mat == null)
+            {
+                mat = new Material(urpLit) { name = "RuntimeLitNormalKeeper" };
+                AssetDatabase.CreateAsset(mat, KeywordKeeperMatPath);
+            }
+            if (mat.shader != urpLit) mat.shader = urpLit;
+            mat.SetTexture("_BumpMap", tex);
+            mat.SetFloat("_BumpScale", 1f);
+            mat.SetFloat("_Smoothness", 0.4f);
+            mat.EnableKeyword("_NORMALMAP");
+            EditorUtility.SetDirty(mat);
+            AssetDatabase.SaveAssets();
         }
 
         private static UniversalRenderPipelineAsset GetOrCreatePipeline(out bool created)
