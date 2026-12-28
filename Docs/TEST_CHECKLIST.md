@@ -74,13 +74,14 @@
 - [ ] On a real Android device: measure frame time/FPS, memory, thermals on at least one Low preset run; none of this has been profiled yet.
 - [ ] No per-frame GC allocations in WeaponController/AudioService/MapRuntimeBuilder during sustained firing/movement (Profiler).
 
-## CI-verified baseline (commit `9f89f30`, 2026-12-28)
-- [x] Unity 2022.3.62f3 CI compiled all scripts (0 errors, 13 build warnings), ran the full setup chain and built `IronFront.apk` (44.4 MB artifact, 45.6 MB APK) with 12 scenes: Boot, MainMenu + 10 match scenes.
-- [x] `DefaultConfigCreator` created configs; `ProjectSetupMenu` created Boot/MainMenu/10 match scenes; `AudioSetup` imported 169 clips (0 missing); `AgentRigSetup` built 10 rigged agent prefabs (18 states each); `WeaponPrefabSetup` built 22 weapon prefabs / 31 URP materials; `OptimizationSetup` created `URP_Mobile.asset` and applied Android settings.
+## CI-verified baseline (commit `7fd98b0`, 2026-12-28)
+- [x] Unity 2022.3.62f3 CI compiled all scripts (0 errors, 13 build warnings), ran the full setup chain and built `IronFront.apk` (44.6 MB artifact zip, 45.7 MB APK) with 12 scenes: Boot, MainMenu + 10 match scenes.
+- [x] `DefaultConfigCreator` created configs; `ProjectSetupMenu` created Boot/MainMenu/10 match scenes; `AudioSetup` imported 169 clips (0 missing); `AgentRigSetup` built 10 rigged agent prefabs (18 states each, 203/203 material slots remapped to generated URP/Lit materials); `WeaponPrefabSetup` built 22 weapon prefabs using 381 generated URP materials; `OptimizationSetup` created `URP_Mobile.asset` and applied Android settings.
+- [x] Previous runs `9f89f30` and `c72368d` also built (`c72368d`: PBR albedo/normal textures + UVs + `_NORMALMAP` variant keeper). In the `7fd98b0` APK the glTFast Built-In material GUI/shader is gone and agents reference URP/Lit materials.
 - [ ] Everything below is **not yet verified at runtime** (no device attached during authoring): install `IronFront.apk` on the phone and check.
 
 ## Main menu + HUD + bots (verify on device)
-- [ ] Boot → MainMenu opens without exceptions; top bar `INVENTORY | LOADOUT | PLAY | STORE | NEWS` with `PLAY` highlighted; left ARMORY PASS / NEW & POPULAR; right roster list; center 3D agent holds selected weapon on the MenuDiorama stage.
+- [ ] Boot → MainMenu opens without exceptions; top bar `INVENTORY | LOADOUT | PLAY | STORE | NEWS` with `PLAY` highlighted; left ARMORY PASS / NEW & POPULAR; right roster list; center 3D agent (visible, URP/Lit palette materials — not missing/invisible) holds selected weapon on the MenuDiorama stage.
 - [ ] Diorama stage: sandstone plaza, gate, palace dome, market stalls, crates, palms, string lights visible; warm fog/sun/ambient lighting; no pink/missing material surfaces; agent framed by the camera, feet near the lower third; subtle camera drift/sway alive; no obvious load hitch (procedural textures generated at startup).
 - [ ] Tabs switch panels (INVENTORY / LOADOUT / PLAY / STORE / NEWS) with hover/press highlights and animations; settings modal opens/slides and applies quality/FPS/sensitivity/volume values; mode/map/agent/weapon selectors update dock text, thumbnails and persist after returning to menu.
 - [ ] PLAY starts the selected map/mode/agent; scene loads Sandstone by default; match music + map ambience start.
