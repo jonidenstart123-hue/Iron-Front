@@ -6,6 +6,7 @@ using System.Linq;
 using UnityEditor;
 using UnityEditor.Build.Reporting;
 using UnityEngine;
+using IronFront.Core;
 
 namespace IronFront.Editor
 {
@@ -75,7 +76,7 @@ namespace IronFront.Editor
             Debug.Log("[IronFront][CI] 1/6 Default config assets");
             DefaultConfigCreator.CreateDefaults();
 
-            Debug.Log("[IronFront][CI] 2/6 Base scenes (Boot, MainMenu, 8 match scenes)");
+            Debug.Log("[IronFront][CI] 2/6 Base scenes (Boot, MainMenu, " + GameIds.Maps.All.Length + " match scenes: " + string.Join(", ", GameIds.Maps.All) + ")");
             ProjectSetupMenu.CreateBaseScenes();
 
             Debug.Log("[IronFront][CI] 3/6 Audio setup");

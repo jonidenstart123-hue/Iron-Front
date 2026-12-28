@@ -4,7 +4,11 @@ using IronFront.Player;
 
 namespace IronFront.UI
 {
-    /// <summary>Right-side touch area for camera look.</summary>
+    /// <summary>
+    /// Transparent drag surface behind the touch buttons: converts finger movement into
+    /// PlayerInputMobile.AddLook (yaw/pitch). Only the pointer that started the drag is tracked,
+    /// so it works simultaneously with the movement joystick and fire button.
+    /// </summary>
     public class LookTouchArea : MonoBehaviour, IPointerDownHandler, IDragHandler, IPointerUpHandler
     {
         public float sensitivity = 0.12f;
@@ -14,6 +18,7 @@ namespace IronFront.UI
 
         public void OnPointerDown(PointerEventData eventData)
         {
+            if (_pointerId != -999) return;
             _pointerId = eventData.pointerId;
             _lastPos = eventData.position;
         }
@@ -32,5 +37,7 @@ namespace IronFront.UI
             if (eventData.pointerId != _pointerId) return;
             _pointerId = -999;
         }
+
+        private void OnDisable() { _pointerId = -999; }
     }
 }

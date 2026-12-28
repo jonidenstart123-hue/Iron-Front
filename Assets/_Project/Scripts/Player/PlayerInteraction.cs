@@ -22,15 +22,15 @@ namespace IronFront.Player
         private void Update()
         {
             _input = PlayerInputMobile.Instance;
-            if (_input == null || health == null || health.IsDead) return;
+            if (_input == null || health == null || health.IsDead || _input.blocked) return;
 
-            if (_input.bandagePressed)
+            if (_input.ConsumeBandage())
             {
                 if (health.isBandaging) health.CancelBandage();
                 else health.StartBandage();
             }
 
-            if (_input.interactPressed)
+            if (_input.ConsumeInteract())
             {
                 TryInteract();
             }

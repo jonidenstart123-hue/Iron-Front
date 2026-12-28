@@ -1,0 +1,7673 @@
+{
+ "id": "MenuDiorama",
+ "displayName": "Armory Plaza",
+ "description": "Warm sandstone plaza with a grand gate, market stalls, palms and a domed palace for the main-menu agent stage.",
+ "theme": "MenuDiorama",
+ "tileSize": 4.0,
+ "cols": 15,
+ "rows": 13,
+ "width": 60.0,
+ "depth": 52.0,
+ "ground": {
+  "material": "MP_MenuDiorama_floor",
+  "surface": "Sand"
+ },
+ "audio": {
+  "ambienceKey": "",
+  "musicKey": ""
+ },
+ "environment": {
+  "fogColor": [
+   0.8,
+   0.65,
+   0.46
+  ],
+  "fogDensity": 0.007,
+  "ambientColor": [
+   0.56,
+   0.47,
+   0.36
+  ],
+  "sunColor": [
+   1.0,
+   0.88,
+   0.66
+  ],
+  "sunEuler": [
+   42.0,
+   -32.0,
+   0.0
+  ],
+  "sunIntensity": 1.35
+ },
+ "materials": [
+  {
+   "name": "MP_MenuDiorama_floor",
+   "color": [
+    0.7882,
+    0.6275,
+    0.4314
+   ],
+   "metallic": 0.0,
+   "roughness": 0.88,
+   "surface": "Sand"
+  },
+  {
+   "name": "MP_MenuDiorama_floor_alt",
+   "color": [
+    0.7255,
+    0.5451,
+    0.349
+   ],
+   "metallic": 0.0,
+   "roughness": 0.86,
+   "surface": "Sand"
+  },
+  {
+   "name": "MP_MenuDiorama_floor_line",
+   "color": [
+    0.5412,
+    0.3843,
+    0.2196
+   ],
+   "metallic": 0.0,
+   "roughness": 0.74,
+   "surface": "Sand"
+  },
+  {
+   "name": "MP_MenuDiorama_wall",
+   "color": [
+    0.8471,
+    0.6824,
+    0.4549
+   ],
+   "metallic": 0.05,
+   "roughness": 0.84,
+   "surface": "Concrete"
+  },
+  {
+   "name": "MP_MenuDiorama_trim",
+   "color": [
+    0.6118,
+    0.4549,
+    0.2784
+   ],
+   "metallic": 0.15,
+   "roughness": 0.62,
+   "surface": "Concrete"
+  },
+  {
+   "name": "MP_MenuDiorama_perimeter",
+   "color": [
+    0.7412,
+    0.5686,
+    0.3765
+   ],
+   "metallic": 0.03,
+   "roughness": 0.86,
+   "surface": "Concrete"
+  },
+  {
+   "name": "MP_MenuDiorama_crate",
+   "color": [
+    0.5412,
+    0.3922,
+    0.2118
+   ],
+   "metallic": 0.0,
+   "roughness": 0.82,
+   "surface": "Wood"
+  },
+  {
+   "name": "MP_MenuDiorama_crate_trim",
+   "color": [
+    0.3647,
+    0.2627,
+    0.149
+   ],
+   "metallic": 0.18,
+   "roughness": 0.62,
+   "surface": "Wood"
+  },
+  {
+   "name": "MP_MenuDiorama_barrel",
+   "color": [
+    0.4353,
+    0.498,
+    0.3529
+   ],
+   "metallic": 0.35,
+   "roughness": 0.52,
+   "surface": "Metal"
+  },
+  {
+   "name": "MP_MenuDiorama_barrier",
+   "color": [
+    0.6627,
+    0.5059,
+    0.3333
+   ],
+   "metallic": 0.05,
+   "roughness": 0.74,
+   "surface": "Sand"
+  },
+  {
+   "name": "MP_MenuDiorama_pillar",
+   "color": [
+    0.8784,
+    0.7176,
+    0.4941
+   ],
+   "metallic": 0.04,
+   "roughness": 0.8,
+   "surface": "Concrete"
+  },
+  {
+   "name": "MP_MenuDiorama_accent",
+   "color": [
+    0.9098,
+    0.6902,
+    0.2902
+   ],
+   "metallic": 0.1,
+   "roughness": 0.58,
+   "surface": "Sand"
+  },
+  {
+   "name": "MP_MenuDiorama_metal",
+   "color": [
+    0.5412,
+    0.5216,
+    0.4863
+   ],
+   "metallic": 0.82,
+   "roughness": 0.34,
+   "surface": "Metal"
+  },
+  {
+   "name": "MP_MenuDiorama_glass",
+   "color": [
+    0.2392,
+    0.3725,
+    0.4157
+   ],
+   "metallic": 0.4,
+   "roughness": 0.14,
+   "surface": "Glass"
+  },
+  {
+   "name": "MP_MenuDiorama_special",
+   "color": [
+    0.7804,
+    0.6039,
+    0.3843
+   ],
+   "metallic": 0.05,
+   "roughness": 0.82,
+   "surface": "Concrete"
+  },
+  {
+   "name": "MP_MenuDiorama_special_trim",
+   "color": [
+    0.9176,
+    0.7804,
+    0.5569
+   ],
+   "metallic": 0.15,
+   "roughness": 0.68,
+   "surface": "Concrete"
+  },
+  {
+   "name": "MP_MenuDiorama_special_top",
+   "color": [
+    0.3608,
+    0.5412,
+    0.2902
+   ],
+   "metallic": 0.0,
+   "roughness": 0.86,
+   "surface": "Wood"
+  },
+  {
+   "name": "MP_MenuDiorama_roof",
+   "color": [
+    0.498,
+    0.3529,
+    0.2275
+   ],
+   "metallic": 0.05,
+   "roughness": 0.76,
+   "surface": "Concrete"
+  }
+ ],
+ "boxes": [
+  {
+   "name": "Floor_PlazaField",
+   "center": [
+    2.9,
+    0.008,
+    -6.4
+   ],
+   "size": [
+    16.2,
+    0.02,
+    15.2
+   ],
+   "material": "MP_MenuDiorama_floor_alt",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_PlazaFrame0",
+   "center": [
+    2.9,
+    0.008,
+    -13.81
+   ],
+   "size": [
+    16.2,
+    0.02,
+    0.38
+   ],
+   "material": "MP_MenuDiorama_floor_line",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_PlazaFrame1",
+   "center": [
+    2.9,
+    0.008,
+    1.01
+   ],
+   "size": [
+    16.2,
+    0.02,
+    0.38
+   ],
+   "material": "MP_MenuDiorama_floor_line",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_PlazaFrame2",
+   "center": [
+    -5.01,
+    0.008,
+    -6.4
+   ],
+   "size": [
+    0.38,
+    0.02,
+    15.2
+   ],
+   "material": "MP_MenuDiorama_floor_line",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_PlazaFrame3",
+   "center": [
+    10.81,
+    0.008,
+    -6.4
+   ],
+   "size": [
+    0.38,
+    0.02,
+    15.2
+   ],
+   "material": "MP_MenuDiorama_floor_line",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_PlazaSpineX",
+   "center": [
+    2.9,
+    0.008,
+    -6.4
+   ],
+   "size": [
+    0.36,
+    0.02,
+    14.6
+   ],
+   "material": "MP_MenuDiorama_floor_line",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_PlazaSpineZ",
+   "center": [
+    2.9,
+    0.008,
+    -6.2
+   ],
+   "size": [
+    15.6,
+    0.02,
+    0.36
+   ],
+   "material": "MP_MenuDiorama_floor_line",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_MedallionOuter",
+   "center": [
+    0.1,
+    0.008,
+    -0.4
+   ],
+   "size": [
+    4.9,
+    0.02,
+    3.5
+   ],
+   "material": "MP_MenuDiorama_floor_line",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_MedallionMid",
+   "center": [
+    0.1,
+    0.008,
+    -0.4
+   ],
+   "size": [
+    4.3,
+    0.02,
+    2.9
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Floor_MedallionInner",
+   "center": [
+    0.1,
+    0.008,
+    -0.4
+   ],
+   "size": [
+    3.64,
+    0.02,
+    2.24
+   ],
+   "material": "MP_MenuDiorama_floor_alt",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_MedallionHeart",
+   "center": [
+    0.1,
+    0.008,
+    -0.4
+   ],
+   "size": [
+    1.64,
+    0.02,
+    0.64
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_JointN0",
+   "center": [
+    2.925,
+    0.008,
+    -11.8
+   ],
+   "size": [
+    15.25,
+    0.02,
+    0.14
+   ],
+   "material": "MP_MenuDiorama_floor_line",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_JointN1",
+   "center": [
+    2.925,
+    0.008,
+    -9.4
+   ],
+   "size": [
+    15.25,
+    0.02,
+    0.14
+   ],
+   "material": "MP_MenuDiorama_floor_line",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_JointN2",
+   "center": [
+    2.925,
+    0.008,
+    -7.0
+   ],
+   "size": [
+    15.25,
+    0.02,
+    0.14
+   ],
+   "material": "MP_MenuDiorama_floor_line",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_JointN3",
+   "center": [
+    2.925,
+    0.008,
+    -4.6
+   ],
+   "size": [
+    15.25,
+    0.02,
+    0.14
+   ],
+   "material": "MP_MenuDiorama_floor_line",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_JointN4",
+   "center": [
+    2.925,
+    0.008,
+    -2.2
+   ],
+   "size": [
+    15.25,
+    0.02,
+    0.14
+   ],
+   "material": "MP_MenuDiorama_floor_line",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_JointN5",
+   "center": [
+    2.925,
+    0.008,
+    0.2
+   ],
+   "size": [
+    15.25,
+    0.02,
+    0.14
+   ],
+   "material": "MP_MenuDiorama_floor_line",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_CourtField",
+   "center": [
+    4.8,
+    0.008,
+    -19.3
+   ],
+   "size": [
+    16.8,
+    0.02,
+    7.8
+   ],
+   "material": "MP_MenuDiorama_floor_alt",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_CourtBorderN",
+   "center": [
+    4.8,
+    0.008,
+    -23.3
+   ],
+   "size": [
+    17.4,
+    0.02,
+    0.4
+   ],
+   "material": "MP_MenuDiorama_floor_line",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_CourtBorderS",
+   "center": [
+    4.8,
+    0.008,
+    -15.3
+   ],
+   "size": [
+    17.4,
+    0.02,
+    0.4
+   ],
+   "material": "MP_MenuDiorama_floor_line",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_CourtBorderW",
+   "center": [
+    -3.7,
+    0.008,
+    -19.3
+   ],
+   "size": [
+    0.4,
+    0.02,
+    8.4
+   ],
+   "material": "MP_MenuDiorama_floor_line",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_CourtBorderE",
+   "center": [
+    13.3,
+    0.008,
+    -19.3
+   ],
+   "size": [
+    0.4,
+    0.02,
+    8.4
+   ],
+   "material": "MP_MenuDiorama_floor_line",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_CourtInlayOuter",
+   "center": [
+    4.2,
+    0.008,
+    -19.0
+   ],
+   "size": [
+    6.4,
+    0.02,
+    6.4
+   ],
+   "material": "MP_MenuDiorama_floor_line",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_CourtInlayInner",
+   "center": [
+    4.2,
+    0.008,
+    -19.0
+   ],
+   "size": [
+    5.6,
+    0.02,
+    5.6
+   ],
+   "material": "MP_MenuDiorama_floor_alt",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_CourtCrossNS",
+   "center": [
+    4.2,
+    0.008,
+    -19.0
+   ],
+   "size": [
+    0.4,
+    0.02,
+    6.0
+   ],
+   "material": "MP_MenuDiorama_floor_line",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Floor_CourtCrossEW",
+   "center": [
+    4.2,
+    0.008,
+    -19.0
+   ],
+   "size": [
+    6.0,
+    0.02,
+    0.4
+   ],
+   "material": "MP_MenuDiorama_floor_line",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "GateStepLow",
+   "center": [
+    3.4,
+    0.05,
+    -13.35
+   ],
+   "size": [
+    10.6,
+    0.1,
+    1.0
+   ],
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateStepHigh",
+   "center": [
+    3.4,
+    0.1,
+    -13.88
+   ],
+   "size": [
+    9.8,
+    0.1,
+    0.72
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Prop_CrateR1",
+   "center": [
+    2.75,
+    0.725,
+    -5.8
+   ],
+   "size": [
+    1.45,
+    1.45,
+    1.45
+   ],
+   "material": "MP_MenuDiorama_crate",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Prop_CrateR1_Band",
+   "center": [
+    2.75,
+    0.725,
+    -5.8
+   ],
+   "size": [
+    1.51,
+    0.145,
+    1.51
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Prop_CrateR1_Lid",
+   "center": [
+    2.75,
+    1.392,
+    -5.8
+   ],
+   "size": [
+    1.53,
+    0.116,
+    1.53
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Prop_CrateR2",
+   "center": [
+    2.62,
+    1.96,
+    -5.86
+   ],
+   "size": [
+    1.02,
+    1.02,
+    1.02
+   ],
+   "material": "MP_MenuDiorama_crate",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Prop_CrateR2_Band",
+   "center": [
+    2.62,
+    1.96,
+    -5.86
+   ],
+   "size": [
+    1.08,
+    0.102,
+    1.08
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Prop_CrateR2_Lid",
+   "center": [
+    2.62,
+    2.4292,
+    -5.86
+   ],
+   "size": [
+    1.1,
+    0.0816,
+    1.1
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Prop_CrateR3",
+   "center": [
+    3.78,
+    0.46,
+    -5.45
+   ],
+   "size": [
+    0.92,
+    0.92,
+    0.92
+   ],
+   "material": "MP_MenuDiorama_crate",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Prop_CrateR3_Band",
+   "center": [
+    3.78,
+    0.46,
+    -5.45
+   ],
+   "size": [
+    0.98,
+    0.092,
+    0.98
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Prop_CrateR3_Lid",
+   "center": [
+    3.78,
+    0.8832,
+    -5.45
+   ],
+   "size": [
+    1.0,
+    0.0736,
+    1.0
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Prop_CrateL1",
+   "center": [
+    -4.42,
+    0.61,
+    -6.9
+   ],
+   "size": [
+    1.22,
+    1.22,
+    1.22
+   ],
+   "material": "MP_MenuDiorama_crate",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Prop_CrateL1_Band",
+   "center": [
+    -4.42,
+    0.61,
+    -6.9
+   ],
+   "size": [
+    1.28,
+    0.122,
+    1.28
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Prop_CrateL1_Lid",
+   "center": [
+    -4.42,
+    1.1712,
+    -6.9
+   ],
+   "size": [
+    1.3,
+    0.0976,
+    1.3
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Prop_CrateL2",
+   "center": [
+    -4.3,
+    0.475,
+    -7.92
+   ],
+   "size": [
+    0.95,
+    0.95,
+    0.95
+   ],
+   "material": "MP_MenuDiorama_crate",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Prop_CrateL2_Band",
+   "center": [
+    -4.3,
+    0.475,
+    -7.92
+   ],
+   "size": [
+    1.01,
+    0.095,
+    1.01
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Prop_CrateL2_Lid",
+   "center": [
+    -4.3,
+    0.912,
+    -7.92
+   ],
+   "size": [
+    1.03,
+    0.076,
+    1.03
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "Prop_BenchL",
+   "center": [
+    -4.92,
+    0.42,
+    -2.2
+   ],
+   "size": [
+    0.62,
+    0.16,
+    1.9
+   ],
+   "material": "MP_MenuDiorama_floor_line",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "Prop_BenchLFootA",
+   "center": [
+    -4.92,
+    0.19,
+    -2.95
+   ],
+   "size": [
+    0.48,
+    0.38,
+    0.22
+   ],
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Prop_BenchLFootB",
+   "center": [
+    -4.92,
+    0.19,
+    -1.45
+   ],
+   "size": [
+    0.48,
+    0.38,
+    0.22
+   ],
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GatePylon0",
+   "center": [
+    0.4,
+    2.1,
+    -15.0
+   ],
+   "size": [
+    2.4,
+    4.2,
+    2.4
+   ],
+   "material": "MP_MenuDiorama_wall",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GatePylonPlinth0",
+   "center": [
+    0.4,
+    0.45,
+    -15.0
+   ],
+   "size": [
+    2.78,
+    0.9,
+    2.78
+   ],
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GatePylonBand0",
+   "center": [
+    0.4,
+    2.68,
+    -15.0
+   ],
+   "size": [
+    2.56,
+    0.26,
+    2.56
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GatePylonCap0",
+   "center": [
+    0.4,
+    4.12,
+    -15.0
+   ],
+   "size": [
+    2.76,
+    0.28,
+    2.76
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateNicheFrame0",
+   "center": [
+    0.4,
+    1.72,
+    -13.78
+   ],
+   "size": [
+    1.26,
+    1.78,
+    0.1
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateNicheGlass0",
+   "center": [
+    0.4,
+    1.72,
+    -13.72
+   ],
+   "size": [
+    0.94,
+    1.44,
+    0.08
+   ],
+   "material": "MP_MenuDiorama_glass",
+   "collider": false,
+   "surface": "Glass"
+  },
+  {
+   "name": "GateNicheSill0",
+   "center": [
+    0.4,
+    0.78,
+    -13.68
+   ],
+   "size": [
+    1.42,
+    0.12,
+    0.22
+   ],
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateLampArm0",
+   "center": [
+    -0.45,
+    3.12,
+    -13.55
+   ],
+   "size": [
+    0.08,
+    0.08,
+    0.5
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "GateLamp0_Glass",
+   "center": [
+    -0.45,
+    2.86,
+    -13.32
+   ],
+   "size": [
+    0.2208,
+    0.3128,
+    0.2208
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "GateLamp0_Top",
+   "center": [
+    -0.45,
+    3.0532,
+    -13.32
+   ],
+   "size": [
+    0.2668,
+    0.0828,
+    0.2668
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "GateLamp0_Base",
+   "center": [
+    -0.45,
+    2.676,
+    -13.32
+   ],
+   "size": [
+    0.2668,
+    0.0736,
+    0.2668
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "GatePylon1",
+   "center": [
+    6.4,
+    2.1,
+    -15.0
+   ],
+   "size": [
+    2.4,
+    4.2,
+    2.4
+   ],
+   "material": "MP_MenuDiorama_wall",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GatePylonPlinth1",
+   "center": [
+    6.4,
+    0.45,
+    -15.0
+   ],
+   "size": [
+    2.78,
+    0.9,
+    2.78
+   ],
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GatePylonBand1",
+   "center": [
+    6.4,
+    2.68,
+    -15.0
+   ],
+   "size": [
+    2.56,
+    0.26,
+    2.56
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GatePylonCap1",
+   "center": [
+    6.4,
+    4.12,
+    -15.0
+   ],
+   "size": [
+    2.76,
+    0.28,
+    2.76
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateNicheFrame1",
+   "center": [
+    6.4,
+    1.72,
+    -13.78
+   ],
+   "size": [
+    1.26,
+    1.78,
+    0.1
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateNicheGlass1",
+   "center": [
+    6.4,
+    1.72,
+    -13.72
+   ],
+   "size": [
+    0.94,
+    1.44,
+    0.08
+   ],
+   "material": "MP_MenuDiorama_glass",
+   "collider": false,
+   "surface": "Glass"
+  },
+  {
+   "name": "GateNicheSill1",
+   "center": [
+    6.4,
+    0.78,
+    -13.68
+   ],
+   "size": [
+    1.42,
+    0.12,
+    0.22
+   ],
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateLampArm1",
+   "center": [
+    7.25,
+    3.12,
+    -13.55
+   ],
+   "size": [
+    0.08,
+    0.08,
+    0.5
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "GateLamp1_Glass",
+   "center": [
+    7.25,
+    2.86,
+    -13.32
+   ],
+   "size": [
+    0.2208,
+    0.3128,
+    0.2208
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "GateLamp1_Top",
+   "center": [
+    7.25,
+    3.0532,
+    -13.32
+   ],
+   "size": [
+    0.2668,
+    0.0828,
+    0.2668
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "GateLamp1_Base",
+   "center": [
+    7.25,
+    2.676,
+    -13.32
+   ],
+   "size": [
+    0.2668,
+    0.0736,
+    0.2668
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "GateArchL0",
+   "center": [
+    2.025,
+    3.45,
+    -15.0
+   ],
+   "size": [
+    0.85,
+    0.5,
+    2.44
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateArchR0",
+   "center": [
+    4.775,
+    3.45,
+    -15.0
+   ],
+   "size": [
+    0.85,
+    0.5,
+    2.44
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateArchL1",
+   "center": [
+    2.3,
+    3.95,
+    -15.0
+   ],
+   "size": [
+    1.4,
+    0.5,
+    2.44
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateArchR1",
+   "center": [
+    4.5,
+    3.95,
+    -15.0
+   ],
+   "size": [
+    1.4,
+    0.5,
+    2.44
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateLintel",
+   "center": [
+    3.4,
+    4.6,
+    -15.0
+   ],
+   "size": [
+    8.4,
+    0.8,
+    2.4
+   ],
+   "material": "MP_MenuDiorama_wall",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateCornice",
+   "center": [
+    3.4,
+    5.1,
+    -15.0
+   ],
+   "size": [
+    9.0,
+    0.22,
+    2.72
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateCorniceTop",
+   "center": [
+    3.4,
+    5.26,
+    -15.0
+   ],
+   "size": [
+    8.56,
+    0.12,
+    2.5
+   ],
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateMedallionFrame",
+   "center": [
+    3.4,
+    4.64,
+    -13.78
+   ],
+   "size": [
+    1.6,
+    0.64,
+    0.1
+   ],
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateMedallion",
+   "center": [
+    3.4,
+    4.64,
+    -13.71
+   ],
+   "size": [
+    1.18,
+    0.36,
+    0.06
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "GateWing0Pier0",
+   "center": [
+    -2.6,
+    2.0,
+    -15.2
+   ],
+   "size": [
+    1.4,
+    4.0,
+    1.8
+   ],
+   "material": "MP_MenuDiorama_wall",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing0PierBase0",
+   "center": [
+    -2.6,
+    0.3,
+    -15.2
+   ],
+   "size": [
+    1.62,
+    0.6,
+    2.0
+   ],
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing0PierCap0",
+   "center": [
+    -2.6,
+    3.9,
+    -15.2
+   ],
+   "size": [
+    1.58,
+    0.2,
+    1.96
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing0Pier1",
+   "center": [
+    -5.4,
+    2.0,
+    -15.2
+   ],
+   "size": [
+    1.4,
+    4.0,
+    1.8
+   ],
+   "material": "MP_MenuDiorama_wall",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing0PierBase1",
+   "center": [
+    -5.4,
+    0.3,
+    -15.2
+   ],
+   "size": [
+    1.62,
+    0.6,
+    2.0
+   ],
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing0PierCap1",
+   "center": [
+    -5.4,
+    3.9,
+    -15.2
+   ],
+   "size": [
+    1.58,
+    0.2,
+    1.96
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing0Pier2",
+   "center": [
+    -8.2,
+    2.0,
+    -15.2
+   ],
+   "size": [
+    1.6,
+    4.0,
+    1.8
+   ],
+   "material": "MP_MenuDiorama_wall",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing0PierBase2",
+   "center": [
+    -8.2,
+    0.3,
+    -15.2
+   ],
+   "size": [
+    1.82,
+    0.6,
+    2.0
+   ],
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing0PierCap2",
+   "center": [
+    -8.2,
+    3.9,
+    -15.2
+   ],
+   "size": [
+    1.78,
+    0.2,
+    1.96
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing0Lintel",
+   "center": [
+    -4.9,
+    4.0,
+    -15.2
+   ],
+   "size": [
+    8.2,
+    0.9,
+    1.8
+   ],
+   "material": "MP_MenuDiorama_wall",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing0Cornice",
+   "center": [
+    -4.9,
+    4.53,
+    -15.2
+   ],
+   "size": [
+    8.5,
+    0.18,
+    2.0
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing0Crenel0",
+   "center": [
+    -7.0,
+    4.76,
+    -15.2
+   ],
+   "size": [
+    0.62,
+    0.3,
+    1.5
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing0Crenel1",
+   "center": [
+    -4.9,
+    4.76,
+    -15.2
+   ],
+   "size": [
+    0.62,
+    0.3,
+    1.5
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing0Crenel2",
+   "center": [
+    -2.8,
+    4.76,
+    -15.2
+   ],
+   "size": [
+    0.62,
+    0.3,
+    1.5
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing0Arch0_L0",
+   "center": [
+    -1.768,
+    3.0625,
+    -15.2
+   ],
+   "size": [
+    0.264,
+    0.325,
+    1.84
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing0Arch0_R0",
+   "center": [
+    -0.932,
+    3.0625,
+    -15.2
+   ],
+   "size": [
+    0.264,
+    0.325,
+    1.84
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing0Arch0_L1",
+   "center": [
+    -1.669,
+    3.3875,
+    -15.2
+   ],
+   "size": [
+    0.462,
+    0.325,
+    1.84
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing0Arch0_R1",
+   "center": [
+    -1.031,
+    3.3875,
+    -15.2
+   ],
+   "size": [
+    0.462,
+    0.325,
+    1.84
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing0Arch1_L0",
+   "center": [
+    -4.532,
+    3.0625,
+    -15.2
+   ],
+   "size": [
+    0.336,
+    0.325,
+    1.84
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing0Arch1_R0",
+   "center": [
+    -3.468,
+    3.0625,
+    -15.2
+   ],
+   "size": [
+    0.336,
+    0.325,
+    1.84
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing0Arch1_L1",
+   "center": [
+    -4.406,
+    3.3875,
+    -15.2
+   ],
+   "size": [
+    0.588,
+    0.325,
+    1.84
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing0Arch1_R1",
+   "center": [
+    -3.594,
+    3.3875,
+    -15.2
+   ],
+   "size": [
+    0.588,
+    0.325,
+    1.84
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing0Arch2_L0",
+   "center": [
+    -7.244,
+    3.0625,
+    -15.2
+   ],
+   "size": [
+    0.312,
+    0.325,
+    1.84
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing0Arch2_R0",
+   "center": [
+    -6.256,
+    3.0625,
+    -15.2
+   ],
+   "size": [
+    0.312,
+    0.325,
+    1.84
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing0Arch2_L1",
+   "center": [
+    -7.127,
+    3.3875,
+    -15.2
+   ],
+   "size": [
+    0.546,
+    0.325,
+    1.84
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing0Arch2_R1",
+   "center": [
+    -6.373,
+    3.3875,
+    -15.2
+   ],
+   "size": [
+    0.546,
+    0.325,
+    1.84
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing0LampCord",
+   "center": [
+    -4.0,
+    3.68,
+    -14.55
+   ],
+   "size": [
+    0.04,
+    0.36,
+    0.04
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "GateWing0Lamp_Glass",
+   "center": [
+    -4.0,
+    3.34,
+    -14.55
+   ],
+   "size": [
+    0.2112,
+    0.2992,
+    0.2112
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "GateWing0Lamp_Top",
+   "center": [
+    -4.0,
+    3.5248,
+    -14.55
+   ],
+   "size": [
+    0.2552,
+    0.0792,
+    0.2552
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "GateWing0Lamp_Base",
+   "center": [
+    -4.0,
+    3.164,
+    -14.55
+   ],
+   "size": [
+    0.2552,
+    0.0704,
+    0.2552
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "GateWing0LampCordB",
+   "center": [
+    -6.7,
+    3.68,
+    -14.55
+   ],
+   "size": [
+    0.04,
+    0.36,
+    0.04
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "GateWing0LampB_Glass",
+   "center": [
+    -6.7,
+    3.34,
+    -14.55
+   ],
+   "size": [
+    0.192,
+    0.272,
+    0.192
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "GateWing0LampB_Top",
+   "center": [
+    -6.7,
+    3.508,
+    -14.55
+   ],
+   "size": [
+    0.232,
+    0.072,
+    0.232
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "GateWing0LampB_Base",
+   "center": [
+    -6.7,
+    3.18,
+    -14.55
+   ],
+   "size": [
+    0.232,
+    0.064,
+    0.232
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "GateWing1Pier0",
+   "center": [
+    9.4,
+    2.0,
+    -15.2
+   ],
+   "size": [
+    1.4,
+    4.0,
+    1.8
+   ],
+   "material": "MP_MenuDiorama_wall",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing1PierBase0",
+   "center": [
+    9.4,
+    0.3,
+    -15.2
+   ],
+   "size": [
+    1.62,
+    0.6,
+    2.0
+   ],
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing1PierCap0",
+   "center": [
+    9.4,
+    3.9,
+    -15.2
+   ],
+   "size": [
+    1.58,
+    0.2,
+    1.96
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing1Pier1",
+   "center": [
+    12.2,
+    2.0,
+    -15.2
+   ],
+   "size": [
+    1.4,
+    4.0,
+    1.8
+   ],
+   "material": "MP_MenuDiorama_wall",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing1PierBase1",
+   "center": [
+    12.2,
+    0.3,
+    -15.2
+   ],
+   "size": [
+    1.62,
+    0.6,
+    2.0
+   ],
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing1PierCap1",
+   "center": [
+    12.2,
+    3.9,
+    -15.2
+   ],
+   "size": [
+    1.58,
+    0.2,
+    1.96
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing1Pier2",
+   "center": [
+    15.0,
+    2.0,
+    -15.2
+   ],
+   "size": [
+    1.6,
+    4.0,
+    1.8
+   ],
+   "material": "MP_MenuDiorama_wall",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing1PierBase2",
+   "center": [
+    15.0,
+    0.3,
+    -15.2
+   ],
+   "size": [
+    1.82,
+    0.6,
+    2.0
+   ],
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing1PierCap2",
+   "center": [
+    15.0,
+    3.9,
+    -15.2
+   ],
+   "size": [
+    1.78,
+    0.2,
+    1.96
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing1Lintel",
+   "center": [
+    11.7,
+    4.0,
+    -15.2
+   ],
+   "size": [
+    8.2,
+    0.9,
+    1.8
+   ],
+   "material": "MP_MenuDiorama_wall",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing1Cornice",
+   "center": [
+    11.7,
+    4.53,
+    -15.2
+   ],
+   "size": [
+    8.5,
+    0.18,
+    2.0
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing1Crenel0",
+   "center": [
+    13.8,
+    4.76,
+    -15.2
+   ],
+   "size": [
+    0.62,
+    0.3,
+    1.5
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing1Crenel1",
+   "center": [
+    11.7,
+    4.76,
+    -15.2
+   ],
+   "size": [
+    0.62,
+    0.3,
+    1.5
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing1Crenel2",
+   "center": [
+    9.6,
+    4.76,
+    -15.2
+   ],
+   "size": [
+    0.62,
+    0.3,
+    1.5
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing1Arch0_L0",
+   "center": [
+    7.732,
+    3.0625,
+    -15.2
+   ],
+   "size": [
+    0.264,
+    0.325,
+    1.84
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing1Arch0_R0",
+   "center": [
+    8.568,
+    3.0625,
+    -15.2
+   ],
+   "size": [
+    0.264,
+    0.325,
+    1.84
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing1Arch0_L1",
+   "center": [
+    7.831,
+    3.3875,
+    -15.2
+   ],
+   "size": [
+    0.462,
+    0.325,
+    1.84
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing1Arch0_R1",
+   "center": [
+    8.469,
+    3.3875,
+    -15.2
+   ],
+   "size": [
+    0.462,
+    0.325,
+    1.84
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing1Arch1_L0",
+   "center": [
+    10.268,
+    3.0625,
+    -15.2
+   ],
+   "size": [
+    0.336,
+    0.325,
+    1.84
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing1Arch1_R0",
+   "center": [
+    11.332,
+    3.0625,
+    -15.2
+   ],
+   "size": [
+    0.336,
+    0.325,
+    1.84
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing1Arch1_L1",
+   "center": [
+    10.394,
+    3.3875,
+    -15.2
+   ],
+   "size": [
+    0.588,
+    0.325,
+    1.84
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing1Arch1_R1",
+   "center": [
+    11.206,
+    3.3875,
+    -15.2
+   ],
+   "size": [
+    0.588,
+    0.325,
+    1.84
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing1Arch2_L0",
+   "center": [
+    13.056,
+    3.0625,
+    -15.2
+   ],
+   "size": [
+    0.312,
+    0.325,
+    1.84
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing1Arch2_R0",
+   "center": [
+    14.044,
+    3.0625,
+    -15.2
+   ],
+   "size": [
+    0.312,
+    0.325,
+    1.84
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing1Arch2_L1",
+   "center": [
+    13.173,
+    3.3875,
+    -15.2
+   ],
+   "size": [
+    0.546,
+    0.325,
+    1.84
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing1Arch2_R1",
+   "center": [
+    13.927,
+    3.3875,
+    -15.2
+   ],
+   "size": [
+    0.546,
+    0.325,
+    1.84
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateWing1LampCord",
+   "center": [
+    10.8,
+    3.68,
+    -14.55
+   ],
+   "size": [
+    0.04,
+    0.36,
+    0.04
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "GateWing1Lamp_Glass",
+   "center": [
+    10.8,
+    3.34,
+    -14.55
+   ],
+   "size": [
+    0.2112,
+    0.2992,
+    0.2112
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "GateWing1Lamp_Top",
+   "center": [
+    10.8,
+    3.5248,
+    -14.55
+   ],
+   "size": [
+    0.2552,
+    0.0792,
+    0.2552
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "GateWing1Lamp_Base",
+   "center": [
+    10.8,
+    3.164,
+    -14.55
+   ],
+   "size": [
+    0.2552,
+    0.0704,
+    0.2552
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "GateWing1LampCordB",
+   "center": [
+    13.5,
+    3.68,
+    -14.55
+   ],
+   "size": [
+    0.04,
+    0.36,
+    0.04
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "GateWing1LampB_Glass",
+   "center": [
+    13.5,
+    3.34,
+    -14.55
+   ],
+   "size": [
+    0.192,
+    0.272,
+    0.192
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "GateWing1LampB_Top",
+   "center": [
+    13.5,
+    3.508,
+    -14.55
+   ],
+   "size": [
+    0.232,
+    0.072,
+    0.232
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "GateWing1LampB_Base",
+   "center": [
+    13.5,
+    3.18,
+    -14.55
+   ],
+   "size": [
+    0.232,
+    0.064,
+    0.232
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "GateSideWallL",
+   "center": [
+    -13.2,
+    2.2,
+    -15.4
+   ],
+   "size": [
+    8.0,
+    4.4,
+    1.7
+   ],
+   "material": "MP_MenuDiorama_wall",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateSideWallR",
+   "center": [
+    19.8,
+    2.2,
+    -15.4
+   ],
+   "size": [
+    8.0,
+    4.4,
+    1.7
+   ],
+   "material": "MP_MenuDiorama_wall",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateSideCapL",
+   "center": [
+    -13.2,
+    4.48,
+    -15.4
+   ],
+   "size": [
+    8.2,
+    0.22,
+    1.9
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateSideCapR",
+   "center": [
+    19.8,
+    4.48,
+    -15.4
+   ],
+   "size": [
+    8.2,
+    0.22,
+    1.9
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CourtPlanter0",
+   "center": [
+    -1.0,
+    0.35,
+    -16.6
+   ],
+   "size": [
+    3.0,
+    0.7,
+    1.15
+   ],
+   "material": "MP_MenuDiorama_special",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CourtPlanterRim0",
+   "center": [
+    -1.0,
+    0.74,
+    -16.6
+   ],
+   "size": [
+    3.16,
+    0.12,
+    1.31
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CourtPlanterHedge0",
+   "center": [
+    -1.0,
+    1.25,
+    -16.6
+   ],
+   "size": [
+    2.7,
+    0.9,
+    0.92
+   ],
+   "material": "MP_MenuDiorama_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "CourtPlanter1",
+   "center": [
+    9.4,
+    0.35,
+    -21.4
+   ],
+   "size": [
+    3.2,
+    0.7,
+    1.15
+   ],
+   "material": "MP_MenuDiorama_special",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CourtPlanterRim1",
+   "center": [
+    9.4,
+    0.74,
+    -21.4
+   ],
+   "size": [
+    3.36,
+    0.12,
+    1.31
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CourtPlanterHedge1",
+   "center": [
+    9.4,
+    1.25,
+    -21.4
+   ],
+   "size": [
+    2.9,
+    0.9,
+    0.92
+   ],
+   "material": "MP_MenuDiorama_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "CourtPlanter2",
+   "center": [
+    10.0,
+    0.35,
+    -16.2
+   ],
+   "size": [
+    2.4,
+    0.7,
+    1.15
+   ],
+   "material": "MP_MenuDiorama_special",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CourtPlanterRim2",
+   "center": [
+    10.0,
+    0.74,
+    -16.2
+   ],
+   "size": [
+    2.56,
+    0.12,
+    1.31
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CourtPlanterHedge2",
+   "center": [
+    10.0,
+    1.25,
+    -16.2
+   ],
+   "size": [
+    2.1,
+    0.9,
+    0.92
+   ],
+   "material": "MP_MenuDiorama_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "CourtLampArm0",
+   "center": [
+    2.0,
+    3.05,
+    -22.8
+   ],
+   "size": [
+    0.08,
+    0.08,
+    0.44
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "CourtLamp0_Glass",
+   "center": [
+    2.0,
+    2.78,
+    -22.58
+   ],
+   "size": [
+    0.204,
+    0.289,
+    0.204
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "CourtLamp0_Top",
+   "center": [
+    2.0,
+    2.9585,
+    -22.58
+   ],
+   "size": [
+    0.2465,
+    0.0765,
+    0.2465
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "CourtLamp0_Base",
+   "center": [
+    2.0,
+    2.61,
+    -22.58
+   ],
+   "size": [
+    0.2465,
+    0.068,
+    0.2465
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "CourtLampArm1",
+   "center": [
+    9.4,
+    3.05,
+    -22.8
+   ],
+   "size": [
+    0.08,
+    0.08,
+    0.44
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "CourtLamp1_Glass",
+   "center": [
+    9.4,
+    2.78,
+    -22.58
+   ],
+   "size": [
+    0.204,
+    0.289,
+    0.204
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "CourtLamp1_Top",
+   "center": [
+    9.4,
+    2.9585,
+    -22.58
+   ],
+   "size": [
+    0.2465,
+    0.0765,
+    0.2465
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "CourtLamp1_Base",
+   "center": [
+    9.4,
+    2.61,
+    -22.58
+   ],
+   "size": [
+    0.2465,
+    0.068,
+    0.2465
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "PalaceBody",
+   "center": [
+    5.7,
+    2.8,
+    -24.5
+   ],
+   "size": [
+    15.0,
+    5.6,
+    3.0
+   ],
+   "material": "MP_MenuDiorama_wall",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalacePlinth",
+   "center": [
+    5.7,
+    0.4,
+    -24.5
+   ],
+   "size": [
+    15.35,
+    0.8,
+    3.32
+   ],
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceBand",
+   "center": [
+    5.7,
+    4.78,
+    -24.5
+   ],
+   "size": [
+    15.16,
+    0.26,
+    3.16
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceParapet",
+   "center": [
+    5.7,
+    5.72,
+    -24.5
+   ],
+   "size": [
+    15.6,
+    0.26,
+    3.4
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalacePortalFrame",
+   "center": [
+    5.7,
+    1.72,
+    -22.94
+   ],
+   "size": [
+    2.75,
+    3.44,
+    0.14
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalacePortalRecess",
+   "center": [
+    5.7,
+    1.55,
+    -22.86
+   ],
+   "size": [
+    2.05,
+    3.1,
+    0.1
+   ],
+   "material": "MP_MenuDiorama_roof",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalacePortalArchL",
+   "center": [
+    4.88,
+    3.28,
+    -22.88
+   ],
+   "size": [
+    0.55,
+    0.42,
+    0.1
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalacePortalArchR",
+   "center": [
+    6.52,
+    3.28,
+    -22.88
+   ],
+   "size": [
+    0.55,
+    0.42,
+    0.1
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalacePortalKeystone",
+   "center": [
+    5.7,
+    3.34,
+    -22.82
+   ],
+   "size": [
+    0.36,
+    0.5,
+    0.1
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "PalaceWinFrame0",
+   "center": [
+    0.9,
+    3.35,
+    -22.95
+   ],
+   "size": [
+    1.26,
+    1.96,
+    0.12
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceWinGlass0",
+   "center": [
+    0.9,
+    3.35,
+    -22.88
+   ],
+   "size": [
+    0.94,
+    1.62,
+    0.08
+   ],
+   "material": "MP_MenuDiorama_glass",
+   "collider": false,
+   "surface": "Glass"
+  },
+  {
+   "name": "PalaceWinSill0",
+   "center": [
+    0.9,
+    2.42,
+    -22.84
+   ],
+   "size": [
+    1.48,
+    0.12,
+    0.26
+   ],
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceWinFrame1",
+   "center": [
+    3.15,
+    3.35,
+    -22.95
+   ],
+   "size": [
+    1.26,
+    1.96,
+    0.12
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceWinGlass1",
+   "center": [
+    3.15,
+    3.35,
+    -22.88
+   ],
+   "size": [
+    0.94,
+    1.62,
+    0.08
+   ],
+   "material": "MP_MenuDiorama_glass",
+   "collider": false,
+   "surface": "Glass"
+  },
+  {
+   "name": "PalaceWinSill1",
+   "center": [
+    3.15,
+    2.42,
+    -22.84
+   ],
+   "size": [
+    1.48,
+    0.12,
+    0.26
+   ],
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceWinFrame2",
+   "center": [
+    8.25,
+    3.35,
+    -22.95
+   ],
+   "size": [
+    1.26,
+    1.96,
+    0.12
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceWinGlass2",
+   "center": [
+    8.25,
+    3.35,
+    -22.88
+   ],
+   "size": [
+    0.94,
+    1.62,
+    0.08
+   ],
+   "material": "MP_MenuDiorama_glass",
+   "collider": false,
+   "surface": "Glass"
+  },
+  {
+   "name": "PalaceWinSill2",
+   "center": [
+    8.25,
+    2.42,
+    -22.84
+   ],
+   "size": [
+    1.48,
+    0.12,
+    0.26
+   ],
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceWinFrame3",
+   "center": [
+    10.5,
+    3.35,
+    -22.95
+   ],
+   "size": [
+    1.26,
+    1.96,
+    0.12
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceWinGlass3",
+   "center": [
+    10.5,
+    3.35,
+    -22.88
+   ],
+   "size": [
+    0.94,
+    1.62,
+    0.08
+   ],
+   "material": "MP_MenuDiorama_glass",
+   "collider": false,
+   "surface": "Glass"
+  },
+  {
+   "name": "PalaceWinSill3",
+   "center": [
+    10.5,
+    2.42,
+    -22.84
+   ],
+   "size": [
+    1.48,
+    0.12,
+    0.26
+   ],
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceTower0",
+   "center": [
+    -1.0,
+    3.35,
+    -24.2
+   ],
+   "size": [
+    2.25,
+    6.7,
+    2.45
+   ],
+   "material": "MP_MenuDiorama_wall",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceTowerPlinth0",
+   "center": [
+    -1.0,
+    0.42,
+    -24.2
+   ],
+   "size": [
+    2.5,
+    0.84,
+    2.7
+   ],
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceTowerBand0",
+   "center": [
+    -1.0,
+    4.72,
+    -24.2
+   ],
+   "size": [
+    2.38,
+    0.22,
+    2.58
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceTowerCap0",
+   "center": [
+    -1.0,
+    6.76,
+    -24.2
+   ],
+   "size": [
+    2.56,
+    0.24,
+    2.76
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceTowerWin0",
+   "center": [
+    -1.0,
+    3.55,
+    -22.94
+   ],
+   "size": [
+    0.82,
+    1.55,
+    0.08
+   ],
+   "material": "MP_MenuDiorama_glass",
+   "collider": false,
+   "surface": "Glass"
+  },
+  {
+   "name": "PalaceTowerWinFrame0",
+   "center": [
+    -1.0,
+    3.55,
+    -22.98
+   ],
+   "size": [
+    1.1,
+    1.86,
+    0.08
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceTower1",
+   "center": [
+    12.4,
+    3.35,
+    -24.2
+   ],
+   "size": [
+    2.25,
+    6.7,
+    2.45
+   ],
+   "material": "MP_MenuDiorama_wall",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceTowerPlinth1",
+   "center": [
+    12.4,
+    0.42,
+    -24.2
+   ],
+   "size": [
+    2.5,
+    0.84,
+    2.7
+   ],
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceTowerBand1",
+   "center": [
+    12.4,
+    4.72,
+    -24.2
+   ],
+   "size": [
+    2.38,
+    0.22,
+    2.58
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceTowerCap1",
+   "center": [
+    12.4,
+    6.76,
+    -24.2
+   ],
+   "size": [
+    2.56,
+    0.24,
+    2.76
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceTowerWin1",
+   "center": [
+    12.4,
+    3.55,
+    -22.94
+   ],
+   "size": [
+    0.82,
+    1.55,
+    0.08
+   ],
+   "material": "MP_MenuDiorama_glass",
+   "collider": false,
+   "surface": "Glass"
+  },
+  {
+   "name": "PalaceTowerWinFrame1",
+   "center": [
+    12.4,
+    3.55,
+    -22.98
+   ],
+   "size": [
+    1.1,
+    1.86,
+    0.08
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceMinaretShaft",
+   "center": [
+    14.6,
+    4.2,
+    -23.6
+   ],
+   "size": [
+    1.9,
+    8.4,
+    1.9
+   ],
+   "material": "MP_MenuDiorama_wall",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceMinaretBase",
+   "center": [
+    14.6,
+    0.45,
+    -23.6
+   ],
+   "size": [
+    2.2,
+    0.9,
+    2.2
+   ],
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceMinaretBandL",
+   "center": [
+    14.6,
+    6.2,
+    -23.6
+   ],
+   "size": [
+    2.72,
+    0.24,
+    2.72
+   ],
+   "material": "MP_MenuDiorama_crate",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "PalaceMinaretBandT",
+   "center": [
+    14.6,
+    6.42,
+    -23.6
+   ],
+   "size": [
+    2.05,
+    0.2,
+    2.05
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceMinaretSlit0",
+   "center": [
+    14.6,
+    2.4,
+    -22.64
+   ],
+   "size": [
+    0.34,
+    0.86,
+    0.08
+   ],
+   "material": "MP_MenuDiorama_glass",
+   "collider": false,
+   "surface": "Glass"
+  },
+  {
+   "name": "PalaceMinaretSlit1",
+   "center": [
+    14.6,
+    4.6,
+    -22.64
+   ],
+   "size": [
+    0.34,
+    0.86,
+    0.08
+   ],
+   "material": "MP_MenuDiorama_glass",
+   "collider": false,
+   "surface": "Glass"
+  },
+  {
+   "name": "PalaceStepLow",
+   "center": [
+    5.7,
+    0.06,
+    -21.75
+   ],
+   "size": [
+    5.0,
+    0.12,
+    1.1
+   ],
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceStepHigh",
+   "center": [
+    5.7,
+    0.12,
+    -22.35
+   ],
+   "size": [
+    3.9,
+    0.12,
+    0.9
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "LeftBldgBody",
+   "center": [
+    -7.1,
+    2.65,
+    -7.4
+   ],
+   "size": [
+    3.4,
+    5.3,
+    12.6
+   ],
+   "material": "MP_MenuDiorama_wall",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "LeftBldgPlinth",
+   "center": [
+    -7.1,
+    0.35,
+    -7.4
+   ],
+   "size": [
+    3.7,
+    0.7,
+    12.9
+   ],
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "LeftBldgBand",
+   "center": [
+    -7.1,
+    2.15,
+    -7.4
+   ],
+   "size": [
+    3.52,
+    0.22,
+    12.72
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "LeftBldgCornice",
+   "center": [
+    -7.1,
+    5.42,
+    -7.4
+   ],
+   "size": [
+    3.78,
+    0.28,
+    12.95
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "LeftBldgRoof",
+   "center": [
+    -7.1,
+    5.6,
+    -7.4
+   ],
+   "size": [
+    3.3,
+    0.16,
+    12.4
+   ],
+   "material": "MP_MenuDiorama_roof",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "LeftWin0_Frame",
+   "center": [
+    -5.38,
+    3.15,
+    -2.8
+   ],
+   "size": [
+    0.12,
+    1.78,
+    1.38
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "LeftWin0_Glass",
+   "center": [
+    -5.34,
+    3.15,
+    -2.8
+   ],
+   "size": [
+    0.08,
+    1.38,
+    0.98
+   ],
+   "material": "MP_MenuDiorama_glass",
+   "collider": false,
+   "surface": "Glass"
+  },
+  {
+   "name": "LeftWin0_Sill",
+   "center": [
+    -5.28,
+    2.29,
+    -2.8
+   ],
+   "size": [
+    0.3,
+    0.12,
+    1.55
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "LeftWin0_Shutter-1",
+   "center": [
+    -5.33,
+    3.15,
+    -3.56
+   ],
+   "size": [
+    0.08,
+    1.48,
+    0.44
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "LeftWin0_Shutter1",
+   "center": [
+    -5.33,
+    3.15,
+    -2.04
+   ],
+   "size": [
+    0.08,
+    1.48,
+    0.44
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "LeftWin1_Frame",
+   "center": [
+    -5.38,
+    3.15,
+    -8.4
+   ],
+   "size": [
+    0.12,
+    1.78,
+    1.38
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "LeftWin1_Glass",
+   "center": [
+    -5.34,
+    3.15,
+    -8.4
+   ],
+   "size": [
+    0.08,
+    1.38,
+    0.98
+   ],
+   "material": "MP_MenuDiorama_glass",
+   "collider": false,
+   "surface": "Glass"
+  },
+  {
+   "name": "LeftWin1_Sill",
+   "center": [
+    -5.28,
+    2.29,
+    -8.4
+   ],
+   "size": [
+    0.3,
+    0.12,
+    1.55
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "LeftWin1_Shutter-1",
+   "center": [
+    -5.33,
+    3.15,
+    -9.16
+   ],
+   "size": [
+    0.08,
+    1.48,
+    0.44
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "LeftWin1_Shutter1",
+   "center": [
+    -5.33,
+    3.15,
+    -7.64
+   ],
+   "size": [
+    0.08,
+    1.48,
+    0.44
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "LeftWin2_Frame",
+   "center": [
+    -5.38,
+    3.15,
+    -11.4
+   ],
+   "size": [
+    0.12,
+    1.78,
+    1.38
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "LeftWin2_Glass",
+   "center": [
+    -5.34,
+    3.15,
+    -11.4
+   ],
+   "size": [
+    0.08,
+    1.38,
+    0.98
+   ],
+   "material": "MP_MenuDiorama_glass",
+   "collider": false,
+   "surface": "Glass"
+  },
+  {
+   "name": "LeftWin2_Sill",
+   "center": [
+    -5.28,
+    2.29,
+    -11.4
+   ],
+   "size": [
+    0.3,
+    0.12,
+    1.55
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "LeftWin2_Shutter-1",
+   "center": [
+    -5.33,
+    3.15,
+    -12.16
+   ],
+   "size": [
+    0.08,
+    1.48,
+    0.44
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "LeftWin2_Shutter1",
+   "center": [
+    -5.33,
+    3.15,
+    -10.64
+   ],
+   "size": [
+    0.08,
+    1.48,
+    0.44
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "LeftWinBalcony_Frame",
+   "center": [
+    -5.38,
+    3.15,
+    -5.6
+   ],
+   "size": [
+    0.12,
+    1.78,
+    1.38
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "LeftWinBalcony_Glass",
+   "center": [
+    -5.34,
+    3.15,
+    -5.6
+   ],
+   "size": [
+    0.08,
+    1.38,
+    0.98
+   ],
+   "material": "MP_MenuDiorama_glass",
+   "collider": false,
+   "surface": "Glass"
+  },
+  {
+   "name": "LeftWinBalcony_Sill",
+   "center": [
+    -5.28,
+    2.29,
+    -5.6
+   ],
+   "size": [
+    0.3,
+    0.12,
+    1.55
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "LeftWinBalcony_Shutter-1",
+   "center": [
+    -5.33,
+    3.15,
+    -6.36
+   ],
+   "size": [
+    0.08,
+    1.48,
+    0.44
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "LeftWinBalcony_Shutter1",
+   "center": [
+    -5.33,
+    3.15,
+    -4.84
+   ],
+   "size": [
+    0.08,
+    1.48,
+    0.44
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "LeftWinBalcony_Balcony",
+   "center": [
+    -4.94,
+    2.03,
+    -5.6
+   ],
+   "size": [
+    0.96,
+    0.14,
+    2.14
+   ],
+   "material": "MP_MenuDiorama_crate",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "LeftWinBalcony_BalconyFront",
+   "center": [
+    -4.48,
+    2.39,
+    -5.6
+   ],
+   "size": [
+    0.08,
+    0.58,
+    2.14
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "LeftWinBalcony_BalconySide-1",
+   "center": [
+    -4.94,
+    2.39,
+    -6.64
+   ],
+   "size": [
+    0.96,
+    0.58,
+    0.08
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "LeftWinBalcony_BalconySide1",
+   "center": [
+    -4.94,
+    2.39,
+    -4.56
+   ],
+   "size": [
+    0.96,
+    0.58,
+    0.08
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "LeftWinBalcony_BalconyPost-68",
+   "center": [
+    -4.48,
+    2.39,
+    -6.28
+   ],
+   "size": [
+    0.09,
+    0.58,
+    0.09
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "LeftWinBalcony_BalconyPost0",
+   "center": [
+    -4.48,
+    2.39,
+    -5.6
+   ],
+   "size": [
+    0.09,
+    0.58,
+    0.09
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "LeftWinBalcony_BalconyPost68",
+   "center": [
+    -4.48,
+    2.39,
+    -4.92
+   ],
+   "size": [
+    0.09,
+    0.58,
+    0.09
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "LeftWinBalcony_FlowerBox",
+   "center": [
+    -4.44,
+    2.55,
+    -5.6
+   ],
+   "size": [
+    0.26,
+    0.24,
+    1.1
+   ],
+   "material": "MP_MenuDiorama_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "LeftDoorA_Frame",
+   "center": [
+    -5.385,
+    1.175,
+    -4.3
+   ],
+   "size": [
+    0.08,
+    2.53,
+    1.55
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "LeftDoorA_Recess",
+   "center": [
+    -5.35,
+    1.125,
+    -4.3
+   ],
+   "size": [
+    0.08,
+    2.25,
+    1.25
+   ],
+   "material": "MP_MenuDiorama_roof",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "LeftDoorA_Step",
+   "center": [
+    -5.1,
+    0.07,
+    -4.3
+   ],
+   "size": [
+    0.5,
+    0.14,
+    1.7
+   ],
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "LeftDoorB_Frame",
+   "center": [
+    -5.385,
+    1.175,
+    -10.1
+   ],
+   "size": [
+    0.08,
+    2.53,
+    1.55
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "LeftDoorB_Recess",
+   "center": [
+    -5.35,
+    1.125,
+    -10.1
+   ],
+   "size": [
+    0.08,
+    2.25,
+    1.25
+   ],
+   "material": "MP_MenuDiorama_roof",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "LeftDoorB_Step",
+   "center": [
+    -5.1,
+    0.07,
+    -10.1
+   ],
+   "size": [
+    0.5,
+    0.14,
+    1.7
+   ],
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "LeftAwning_Canopy",
+   "center": [
+    -4.875,
+    2.55,
+    -10.1
+   ],
+   "size": [
+    1.05,
+    0.09,
+    2.1
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "LeftAwning_Stripe0",
+   "center": [
+    -4.875,
+    2.565,
+    -10.8
+   ],
+   "size": [
+    1.07,
+    0.1,
+    0.4118
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "LeftAwning_Stripe1",
+   "center": [
+    -4.875,
+    2.565,
+    -10.1
+   ],
+   "size": [
+    1.07,
+    0.1,
+    0.4118
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "LeftAwning_Stripe2",
+   "center": [
+    -4.875,
+    2.565,
+    -9.4
+   ],
+   "size": [
+    1.07,
+    0.1,
+    0.4118
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "LeftAwning_Post-1",
+   "center": [
+    -4.41,
+    1.275,
+    -11.05
+   ],
+   "size": [
+    0.08,
+    2.55,
+    0.08
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "LeftAwning_Post1",
+   "center": [
+    -4.41,
+    1.275,
+    -9.15
+   ],
+   "size": [
+    0.08,
+    2.55,
+    0.08
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "LeftLampArm",
+   "center": [
+    -5.15,
+    2.92,
+    -7.05
+   ],
+   "size": [
+    0.44,
+    0.07,
+    0.07
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "LeftLamp_Glass",
+   "center": [
+    -4.95,
+    2.66,
+    -7.05
+   ],
+   "size": [
+    0.204,
+    0.289,
+    0.204
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "LeftLamp_Top",
+   "center": [
+    -4.95,
+    2.8385,
+    -7.05
+   ],
+   "size": [
+    0.2465,
+    0.0765,
+    0.2465
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "LeftLamp_Base",
+   "center": [
+    -4.95,
+    2.49,
+    -7.05
+   ],
+   "size": [
+    0.2465,
+    0.068,
+    0.2465
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "RightBldgBody",
+   "center": [
+    7.3,
+    2.55,
+    -6.4
+   ],
+   "size": [
+    3.4,
+    5.1,
+    14.0
+   ],
+   "material": "MP_MenuDiorama_wall",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "RightBldgPlinth",
+   "center": [
+    7.3,
+    0.35,
+    -6.4
+   ],
+   "size": [
+    3.7,
+    0.7,
+    14.3
+   ],
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "RightBldgBand",
+   "center": [
+    7.3,
+    2.05,
+    -6.4
+   ],
+   "size": [
+    3.52,
+    0.22,
+    14.12
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "RightBldgCornice",
+   "center": [
+    7.3,
+    5.22,
+    -6.4
+   ],
+   "size": [
+    3.78,
+    0.28,
+    14.35
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "RightBldgRoof",
+   "center": [
+    7.3,
+    5.4,
+    -6.4
+   ],
+   "size": [
+    3.3,
+    0.16,
+    13.8
+   ],
+   "material": "MP_MenuDiorama_roof",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "RightBldgRoofDome",
+   "center": [
+    7.3,
+    5.62,
+    -9.6
+   ],
+   "size": [
+    2.2,
+    0.3,
+    2.2
+   ],
+   "material": "MP_MenuDiorama_special",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "RightWin0_Frame",
+   "center": [
+    5.58,
+    3.0,
+    -2.2
+   ],
+   "size": [
+    0.12,
+    1.78,
+    1.38
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "RightWin0_Glass",
+   "center": [
+    5.54,
+    3.0,
+    -2.2
+   ],
+   "size": [
+    0.08,
+    1.38,
+    0.98
+   ],
+   "material": "MP_MenuDiorama_glass",
+   "collider": false,
+   "surface": "Glass"
+  },
+  {
+   "name": "RightWin0_Sill",
+   "center": [
+    5.48,
+    2.14,
+    -2.2
+   ],
+   "size": [
+    0.3,
+    0.12,
+    1.55
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "RightWin0_Shutter-1",
+   "center": [
+    5.53,
+    3.0,
+    -2.96
+   ],
+   "size": [
+    0.08,
+    1.48,
+    0.44
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "RightWin0_Shutter1",
+   "center": [
+    5.53,
+    3.0,
+    -1.44
+   ],
+   "size": [
+    0.08,
+    1.48,
+    0.44
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "RightWin1_Frame",
+   "center": [
+    5.58,
+    3.0,
+    -8.4
+   ],
+   "size": [
+    0.12,
+    1.78,
+    1.38
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "RightWin1_Glass",
+   "center": [
+    5.54,
+    3.0,
+    -8.4
+   ],
+   "size": [
+    0.08,
+    1.38,
+    0.98
+   ],
+   "material": "MP_MenuDiorama_glass",
+   "collider": false,
+   "surface": "Glass"
+  },
+  {
+   "name": "RightWin1_Sill",
+   "center": [
+    5.48,
+    2.14,
+    -8.4
+   ],
+   "size": [
+    0.3,
+    0.12,
+    1.55
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "RightWin1_Shutter-1",
+   "center": [
+    5.53,
+    3.0,
+    -9.16
+   ],
+   "size": [
+    0.08,
+    1.48,
+    0.44
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "RightWin1_Shutter1",
+   "center": [
+    5.53,
+    3.0,
+    -7.64
+   ],
+   "size": [
+    0.08,
+    1.48,
+    0.44
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "RightWinBalconyA_Frame",
+   "center": [
+    5.58,
+    3.0,
+    -4.9
+   ],
+   "size": [
+    0.12,
+    1.78,
+    1.38
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "RightWinBalconyA_Glass",
+   "center": [
+    5.54,
+    3.0,
+    -4.9
+   ],
+   "size": [
+    0.08,
+    1.38,
+    0.98
+   ],
+   "material": "MP_MenuDiorama_glass",
+   "collider": false,
+   "surface": "Glass"
+  },
+  {
+   "name": "RightWinBalconyA_Sill",
+   "center": [
+    5.48,
+    2.14,
+    -4.9
+   ],
+   "size": [
+    0.3,
+    0.12,
+    1.55
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "RightWinBalconyA_Shutter-1",
+   "center": [
+    5.53,
+    3.0,
+    -5.66
+   ],
+   "size": [
+    0.08,
+    1.48,
+    0.44
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "RightWinBalconyA_Shutter1",
+   "center": [
+    5.53,
+    3.0,
+    -4.14
+   ],
+   "size": [
+    0.08,
+    1.48,
+    0.44
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "RightWinBalconyA_Balcony",
+   "center": [
+    5.14,
+    1.88,
+    -4.9
+   ],
+   "size": [
+    0.96,
+    0.14,
+    2.14
+   ],
+   "material": "MP_MenuDiorama_crate",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "RightWinBalconyA_BalconyFront",
+   "center": [
+    4.68,
+    2.24,
+    -4.9
+   ],
+   "size": [
+    0.08,
+    0.58,
+    2.14
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "RightWinBalconyA_BalconySide-1",
+   "center": [
+    5.14,
+    2.24,
+    -5.94
+   ],
+   "size": [
+    0.96,
+    0.58,
+    0.08
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "RightWinBalconyA_BalconySide1",
+   "center": [
+    5.14,
+    2.24,
+    -3.86
+   ],
+   "size": [
+    0.96,
+    0.58,
+    0.08
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "RightWinBalconyA_BalconyPost-68",
+   "center": [
+    4.68,
+    2.24,
+    -5.58
+   ],
+   "size": [
+    0.09,
+    0.58,
+    0.09
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "RightWinBalconyA_BalconyPost0",
+   "center": [
+    4.68,
+    2.24,
+    -4.9
+   ],
+   "size": [
+    0.09,
+    0.58,
+    0.09
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "RightWinBalconyA_BalconyPost68",
+   "center": [
+    4.68,
+    2.24,
+    -4.22
+   ],
+   "size": [
+    0.09,
+    0.58,
+    0.09
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "RightWinBalconyA_FlowerBox",
+   "center": [
+    4.64,
+    2.4,
+    -4.9
+   ],
+   "size": [
+    0.26,
+    0.24,
+    1.1
+   ],
+   "material": "MP_MenuDiorama_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "RightWinBalconyB_Frame",
+   "center": [
+    5.58,
+    3.0,
+    -11.4
+   ],
+   "size": [
+    0.12,
+    1.78,
+    1.38
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "RightWinBalconyB_Glass",
+   "center": [
+    5.54,
+    3.0,
+    -11.4
+   ],
+   "size": [
+    0.08,
+    1.38,
+    0.98
+   ],
+   "material": "MP_MenuDiorama_glass",
+   "collider": false,
+   "surface": "Glass"
+  },
+  {
+   "name": "RightWinBalconyB_Sill",
+   "center": [
+    5.48,
+    2.14,
+    -11.4
+   ],
+   "size": [
+    0.3,
+    0.12,
+    1.55
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "RightWinBalconyB_Shutter-1",
+   "center": [
+    5.53,
+    3.0,
+    -12.16
+   ],
+   "size": [
+    0.08,
+    1.48,
+    0.44
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "RightWinBalconyB_Shutter1",
+   "center": [
+    5.53,
+    3.0,
+    -10.64
+   ],
+   "size": [
+    0.08,
+    1.48,
+    0.44
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "RightWinBalconyB_Balcony",
+   "center": [
+    5.14,
+    1.88,
+    -11.4
+   ],
+   "size": [
+    0.96,
+    0.14,
+    2.14
+   ],
+   "material": "MP_MenuDiorama_crate",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "RightWinBalconyB_BalconyFront",
+   "center": [
+    4.68,
+    2.24,
+    -11.4
+   ],
+   "size": [
+    0.08,
+    0.58,
+    2.14
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "RightWinBalconyB_BalconySide-1",
+   "center": [
+    5.14,
+    2.24,
+    -12.44
+   ],
+   "size": [
+    0.96,
+    0.58,
+    0.08
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "RightWinBalconyB_BalconySide1",
+   "center": [
+    5.14,
+    2.24,
+    -10.36
+   ],
+   "size": [
+    0.96,
+    0.58,
+    0.08
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "RightWinBalconyB_BalconyPost-68",
+   "center": [
+    4.68,
+    2.24,
+    -12.08
+   ],
+   "size": [
+    0.09,
+    0.58,
+    0.09
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "RightWinBalconyB_BalconyPost0",
+   "center": [
+    4.68,
+    2.24,
+    -11.4
+   ],
+   "size": [
+    0.09,
+    0.58,
+    0.09
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "RightWinBalconyB_BalconyPost68",
+   "center": [
+    4.68,
+    2.24,
+    -10.72
+   ],
+   "size": [
+    0.09,
+    0.58,
+    0.09
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "RightWinBalconyB_FlowerBox",
+   "center": [
+    4.64,
+    2.4,
+    -11.4
+   ],
+   "size": [
+    0.26,
+    0.24,
+    1.1
+   ],
+   "material": "MP_MenuDiorama_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "RightDoorA_Frame",
+   "center": [
+    5.585,
+    1.15,
+    -3.2
+   ],
+   "size": [
+    0.08,
+    2.48,
+    1.5
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "RightDoorA_Recess",
+   "center": [
+    5.55,
+    1.1,
+    -3.2
+   ],
+   "size": [
+    0.08,
+    2.2,
+    1.2
+   ],
+   "material": "MP_MenuDiorama_roof",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "RightDoorA_Step",
+   "center": [
+    5.3,
+    0.07,
+    -3.2
+   ],
+   "size": [
+    0.5,
+    0.14,
+    1.65
+   ],
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "RightDoorB_Frame",
+   "center": [
+    5.585,
+    1.15,
+    -9.2
+   ],
+   "size": [
+    0.08,
+    2.48,
+    1.5
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "RightDoorB_Recess",
+   "center": [
+    5.55,
+    1.1,
+    -9.2
+   ],
+   "size": [
+    0.08,
+    2.2,
+    1.2
+   ],
+   "material": "MP_MenuDiorama_roof",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "RightDoorB_Step",
+   "center": [
+    5.3,
+    0.07,
+    -9.2
+   ],
+   "size": [
+    0.5,
+    0.14,
+    1.65
+   ],
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "RightAwning_Canopy",
+   "center": [
+    5.1,
+    2.45,
+    -9.2
+   ],
+   "size": [
+    1.0,
+    0.09,
+    2.0
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "RightAwning_Stripe0",
+   "center": [
+    5.1,
+    2.465,
+    -9.8667
+   ],
+   "size": [
+    1.02,
+    0.1,
+    0.3922
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "RightAwning_Stripe1",
+   "center": [
+    5.1,
+    2.465,
+    -9.2
+   ],
+   "size": [
+    1.02,
+    0.1,
+    0.3922
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "RightAwning_Stripe2",
+   "center": [
+    5.1,
+    2.465,
+    -8.5333
+   ],
+   "size": [
+    1.02,
+    0.1,
+    0.3922
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "RightAwning_Post-1",
+   "center": [
+    4.66,
+    1.225,
+    -10.1
+   ],
+   "size": [
+    0.08,
+    2.45,
+    0.08
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "RightAwning_Post1",
+   "center": [
+    4.66,
+    1.225,
+    -8.3
+   ],
+   "size": [
+    0.08,
+    2.45,
+    0.08
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "RightLampArm",
+   "center": [
+    5.35,
+    2.92,
+    -6.85
+   ],
+   "size": [
+    0.44,
+    0.07,
+    0.07
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "RightLamp_Glass",
+   "center": [
+    5.15,
+    2.66,
+    -6.85
+   ],
+   "size": [
+    0.204,
+    0.289,
+    0.204
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "RightLamp_Top",
+   "center": [
+    5.15,
+    2.8385,
+    -6.85
+   ],
+   "size": [
+    0.2465,
+    0.0765,
+    0.2465
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "RightLamp_Base",
+   "center": [
+    5.15,
+    2.49,
+    -6.85
+   ],
+   "size": [
+    0.2465,
+    0.068,
+    0.2465
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "StallLeft_Counter",
+   "center": [
+    -2.4,
+    0.48,
+    -9.4
+   ],
+   "size": [
+    1.9,
+    0.96,
+    1.4
+   ],
+   "material": "MP_MenuDiorama_crate",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "StallLeft_CounterTop",
+   "center": [
+    -2.4,
+    1.02,
+    -9.4
+   ],
+   "size": [
+    2.08,
+    0.12,
+    1.58
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "StallLeft_CounterBand",
+   "center": [
+    -2.4,
+    0.3,
+    -9.4
+   ],
+   "size": [
+    1.96,
+    0.14,
+    1.46
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "StallLeft_Post-1-1",
+   "center": [
+    -3.34,
+    1.24,
+    -10.07
+   ],
+   "size": [
+    0.09,
+    2.48,
+    0.09
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "StallLeft_Post-11",
+   "center": [
+    -3.34,
+    1.24,
+    -8.73
+   ],
+   "size": [
+    0.09,
+    2.48,
+    0.09
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "StallLeft_Post1-1",
+   "center": [
+    -1.46,
+    1.24,
+    -10.07
+   ],
+   "size": [
+    0.09,
+    2.48,
+    0.09
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "StallLeft_Post11",
+   "center": [
+    -1.46,
+    1.24,
+    -8.73
+   ],
+   "size": [
+    0.09,
+    2.48,
+    0.09
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "StallLeft_Canopy",
+   "center": [
+    -2.4,
+    2.52,
+    -9.4
+   ],
+   "size": [
+    2.55,
+    0.09,
+    2.05
+   ],
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "StallLeft_CanopyStripe0",
+   "center": [
+    -3.2,
+    2.565,
+    -9.4
+   ],
+   "size": [
+    0.52,
+    0.1,
+    2.07
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "StallLeft_CanopyStripe1",
+   "center": [
+    -2.4,
+    2.565,
+    -9.4
+   ],
+   "size": [
+    0.52,
+    0.1,
+    2.07
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "StallLeft_CanopyStripe2",
+   "center": [
+    -1.6,
+    2.565,
+    -9.4
+   ],
+   "size": [
+    0.52,
+    0.1,
+    2.07
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "StallLeft_CrateSmall",
+   "center": [
+    -1.74,
+    1.39,
+    -9.1
+   ],
+   "size": [
+    0.62,
+    0.62,
+    0.62
+   ],
+   "material": "MP_MenuDiorama_crate",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "StallLeft_CrateSmall_Band",
+   "center": [
+    -1.74,
+    1.39,
+    -9.1
+   ],
+   "size": [
+    0.68,
+    0.062,
+    0.68
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "StallLeft_CrateSmall_Lid",
+   "center": [
+    -1.74,
+    1.6752,
+    -9.1
+   ],
+   "size": [
+    0.7,
+    0.0496,
+    0.7
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "StallLeft_Lamp_Glass",
+   "center": [
+    -2.4,
+    2.16,
+    -8.66
+   ],
+   "size": [
+    0.192,
+    0.272,
+    0.192
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "StallLeft_Lamp_Top",
+   "center": [
+    -2.4,
+    2.328,
+    -8.66
+   ],
+   "size": [
+    0.232,
+    0.072,
+    0.232
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "StallLeft_Lamp_Base",
+   "center": [
+    -2.4,
+    2.0,
+    -8.66
+   ],
+   "size": [
+    0.232,
+    0.064,
+    0.232
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "StallLeft_LampCord",
+   "center": [
+    -2.4,
+    2.36,
+    -8.66
+   ],
+   "size": [
+    0.035,
+    0.22,
+    0.035
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "StallCrateA",
+   "center": [
+    -0.85,
+    0.41,
+    -10.0
+   ],
+   "size": [
+    0.82,
+    0.82,
+    0.82
+   ],
+   "material": "MP_MenuDiorama_crate",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "StallCrateA_Band",
+   "center": [
+    -0.85,
+    0.41,
+    -10.0
+   ],
+   "size": [
+    0.88,
+    0.082,
+    0.88
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "StallCrateA_Lid",
+   "center": [
+    -0.85,
+    0.7872,
+    -10.0
+   ],
+   "size": [
+    0.9,
+    0.0656,
+    0.9
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "GateCrateL",
+   "center": [
+    -1.65,
+    0.525,
+    -12.55
+   ],
+   "size": [
+    1.05,
+    1.05,
+    1.05
+   ],
+   "material": "MP_MenuDiorama_crate",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "GateCrateL_Band",
+   "center": [
+    -1.65,
+    0.525,
+    -12.55
+   ],
+   "size": [
+    1.11,
+    0.105,
+    1.11
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "GateCrateL_Lid",
+   "center": [
+    -1.65,
+    1.008,
+    -12.55
+   ],
+   "size": [
+    1.13,
+    0.084,
+    1.13
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "GateCrateLTop",
+   "center": [
+    -1.72,
+    1.41,
+    -12.6
+   ],
+   "size": [
+    0.72,
+    0.72,
+    0.72
+   ],
+   "material": "MP_MenuDiorama_crate",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "GateCrateLTop_Band",
+   "center": [
+    -1.72,
+    1.41,
+    -12.6
+   ],
+   "size": [
+    0.78,
+    0.072,
+    0.78
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "GateCrateLTop_Lid",
+   "center": [
+    -1.72,
+    1.7412,
+    -12.6
+   ],
+   "size": [
+    0.8,
+    0.0576,
+    0.8
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "GateCrateR",
+   "center": [
+    5.02,
+    0.55,
+    -12.05
+   ],
+   "size": [
+    1.1,
+    1.1,
+    1.1
+   ],
+   "material": "MP_MenuDiorama_crate",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "GateCrateR_Band",
+   "center": [
+    5.02,
+    0.55,
+    -12.05
+   ],
+   "size": [
+    1.16,
+    0.11,
+    1.16
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "GateCrateR_Lid",
+   "center": [
+    5.02,
+    1.056,
+    -12.05
+   ],
+   "size": [
+    1.18,
+    0.088,
+    1.18
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "WireA",
+   "center": [
+    0.1,
+    3.15,
+    -4.4
+   ],
+   "size": [
+    11.0,
+    0.045,
+    0.045
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "WireALampCord0",
+   "center": [
+    -2.6,
+    2.95,
+    -4.4
+   ],
+   "size": [
+    0.035,
+    0.4,
+    0.035
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "WireALamp0_Glass",
+   "center": [
+    -2.6,
+    2.66,
+    -4.4
+   ],
+   "size": [
+    0.2064,
+    0.2924,
+    0.2064
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "WireALamp0_Top",
+   "center": [
+    -2.6,
+    2.8406,
+    -4.4
+   ],
+   "size": [
+    0.2494,
+    0.0774,
+    0.2494
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "WireALamp0_Base",
+   "center": [
+    -2.6,
+    2.488,
+    -4.4
+   ],
+   "size": [
+    0.2494,
+    0.0688,
+    0.2494
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "WireALampCord1",
+   "center": [
+    -0.4,
+    2.95,
+    -4.4
+   ],
+   "size": [
+    0.035,
+    0.4,
+    0.035
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "WireALamp1_Glass",
+   "center": [
+    -0.4,
+    2.66,
+    -4.4
+   ],
+   "size": [
+    0.2064,
+    0.2924,
+    0.2064
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "WireALamp1_Top",
+   "center": [
+    -0.4,
+    2.8406,
+    -4.4
+   ],
+   "size": [
+    0.2494,
+    0.0774,
+    0.2494
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "WireALamp1_Base",
+   "center": [
+    -0.4,
+    2.488,
+    -4.4
+   ],
+   "size": [
+    0.2494,
+    0.0688,
+    0.2494
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "WireALampCord2",
+   "center": [
+    1.8,
+    2.95,
+    -4.4
+   ],
+   "size": [
+    0.035,
+    0.4,
+    0.035
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "WireALamp2_Glass",
+   "center": [
+    1.8,
+    2.66,
+    -4.4
+   ],
+   "size": [
+    0.2064,
+    0.2924,
+    0.2064
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "WireALamp2_Top",
+   "center": [
+    1.8,
+    2.8406,
+    -4.4
+   ],
+   "size": [
+    0.2494,
+    0.0774,
+    0.2494
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "WireALamp2_Base",
+   "center": [
+    1.8,
+    2.488,
+    -4.4
+   ],
+   "size": [
+    0.2494,
+    0.0688,
+    0.2494
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "WireALampCord3",
+   "center": [
+    4.0,
+    2.95,
+    -4.4
+   ],
+   "size": [
+    0.035,
+    0.4,
+    0.035
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "WireALamp3_Glass",
+   "center": [
+    4.0,
+    2.66,
+    -4.4
+   ],
+   "size": [
+    0.2064,
+    0.2924,
+    0.2064
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "WireALamp3_Top",
+   "center": [
+    4.0,
+    2.8406,
+    -4.4
+   ],
+   "size": [
+    0.2494,
+    0.0774,
+    0.2494
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "WireALamp3_Base",
+   "center": [
+    4.0,
+    2.488,
+    -4.4
+   ],
+   "size": [
+    0.2494,
+    0.0688,
+    0.2494
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "WireB",
+   "center": [
+    0.1,
+    3.74,
+    -9.0
+   ],
+   "size": [
+    11.0,
+    0.045,
+    0.045
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "WireBLampCord0",
+   "center": [
+    -2.4,
+    3.54,
+    -9.0
+   ],
+   "size": [
+    0.035,
+    0.4,
+    0.035
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "WireBLamp0_Glass",
+   "center": [
+    -2.4,
+    3.25,
+    -9.0
+   ],
+   "size": [
+    0.2064,
+    0.2924,
+    0.2064
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "WireBLamp0_Top",
+   "center": [
+    -2.4,
+    3.4306,
+    -9.0
+   ],
+   "size": [
+    0.2494,
+    0.0774,
+    0.2494
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "WireBLamp0_Base",
+   "center": [
+    -2.4,
+    3.078,
+    -9.0
+   ],
+   "size": [
+    0.2494,
+    0.0688,
+    0.2494
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "WireBLampCord1",
+   "center": [
+    -0.2,
+    3.54,
+    -9.0
+   ],
+   "size": [
+    0.035,
+    0.4,
+    0.035
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "WireBLamp1_Glass",
+   "center": [
+    -0.2,
+    3.25,
+    -9.0
+   ],
+   "size": [
+    0.2064,
+    0.2924,
+    0.2064
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "WireBLamp1_Top",
+   "center": [
+    -0.2,
+    3.4306,
+    -9.0
+   ],
+   "size": [
+    0.2494,
+    0.0774,
+    0.2494
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "WireBLamp1_Base",
+   "center": [
+    -0.2,
+    3.078,
+    -9.0
+   ],
+   "size": [
+    0.2494,
+    0.0688,
+    0.2494
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "WireBLampCord2",
+   "center": [
+    2.0,
+    3.54,
+    -9.0
+   ],
+   "size": [
+    0.035,
+    0.4,
+    0.035
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "WireBLamp2_Glass",
+   "center": [
+    2.0,
+    3.25,
+    -9.0
+   ],
+   "size": [
+    0.2064,
+    0.2924,
+    0.2064
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "WireBLamp2_Top",
+   "center": [
+    2.0,
+    3.4306,
+    -9.0
+   ],
+   "size": [
+    0.2494,
+    0.0774,
+    0.2494
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "WireBLamp2_Base",
+   "center": [
+    2.0,
+    3.078,
+    -9.0
+   ],
+   "size": [
+    0.2494,
+    0.0688,
+    0.2494
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "WireBLampCord3",
+   "center": [
+    4.2,
+    3.54,
+    -9.0
+   ],
+   "size": [
+    0.035,
+    0.4,
+    0.035
+   ],
+   "material": "MP_MenuDiorama_crate_trim",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "WireBLamp3_Glass",
+   "center": [
+    4.2,
+    3.25,
+    -9.0
+   ],
+   "size": [
+    0.2064,
+    0.2924,
+    0.2064
+   ],
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "WireBLamp3_Top",
+   "center": [
+    4.2,
+    3.4306,
+    -9.0
+   ],
+   "size": [
+    0.2494,
+    0.0774,
+    0.2494
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "WireBLamp3_Base",
+   "center": [
+    4.2,
+    3.078,
+    -9.0
+   ],
+   "size": [
+    0.2494,
+    0.0688,
+    0.2494
+   ],
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  }
+ ],
+ "cylinders": [
+  {
+   "name": "Prop_BarrelR1",
+   "center": [
+    3.4,
+    0.56,
+    -6.55
+   ],
+   "radius": 0.47,
+   "height": 1.12,
+   "segments": 12,
+   "material": "MP_MenuDiorama_barrel",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "Prop_BarrelR1_Band0",
+   "center": [
+    3.4,
+    0.2068,
+    -6.55
+   ],
+   "radius": 0.51,
+   "height": 0.1,
+   "segments": 12,
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "Prop_BarrelR1_Band1",
+   "center": [
+    3.4,
+    0.8788,
+    -6.55
+   ],
+   "radius": 0.51,
+   "height": 0.1,
+   "segments": 12,
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "Prop_BarrelR2",
+   "center": [
+    2.02,
+    0.5,
+    -6.62
+   ],
+   "radius": 0.42,
+   "height": 1.0,
+   "segments": 12,
+   "material": "MP_MenuDiorama_barrel",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "Prop_BarrelR2_Band0",
+   "center": [
+    2.02,
+    0.19,
+    -6.62
+   ],
+   "radius": 0.46,
+   "height": 0.1,
+   "segments": 12,
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "Prop_BarrelR2_Band1",
+   "center": [
+    2.02,
+    0.79,
+    -6.62
+   ],
+   "radius": 0.46,
+   "height": 0.1,
+   "segments": 12,
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "Prop_BarrelL1",
+   "center": [
+    -4.52,
+    0.53,
+    -8.35
+   ],
+   "radius": 0.44,
+   "height": 1.06,
+   "segments": 12,
+   "material": "MP_MenuDiorama_barrel",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "Prop_BarrelL1_Band0",
+   "center": [
+    -4.52,
+    0.1984,
+    -8.35
+   ],
+   "radius": 0.48,
+   "height": 0.1,
+   "segments": 12,
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "Prop_BarrelL1_Band1",
+   "center": [
+    -4.52,
+    0.8344,
+    -8.35
+   ],
+   "radius": 0.48,
+   "height": 0.1,
+   "segments": 12,
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "Prop_JarDoor1",
+   "center": [
+    4.85,
+    0.41,
+    -1.3
+   ],
+   "radius": 0.36,
+   "height": 0.82,
+   "segments": 12,
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Prop_JarDoor2",
+   "center": [
+    4.95,
+    0.33,
+    -2.05
+   ],
+   "radius": 0.29,
+   "height": 0.66,
+   "segments": 12,
+   "material": "MP_MenuDiorama_special",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "Prop_JarDoor2Cap",
+   "center": [
+    4.95,
+    0.71,
+    -2.05
+   ],
+   "radius": 0.19,
+   "height": 0.1,
+   "segments": 10,
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "FountainBasin",
+   "center": [
+    4.2,
+    0.325,
+    -19.0
+   ],
+   "radius": 1.9,
+   "height": 0.65,
+   "segments": 18,
+   "material": "MP_MenuDiorama_special",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "FountainRim",
+   "center": [
+    4.2,
+    0.68,
+    -19.0
+   ],
+   "radius": 2.08,
+   "height": 0.16,
+   "segments": 18,
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "FountainColumn",
+   "center": [
+    4.2,
+    1.75,
+    -19.0
+   ],
+   "radius": 0.42,
+   "height": 2.1,
+   "segments": 12,
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "FountainBowl",
+   "center": [
+    4.2,
+    2.91,
+    -19.0
+   ],
+   "radius": 1.25,
+   "height": 0.22,
+   "segments": 16,
+   "material": "MP_MenuDiorama_special",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "FountainWater",
+   "center": [
+    4.2,
+    3.05,
+    -19.0
+   ],
+   "radius": 1.02,
+   "height": 0.06,
+   "segments": 16,
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "FountainSpout",
+   "center": [
+    4.2,
+    3.335,
+    -19.0
+   ],
+   "radius": 0.11,
+   "height": 0.55,
+   "segments": 8,
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "FountainJet",
+   "center": [
+    4.2,
+    3.79,
+    -19.0
+   ],
+   "radius": 0.055,
+   "height": 0.34,
+   "segments": 8,
+   "material": "MP_MenuDiorama_glass",
+   "collider": false,
+   "surface": "Glass"
+  },
+  {
+   "name": "CourtPalm1_Trunk",
+   "center": [
+    0.7,
+    1.9,
+    -17.6
+   ],
+   "radius": 0.19,
+   "height": 3.8,
+   "segments": 8,
+   "material": "MP_MenuDiorama_roof",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CourtPalm1_Crown",
+   "center": [
+    0.7,
+    3.7615,
+    -17.6
+   ],
+   "radius": 1.5675,
+   "height": 0.323,
+   "segments": 10,
+   "material": "MP_MenuDiorama_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "CourtPalm1_Crown2",
+   "center": [
+    0.7,
+    4.0605,
+    -17.6
+   ],
+   "radius": 1.0925,
+   "height": 0.361,
+   "segments": 10,
+   "material": "MP_MenuDiorama_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "CourtPalm1_Tip",
+   "center": [
+    0.7,
+    4.3425,
+    -17.6
+   ],
+   "radius": 0.4275,
+   "height": 0.285,
+   "segments": 8,
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "CourtPalm2_Trunk",
+   "center": [
+    8.3,
+    1.75,
+    -17.6
+   ],
+   "radius": 0.176,
+   "height": 3.5,
+   "segments": 8,
+   "material": "MP_MenuDiorama_roof",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CourtPalm2_Crown",
+   "center": [
+    8.3,
+    3.4496,
+    -17.6
+   ],
+   "radius": 1.452,
+   "height": 0.2992,
+   "segments": 10,
+   "material": "MP_MenuDiorama_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "CourtPalm2_Crown2",
+   "center": [
+    8.3,
+    3.7472,
+    -17.6
+   ],
+   "radius": 1.012,
+   "height": 0.3344,
+   "segments": 10,
+   "material": "MP_MenuDiorama_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "CourtPalm2_Tip",
+   "center": [
+    8.3,
+    4.032,
+    -17.6
+   ],
+   "radius": 0.396,
+   "height": 0.264,
+   "segments": 8,
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "CourtPalm3_Trunk",
+   "center": [
+    -0.3,
+    1.6,
+    -21.9
+   ],
+   "radius": 0.164,
+   "height": 3.2,
+   "segments": 8,
+   "material": "MP_MenuDiorama_roof",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CourtPalm3_Crown",
+   "center": [
+    -0.3,
+    3.1394,
+    -21.9
+   ],
+   "radius": 1.353,
+   "height": 0.2788,
+   "segments": 10,
+   "material": "MP_MenuDiorama_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "CourtPalm3_Crown2",
+   "center": [
+    -0.3,
+    3.4358,
+    -21.9
+   ],
+   "radius": 0.943,
+   "height": 0.3116,
+   "segments": 10,
+   "material": "MP_MenuDiorama_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "CourtPalm3_Tip",
+   "center": [
+    -0.3,
+    3.723,
+    -21.9
+   ],
+   "radius": 0.369,
+   "height": 0.246,
+   "segments": 8,
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "CourtPalm4_Trunk",
+   "center": [
+    9.7,
+    1.85,
+    -21.2
+   ],
+   "radius": 0.18,
+   "height": 3.7,
+   "segments": 8,
+   "material": "MP_MenuDiorama_roof",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "CourtPalm4_Crown",
+   "center": [
+    9.7,
+    3.653,
+    -21.2
+   ],
+   "radius": 1.485,
+   "height": 0.306,
+   "segments": 10,
+   "material": "MP_MenuDiorama_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "CourtPalm4_Crown2",
+   "center": [
+    9.7,
+    3.951,
+    -21.2
+   ],
+   "radius": 1.035,
+   "height": 0.342,
+   "segments": 10,
+   "material": "MP_MenuDiorama_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "CourtPalm4_Tip",
+   "center": [
+    9.7,
+    4.235,
+    -21.2
+   ],
+   "radius": 0.405,
+   "height": 0.27,
+   "segments": 8,
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "PalaceColumn0",
+   "center": [
+    4.35,
+    1.65,
+    -22.45
+   ],
+   "radius": 0.26,
+   "height": 3.3,
+   "segments": 12,
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceColumnBase0",
+   "center": [
+    4.35,
+    0.14,
+    -22.45
+   ],
+   "radius": 0.38,
+   "height": 0.28,
+   "segments": 12,
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceColumnCap0",
+   "center": [
+    4.35,
+    3.18,
+    -22.45
+   ],
+   "radius": 0.36,
+   "height": 0.24,
+   "segments": 12,
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceColumn1",
+   "center": [
+    7.05,
+    1.65,
+    -22.45
+   ],
+   "radius": 0.26,
+   "height": 3.3,
+   "segments": 12,
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceColumnBase1",
+   "center": [
+    7.05,
+    0.14,
+    -22.45
+   ],
+   "radius": 0.38,
+   "height": 0.28,
+   "segments": 12,
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceColumnCap1",
+   "center": [
+    7.05,
+    3.18,
+    -22.45
+   ],
+   "radius": 0.36,
+   "height": 0.24,
+   "segments": 12,
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceDrum",
+   "center": [
+    5.7,
+    6.06,
+    -24.5
+   ],
+   "radius": 3.05,
+   "height": 0.48,
+   "segments": 18,
+   "material": "MP_MenuDiorama_special",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceDrumBand",
+   "center": [
+    5.7,
+    6.29,
+    -24.5
+   ],
+   "radius": 3.18,
+   "height": 0.14,
+   "segments": 18,
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceDome",
+   "center": [
+    5.7,
+    6.71,
+    -24.5
+   ],
+   "radius": 2.72,
+   "height": 0.78,
+   "segments": 18,
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceDomeFinial",
+   "center": [
+    5.7,
+    7.33,
+    -24.5
+   ],
+   "radius": 0.11,
+   "height": 0.5,
+   "segments": 8,
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "PalaceTowerDome0",
+   "center": [
+    -1.0,
+    7.14,
+    -24.2
+   ],
+   "radius": 0.98,
+   "height": 0.52,
+   "segments": 14,
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceTowerTip0",
+   "center": [
+    -1.0,
+    7.55,
+    -24.2
+   ],
+   "radius": 0.07,
+   "height": 0.34,
+   "segments": 6,
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "PalaceTowerDome1",
+   "center": [
+    12.4,
+    7.14,
+    -24.2
+   ],
+   "radius": 0.98,
+   "height": 0.52,
+   "segments": 14,
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PalaceTowerTip1",
+   "center": [
+    12.4,
+    7.55,
+    -24.2
+   ],
+   "radius": 0.07,
+   "height": 0.34,
+   "segments": 6,
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "RightBldgDome",
+   "center": [
+    7.3,
+    6.02,
+    -9.6
+   ],
+   "radius": 1.2,
+   "height": 0.52,
+   "segments": 14,
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "StallLeft_JarA",
+   "center": [
+    -2.95,
+    1.26,
+    -9.5
+   ],
+   "radius": 0.17,
+   "height": 0.36,
+   "segments": 10,
+   "material": "MP_MenuDiorama_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "StallLeft_JarB",
+   "center": [
+    -2.5,
+    1.23,
+    -9.22
+   ],
+   "radius": 0.15,
+   "height": 0.3,
+   "segments": 10,
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "StallLeft_JarC",
+   "center": [
+    -1.98,
+    1.28,
+    -9.45
+   ],
+   "radius": 0.18,
+   "height": 0.4,
+   "segments": 10,
+   "material": "MP_MenuDiorama_roof",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "StallBarrelA",
+   "center": [
+    -1.1,
+    0.5,
+    -10.9
+   ],
+   "radius": 0.4,
+   "height": 1.0,
+   "segments": 12,
+   "material": "MP_MenuDiorama_barrel",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "StallBarrelA_Band0",
+   "center": [
+    -1.1,
+    0.19,
+    -10.9
+   ],
+   "radius": 0.44,
+   "height": 0.1,
+   "segments": 12,
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "StallBarrelA_Band1",
+   "center": [
+    -1.1,
+    0.79,
+    -10.9
+   ],
+   "radius": 0.44,
+   "height": 0.1,
+   "segments": 12,
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "GateBarrelR",
+   "center": [
+    4.62,
+    0.525,
+    -12.95
+   ],
+   "radius": 0.42,
+   "height": 1.05,
+   "segments": 12,
+   "material": "MP_MenuDiorama_barrel",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "GateBarrelR_Band0",
+   "center": [
+    4.62,
+    0.197,
+    -12.95
+   ],
+   "radius": 0.46,
+   "height": 0.1,
+   "segments": 12,
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "GateBarrelR_Band1",
+   "center": [
+    4.62,
+    0.827,
+    -12.95
+   ],
+   "radius": 0.46,
+   "height": 0.1,
+   "segments": 12,
+   "material": "MP_MenuDiorama_metal",
+   "collider": false,
+   "surface": "Metal"
+  },
+  {
+   "name": "GateJarR",
+   "center": [
+    6.95,
+    0.4,
+    -13.05
+   ],
+   "radius": 0.34,
+   "height": 0.8,
+   "segments": 12,
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "GateJarRCap",
+   "center": [
+    6.95,
+    0.85,
+    -13.05
+   ],
+   "radius": 0.22,
+   "height": 0.1,
+   "segments": 10,
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "PotPalmA_Pot",
+   "center": [
+    -2.0,
+    0.425,
+    -5.1
+   ],
+   "radius": 0.62,
+   "height": 0.85,
+   "segments": 12,
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PotPalmA_PotRim",
+   "center": [
+    -2.0,
+    0.87,
+    -5.1
+   ],
+   "radius": 0.7,
+   "height": 0.14,
+   "segments": 12,
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PotPalmA_Trunk",
+   "center": [
+    -2.0,
+    1.575,
+    -5.1
+   ],
+   "radius": 0.088,
+   "height": 1.55,
+   "segments": 8,
+   "material": "MP_MenuDiorama_roof",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PotPalmA_Crown",
+   "center": [
+    -2.0,
+    2.2248,
+    -5.1
+   ],
+   "radius": 0.726,
+   "height": 0.1496,
+   "segments": 10,
+   "material": "MP_MenuDiorama_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "PotPalmA_Crown2",
+   "center": [
+    -2.0,
+    2.5136,
+    -5.1
+   ],
+   "radius": 0.506,
+   "height": 0.1672,
+   "segments": 10,
+   "material": "MP_MenuDiorama_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "PotPalmA_Tip",
+   "center": [
+    -2.0,
+    2.816,
+    -5.1
+   ],
+   "radius": 0.198,
+   "height": 0.132,
+   "segments": 8,
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "PotPalmB_Pot",
+   "center": [
+    4.65,
+    0.425,
+    -8.3
+   ],
+   "radius": 0.62,
+   "height": 0.85,
+   "segments": 12,
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PotPalmB_PotRim",
+   "center": [
+    4.65,
+    0.87,
+    -8.3
+   ],
+   "radius": 0.7,
+   "height": 0.14,
+   "segments": 12,
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PotPalmB_Trunk",
+   "center": [
+    4.65,
+    1.525,
+    -8.3
+   ],
+   "radius": 0.084,
+   "height": 1.45,
+   "segments": 8,
+   "material": "MP_MenuDiorama_roof",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PotPalmB_Crown",
+   "center": [
+    4.65,
+    2.1214,
+    -8.3
+   ],
+   "radius": 0.693,
+   "height": 0.1428,
+   "segments": 10,
+   "material": "MP_MenuDiorama_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "PotPalmB_Crown2",
+   "center": [
+    4.65,
+    2.4098,
+    -8.3
+   ],
+   "radius": 0.483,
+   "height": 0.1596,
+   "segments": 10,
+   "material": "MP_MenuDiorama_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "PotPalmB_Tip",
+   "center": [
+    4.65,
+    2.713,
+    -8.3
+   ],
+   "radius": 0.189,
+   "height": 0.126,
+   "segments": 8,
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "PotPalmC_Pot",
+   "center": [
+    -4.55,
+    0.425,
+    -1.0
+   ],
+   "radius": 0.62,
+   "height": 0.85,
+   "segments": 12,
+   "material": "MP_MenuDiorama_special_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PotPalmC_PotRim",
+   "center": [
+    -4.55,
+    0.87,
+    -1.0
+   ],
+   "radius": 0.7,
+   "height": 0.14,
+   "segments": 12,
+   "material": "MP_MenuDiorama_trim",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PotPalmC_Trunk",
+   "center": [
+    -4.55,
+    1.45,
+    -1.0
+   ],
+   "radius": 0.076,
+   "height": 1.3,
+   "segments": 8,
+   "material": "MP_MenuDiorama_roof",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PotPalmC_Crown",
+   "center": [
+    -4.55,
+    1.9646,
+    -1.0
+   ],
+   "radius": 0.627,
+   "height": 0.1292,
+   "segments": 10,
+   "material": "MP_MenuDiorama_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "PotPalmC_Crown2",
+   "center": [
+    -4.55,
+    2.2522,
+    -1.0
+   ],
+   "radius": 0.437,
+   "height": 0.1444,
+   "segments": 10,
+   "material": "MP_MenuDiorama_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "PotPalmC_Tip",
+   "center": [
+    -4.55,
+    2.557,
+    -1.0
+   ],
+   "radius": 0.171,
+   "height": 0.114,
+   "segments": 8,
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "PlazaPalmA_Trunk",
+   "center": [
+    0.85,
+    1.775,
+    -12.15
+   ],
+   "radius": 0.172,
+   "height": 3.55,
+   "segments": 8,
+   "material": "MP_MenuDiorama_roof",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PlazaPalmA_Crown",
+   "center": [
+    0.85,
+    3.4962,
+    -12.15
+   ],
+   "radius": 1.419,
+   "height": 0.2924,
+   "segments": 10,
+   "material": "MP_MenuDiorama_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "PlazaPalmA_Crown2",
+   "center": [
+    0.85,
+    3.7934,
+    -12.15
+   ],
+   "radius": 0.989,
+   "height": 0.3268,
+   "segments": 10,
+   "material": "MP_MenuDiorama_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "PlazaPalmA_Tip",
+   "center": [
+    0.85,
+    4.079,
+    -12.15
+   ],
+   "radius": 0.387,
+   "height": 0.258,
+   "segments": 8,
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  },
+  {
+   "name": "PlazaPalmB_Trunk",
+   "center": [
+    -3.6,
+    1.65,
+    -13.0
+   ],
+   "radius": 0.16,
+   "height": 3.3,
+   "segments": 8,
+   "material": "MP_MenuDiorama_roof",
+   "collider": false,
+   "surface": "Concrete"
+  },
+  {
+   "name": "PlazaPalmB_Crown",
+   "center": [
+    -3.6,
+    3.236,
+    -13.0
+   ],
+   "radius": 1.32,
+   "height": 0.272,
+   "segments": 10,
+   "material": "MP_MenuDiorama_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "PlazaPalmB_Crown2",
+   "center": [
+    -3.6,
+    3.532,
+    -13.0
+   ],
+   "radius": 0.92,
+   "height": 0.304,
+   "segments": 10,
+   "material": "MP_MenuDiorama_special_top",
+   "collider": false,
+   "surface": "Wood"
+  },
+  {
+   "name": "PlazaPalmB_Tip",
+   "center": [
+    -3.6,
+    3.82,
+    -13.0
+   ],
+   "radius": 0.36,
+   "height": 0.24,
+   "segments": 8,
+   "material": "MP_MenuDiorama_accent",
+   "collider": false,
+   "surface": "Sand"
+  }
+ ],
+ "spawns": [],
+ "sites": [],
+ "lights": [
+  {
+   "name": "PlazaLampL",
+   "pos": [
+    -2.2,
+    2.5,
+    -4.5
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.5
+   ],
+   "range": 7.5,
+   "intensity": 1.2
+  },
+  {
+   "name": "PlazaLampR",
+   "pos": [
+    2.2,
+    2.5,
+    -4.5
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.5
+   ],
+   "range": 7.5,
+   "intensity": 1.2
+  },
+  {
+   "name": "WireLampB",
+   "pos": [
+    0.9,
+    2.9,
+    -9.0
+   ],
+   "color": [
+    1.0,
+    0.82,
+    0.55
+   ],
+   "range": 8.5,
+   "intensity": 1.25
+  },
+  {
+   "name": "StallLamp",
+   "pos": [
+    -2.4,
+    2.0,
+    -9.5
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.5
+   ],
+   "range": 7.0,
+   "intensity": 1.1
+  },
+  {
+   "name": "GateLampL",
+   "pos": [
+    0.4,
+    3.0,
+    -13.1
+   ],
+   "color": [
+    1.0,
+    0.82,
+    0.55
+   ],
+   "range": 8.5,
+   "intensity": 1.2
+  },
+  {
+   "name": "GateLampR",
+   "pos": [
+    6.4,
+    3.0,
+    -13.1
+   ],
+   "color": [
+    1.0,
+    0.82,
+    0.55
+   ],
+   "range": 8.5,
+   "intensity": 1.2
+  },
+  {
+   "name": "CourtLamp",
+   "pos": [
+    4.2,
+    3.4,
+    -18.4
+   ],
+   "color": [
+    1.0,
+    0.82,
+    0.55
+   ],
+   "range": 11.0,
+   "intensity": 1.3
+  },
+  {
+   "name": "PalaceLampL",
+   "pos": [
+    2.0,
+    2.8,
+    -22.2
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.5
+   ],
+   "range": 9.0,
+   "intensity": 1.05
+  },
+  {
+   "name": "PalaceLampR",
+   "pos": [
+    9.4,
+    2.8,
+    -22.2
+   ],
+   "color": [
+    1.0,
+    0.78,
+    0.5
+   ],
+   "range": 9.0,
+   "intensity": 1.05
+  }
+ ],
+ "boundsMin": [
+  -30.0,
+  -0.5,
+  -27.632
+ ],
+ "boundsMax": [
+  30.0,
+  8.4,
+  26.0
+ ],
+ "stats": {
+  "boxes": 378,
+  "cylinders": 87,
+  "lights": 9,
+  "vertices": 13054,
+  "triangles": 8332,
+  "colliders": 0,
+  "spawnsCT": 0,
+  "spawnsT": 0,
+  "spawnsFFA": 0
+ }
+}

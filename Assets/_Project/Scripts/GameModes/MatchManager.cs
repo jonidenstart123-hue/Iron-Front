@@ -36,11 +36,11 @@ namespace IronFront.GameModes
         public string mapIdOverride = "";
 
         private IronFront.Audio.AudioService _audio;
+        private HealthComponent _playerHealth;
 
         private void Awake()
         {
             Instance = this;
-            GameEvents.ClearAll();
         }
 
         private void Start()
@@ -52,8 +52,30 @@ namespace IronFront.GameModes
             }
             SetupMode();
             SpawnPlayer();
+            HookPlayerDeath();
             SetState(MatchState.Live);
             PlayMatchAudio();
+        }
+
+        private void HookPlayerDeath()
+        {
+            if (player == null) return;
+            if (_playerHealth == null) _playerHealth = player.GetComponent<HealthComponent>();
+            if (_playerHealth == null) return;
+            _playerHealth.Died -= HandlePlayerDied;
+            _playerHealth.Died += HandlePlayerDied;
+        }
+
+        private void OnDestroy()
+        {
+            if (_playerHealth != null) _playerHealth.Died -= HandlePlayerDied;
+            if (Instance == this) Instance = null;
+        }
+
+        private void HandlePlayerDied()
+        {
+            if (state != MatchState.Live) return;
+            OnPlayerKilled();
         }
 
         /// <summary>Starts match music and the ambience loop for the active Match_&lt;MapId&gt; scene.</summary>
@@ -118,6 +140,7 @@ namespace IronFront.GameModes
             }
             var hp = player.GetComponent<HealthComponent>();
             if (hp != null) hp.ResetState();
+            HookPlayerDeath();
             GameEvents.RaisePlayerSpawned();
         }
 
@@ -147,7 +170,10 @@ namespace IronFront.GameModes
             GameEvents.RaiseScoreChanged(TeamId.T, tScore);
             if (modeData != null && modeData.respawnEnabled)
             {
-                Invoke(nameof(SpawnPlayer), modeData.respawnDelay);
+                float delay = Mathf.Max(0.5f, modeData.respawnDelay);
+                GameEvents.RaiseMatchMessage("Eliminated - respawning...");
+                CancelInvoke(nameof(SpawnPlayer));
+                Invoke(nameof(SpawnPlayer), delay);
             }
             else
             {
@@ -174,6 +200,7 @@ namespace IronFront.GameModes
 
         public void EndMatch()
         {
+            CancelInvoke(nameof(SpawnPlayer));
             SetState(MatchState.MatchEnd);
             bool win = ctScore >= tScore;
             if (_audio == null) ServiceLocator.TryGet<IronFront.Audio.AudioService>(out _audio);

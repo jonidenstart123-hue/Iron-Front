@@ -31,8 +31,8 @@ namespace IronFront.Weapons
         private void Update()
         {
             _input = PlayerInputMobile.Instance;
-            if (_input == null || _health == null || _health.IsDead) return;
-            if (_input.grenadePressed) ThrowSelected();
+            if (_input == null || _health == null || _health.IsDead || _input.blocked) return;
+            if (_input.ConsumeGrenade()) ThrowSelected();
         }
 
         public void SelectFrag() => selected = GrenadeType.Frag;

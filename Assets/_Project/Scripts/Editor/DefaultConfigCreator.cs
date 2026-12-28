@@ -101,6 +101,8 @@ namespace IronFront.Editor
         {
             // Playable footprint comes from Resources/Maps/<Id>.json (15 x 13 tiles, 4 m per tile = 60 x 52 m).
             var size = new Vector2(60, 52);
+            MakeMap(GameIds.Maps.Sandstone, "Sandstone", "Sun-baked sandstone town: twin attack lanes around a market courtyard, arched adobe passages, balcony sightlines and two walled bomb sites.", size);
+            MakeMap(GameIds.Maps.Mirage, "Mirage", "Dense Middle-Eastern city blocks around a central fountain plaza: arched alleys, courtyard bomb sites, stacked balconies and flanking lanes on multiple levels.", size);
             MakeMap(GameIds.Maps.DustTown, "Dust Town", "Sun-baked desert town: narrow adobe lanes, a central market well and two walled bomb courtyards.", size);
             MakeMap(GameIds.Maps.Terminal, "Terminal", "Airport cargo terminal: check-in concourse, glass service corridors, luggage crates and a control tower.", size);
             MakeMap(GameIds.Maps.Factory, "Factory", "Industrial plant: boiler rooms, machine halls, pipes and a central loading bay between twin smokestacks.", size);

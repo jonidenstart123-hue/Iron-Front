@@ -39,6 +39,13 @@ namespace IronFront.Health
         public event Action BandageCancelled;
 
         private float _lastDamageTime;
+        [NonSerialized] public bool isPlayer;
+
+        private void Awake()
+        {
+            // Global HUD/vitals events are only meaningful for the local player; bots use their own HealthComponent silently.
+            if (!isPlayer) isPlayer = GetComponent<Player.PlayerController>() != null;
+        }
 
         public void ResetState()
         {
@@ -48,9 +55,12 @@ namespace IronFront.Health
             leftArm = rightArm = leftLeg = rightLeg = LimbState.Healthy;
             isBandaging = false;
             bandageProgress = 0f;
-            GameEvents.RaiseHealthChanged(currentHealth, maxHealth);
-            GameEvents.RaiseArmorChanged(currentArmor, maxArmor);
-            GameEvents.RaiseBleedingChanged(false);
+            if (isPlayer)
+            {
+                GameEvents.RaiseHealthChanged(currentHealth, maxHealth);
+                GameEvents.RaiseArmorChanged(currentArmor, maxArmor);
+                GameEvents.RaiseBleedingChanged(false);
+            }
         }
 
         private void Update()
@@ -74,9 +84,12 @@ namespace IronFront.Health
             MaybeStartBleed(info.zone, damage);
 
             Damaged?.Invoke(info, damage);
-            GameEvents.RaiseDamageTaken(damage);
-            GameEvents.RaiseHealthChanged(currentHealth, maxHealth);
-            GameEvents.RaiseArmorChanged(currentArmor, maxArmor);
+            if (isPlayer)
+            {
+                GameEvents.RaiseDamageTaken(damage);
+                GameEvents.RaiseHealthChanged(currentHealth, maxHealth);
+                GameEvents.RaiseArmorChanged(currentArmor, maxArmor);
+            }
 
             if (currentHealth <= 0f) Die();
         }
@@ -118,7 +131,7 @@ namespace IronFront.Health
             if ((noArmorProtection && heavyHit) || (limbHit && heavyHit))
             {
                 isBleeding = true;
-                GameEvents.RaiseBleedingChanged(true);
+                if (isPlayer) GameEvents.RaiseBleedingChanged(true);
             }
         }
 
@@ -126,7 +139,7 @@ namespace IronFront.Health
         {
             if (!isBleeding || IsDead) return;
             currentHealth = Mathf.Max(0f, currentHealth - bleedDamagePerSecond * Time.deltaTime);
-            GameEvents.RaiseHealthChanged(currentHealth, maxHealth);
+            if (isPlayer) GameEvents.RaiseHealthChanged(currentHealth, maxHealth);
             if (currentHealth <= 0f) Die();
         }
 
@@ -233,7 +246,7 @@ namespace IronFront.Health
             isBandaging = false;
             isBleeding = false;
             Died?.Invoke();
-            GameEvents.RaisePlayerDied();
+            if (isPlayer) GameEvents.RaisePlayerDied();
         }
     }
 }

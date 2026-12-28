@@ -86,7 +86,7 @@ namespace IronFront.Player
         {
             if (health != null && health.IsDead) return;
             _input = PlayerInputMobile.Instance ?? _input;
-            if (_input == null) return;
+            if (_input == null || _input.blocked) return;
 
             isGrounded = _cc.isGrounded;
             if (isGrounded && velocity.y < 0) velocity.y = -2f;
@@ -103,7 +103,7 @@ namespace IronFront.Player
         {
             float sens = lookSensitivity;
             // ADS sensitivity handled by weapon controller; base here.
-            Vector2 look = _input.look;
+            Vector2 look = _input.ConsumeLook();
             if (_input.invertY) look.y = -look.y;
             float yaw = look.x * sens;
             pitch -= look.y * sens;
@@ -134,7 +134,7 @@ namespace IronFront.Player
 
         private void HandleJump()
         {
-            if (!_input.jumpPressed) return;
+            if (!_input.ConsumeJump()) return;
             if (!isGrounded) return;
             if (health != null && (!health.CanJump() || health.isBandaging)) return;
             if (isCrouching) { isCrouching = false; SetCrouch(false); }
@@ -149,7 +149,7 @@ namespace IronFront.Player
 
         private void HandleCrouch()
         {
-            if (_input.crouchPressed)
+            if (_input.ConsumeCrouch())
             {
                 isCrouching = !isCrouching;
                 SetCrouch(isCrouching);

@@ -115,7 +115,8 @@ namespace IronFront.Weapons
         private void Update()
         {
             _input = PlayerInputMobile.Instance;
-            if (_input == null || health == null || health.IsDead) return;
+            if (_input == null || health == null || health.IsDead || _input.blocked) return;
+            if (GameModes.MatchManager.Instance != null && GameModes.MatchManager.Instance.state != MatchState.Live) return;
 
             if (switchCooldown > 0f) switchCooldown -= Time.deltaTime;
             HandleWeaponSwitch();
@@ -130,9 +131,12 @@ namespace IronFront.Weapons
         private void HandleWeaponSwitch()
         {
             if (health.isBandaging) return;
-            if (_input.weapon1Pressed) EquipSlot(0);
-            if (_input.weapon2Pressed) EquipSlot(1);
-            if (_input.weapon3Pressed) EquipSlot(2);
+            bool w1 = _input.ConsumeWeapon1();
+            bool w2 = _input.ConsumeWeapon2();
+            bool w3 = _input.ConsumeWeapon3();
+            if (w1) EquipSlot(0);
+            if (w2) EquipSlot(1);
+            if (w3) EquipSlot(2);
         }
 
         public void EquipSlot(int index)
@@ -217,7 +221,8 @@ namespace IronFront.Weapons
             var active = Active;
             if (active == null || active.Data == null) return;
             if (active.Data.weaponClass == WeaponClass.Knife) return;
-            if (!_input.reloadPressed && !active.NeedsReload) return;
+            bool reloadPressed = _input.ConsumeReload();
+            if (!reloadPressed && !active.NeedsReload) return;
             if (active.IsReloading) return;
             if (active.AmmoInMag >= active.Data.magazineSize) return;
             if (active.ReserveAmmo <= 0) return;
@@ -253,7 +258,8 @@ namespace IronFront.Weapons
             if (health.isBandaging) return;
             if (switchCooldown > 0f) return;
 
-            bool wantsFire = active.Data.fireMode == FireMode.Auto ? _input.fireHeld : _input.firePressed;
+            bool singlePress = _input.ConsumeFirePressed();
+            bool wantsFire = active.Data.fireMode == FireMode.Auto ? _input.fireHeld : singlePress;
             if (!wantsFire) return;
 
             if (active.Data.weaponClass == WeaponClass.Knife)

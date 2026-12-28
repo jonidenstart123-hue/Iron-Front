@@ -64,6 +64,8 @@ namespace IronFront.Core
 
         public static class Maps
         {
+            public const string Sandstone = "Sandstone";
+            public const string Mirage = "Mirage";
             public const string DustTown = "DustTown";
             public const string Terminal = "Terminal";
             public const string Factory = "Factory";
@@ -73,7 +75,7 @@ namespace IronFront.Core
             public const string Mansion = "Mansion";
             public const string Metro = "Metro";
 
-            public static readonly string[] All = { DustTown, Terminal, Factory, Downtown, Snowbase, Port, Mansion, Metro };
+            public static readonly string[] All = { Sandstone, Mirage, DustTown, Terminal, Factory, Downtown, Snowbase, Port, Mansion, Metro };
         }
 
         public static class Modes

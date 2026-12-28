@@ -192,6 +192,7 @@ namespace IronFront.Editor
             if (config != null)
             {
                 config.characterPrefab = AssetDatabase.LoadAssetAtPath<GameObject>(prefabPath);
+                config.menuPreviewPrefab = config.characterPrefab;
                 EditorUtility.SetDirty(config);
             }
             Debug.Log($"[IronFront] {id}: prefab '{prefabPath}' created with {clips.Count} imported clips -> {ClipOrder.Length - missingStates.Count} states.");

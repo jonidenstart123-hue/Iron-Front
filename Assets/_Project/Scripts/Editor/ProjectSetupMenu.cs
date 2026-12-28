@@ -62,19 +62,48 @@ namespace IronFront.Editor
 
         private static void CreateMainMenuScene()
         {
-            var scene = EditorSceneManager.NewScene(NewSceneSetup.DefaultGameObjects, NewSceneMode.Single);
-            var canvasGo = new GameObject("Canvas", typeof(Canvas), typeof(UnityEngine.UI.CanvasScaler), typeof(UnityEngine.UI.GraphicRaycaster));
+            var scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
+
+            // 3D sandstone diorama stage behind the UI (Resources/Maps/MenuDiorama.json).
+            var dioramaGo = new GameObject("MenuDiorama");
+            var diorama = dioramaGo.AddComponent<IronFront.Maps.MapRuntimeBuilder>();
+            diorama.mapId = "MenuDiorama";
+            diorama.autoBuildOnAwake = true;
+            diorama.bakeNavMesh = false;
+
+            var camGo = new GameObject("MainCamera");
+            camGo.tag = "MainCamera";
+            var cam = camGo.AddComponent<Camera>();
+            cam.fieldOfView = 31f;
+            cam.nearClipPlane = 0.08f;
+            cam.farClipPlane = 90f;
+            cam.clearFlags = CameraClearFlags.SolidColor;
+            cam.backgroundColor = new Color(0.80f, 0.65f, 0.46f, 1f);
+            camGo.transform.position = new Vector3(-1.38f, 1.52f, 5.15f);
+            camGo.transform.rotation = Quaternion.LookRotation(new Vector3(-0.16f, 1.07f, 0f) - camGo.transform.position, Vector3.up);
+            camGo.AddComponent<AudioListener>();
+
+            var previewSpawn = new GameObject("AgentPreviewSpawn").transform;
+            previewSpawn.position = new Vector3(0f, 0.03f, 0f);
+
+            var canvasGo = new GameObject("MenuCanvas", typeof(Canvas), typeof(UnityEngine.UI.CanvasScaler), typeof(UnityEngine.UI.GraphicRaycaster));
             var canvas = canvasGo.GetComponent<Canvas>();
             canvas.renderMode = RenderMode.ScreenSpaceOverlay;
             var scaler = canvasGo.GetComponent<UnityEngine.UI.CanvasScaler>();
             scaler.uiScaleMode = UnityEngine.UI.CanvasScaler.ScaleMode.ScaleWithScreenSize;
             scaler.referenceResolution = new Vector2(1920, 1080);
+            scaler.matchWidthOrHeight = 1f;
 
-            var controller = new GameObject("MainMenuController");
-            controller.AddComponent<IronFront.UI.MainMenuController>();
+            // MainMenuController builds the whole UI at runtime (UiKit / MainMenuPanels).
+            var controllerGo = new GameObject("MainMenuController");
+            var menu = controllerGo.AddComponent<IronFront.UI.MainMenuController>();
+            menu.previewCamera = cam;
+            menu.agentPreviewSpawn = previewSpawn;
 
-            var previewSpawn = new GameObject("AgentPreviewSpawn").transform;
-            previewSpawn.position = new Vector3(0, 0, 0);
+            if (UnityEngine.Object.FindObjectOfType<UnityEngine.EventSystems.EventSystem>() == null)
+            {
+                new GameObject("EventSystem", typeof(UnityEngine.EventSystems.EventSystem), typeof(UnityEngine.EventSystems.StandaloneInputModule));
+            }
 
             EnsureFolder("Assets/_Project/Scenes/MainMenu");
             EditorSceneManager.SaveScene(scene, "Assets/_Project/Scenes/MainMenu/MainMenu.unity");
@@ -92,6 +121,18 @@ namespace IronFront.Editor
             cc.height = 1.8f;
             cc.center = new Vector3(0, 0.9f, 0);
             var health = player.AddComponent<IronFront.Health.HealthComponent>();
+            // Body hitbox on the root CharacterController + optional head sphere for headshot/bot aim.
+            var bodyHitbox = player.AddComponent<IronFront.Health.Hitbox>();
+            bodyHitbox.zone = HitZone.Torso;
+            bodyHitbox.owner = health;
+            var headHitbox = new GameObject("HeadHitbox");
+            headHitbox.transform.SetParent(player.transform, false);
+            headHitbox.transform.localPosition = new Vector3(0f, 1.64f, 0f);
+            var headCol = headHitbox.AddComponent<SphereCollider>();
+            headCol.radius = 0.17f;
+            var headHb = headHitbox.AddComponent<IronFront.Health.Hitbox>();
+            headHb.zone = HitZone.Head;
+            headHb.owner = health;
             var pc = player.AddComponent<IronFront.Player.PlayerController>();
             pc.health = health;
             var interact = player.AddComponent<IronFront.Player.PlayerInteraction>();
@@ -143,6 +184,10 @@ namespace IronFront.Editor
             var mm = mmGo.AddComponent<IronFront.GameModes.MatchManager>();
             mm.player = player.transform;
             mm.mapIdOverride = mapId;
+
+            // Local bot squad spawner (uses the runtime NavMesh + agent prefabs built by AgentRigSetup).
+            var botSpawnerGo = new GameObject("BotSpawner");
+            botSpawnerGo.AddComponent<IronFront.AI.BotSpawner>();
 
             // HUD canvas (basic) + EventSystem so UI buttons/joysticks can receive touches.
             var hud = CreateBasicHud();

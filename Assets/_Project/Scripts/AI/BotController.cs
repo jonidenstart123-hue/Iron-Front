@@ -21,13 +21,19 @@ namespace IronFront.AI
         public AgentAnimationDriver animationDriver;
 
         [Header("Combat")]
-        public float viewDistance = 35f;
-        public float viewAngle = 90f;
-        public float attackRange = 20f;
-        public float fireInterval = 0.35f;
-        public float damage = 12f;
+        public float viewDistance = 32f;
+        public float viewAngle = 110f;
+        public float attackRange = 18f;
+        public float fireInterval = 0.55f;
+        public float damage = 7f;
         public float turnSpeed = 8f;
         public LayerMask sightMask = ~0;
+        [Tooltip("Random cone (degrees) applied to each bot shot so fights are survivable on touch controls.")]
+        public float aimSpreadDegrees = 2.8f;
+        [Tooltip("Height above the target root the bot aims at (chest level).")]
+        public float aimHeightOffset = 1.15f;
+        public float reactionDelay = 0.45f;
+        public float reloadTime = 1.8f;
 
         [Header("Patrol")]
         public Transform[] patrolPoints;
@@ -47,8 +53,15 @@ namespace IronFront.AI
         {
             if (agent == null) agent = GetComponent<NavMeshAgent>();
             if (health == null) health = GetComponent<HealthComponent>();
-            if (eyes == null) eyes = transform;
-            health.Died += OnDied;
+            if (eyes == null)
+            {
+                var e = new GameObject("Eyes").transform;
+                e.SetParent(transform, false);
+                e.localPosition = new Vector3(0f, 1.62f, 0.28f);
+                eyes = e;
+            }
+            if (health == null) health = GetComponent<HealthComponent>();
+            if (health != null) health.Died += OnDied;
         }
 
         private void Start()
@@ -82,11 +95,15 @@ namespace IronFront.AI
             if (CanSeeTarget())
             {
                 float dist = Vector3.Distance(transform.position, target.position);
-                state = dist <= attackRange ? BotState.Attack : BotState.Chase;
+                BotState next = dist <= attackRange ? BotState.Attack : BotState.Chase;
+                if (next == BotState.Attack && state != BotState.Attack)
+                    _nextFire = Time.time + Random.Range(reactionDelay * 0.7f, reactionDelay * 1.35f);
+                state = next;
             }
             else if (state == BotState.Attack || state == BotState.Chase)
             {
                 state = BotState.Patrol;
+                _waitTimer = 0f;
                 GoToNextPatrol();
             }
             UpdateAnimation();
@@ -109,9 +126,9 @@ namespace IronFront.AI
                 return;
             }
             float speed = (agent != null && agent.enabled) ? agent.velocity.magnitude : 0f;
-            bool attacking = state == BotState.Attack;
-            float shownSpeed = attacking ? 0f : (speed > 0.15f ? Mathf.Max(speed, 0.8f) : 0f);
-            animationDriver.SetLocomotion(shownSpeed, false, false, attacking);
+            // Bots keep the shouldered aim stance so the rifle stays aligned with the hands while patrolling;
+            // the one-shot states above cover fire/reload/death.
+            animationDriver.SetLocomotion(speed, false, false, true);
             _lastAnimState = state;
         }
 
@@ -147,18 +164,30 @@ namespace IronFront.AI
 
         private void TickReload()
         {
+            if (agent != null) agent.isStopped = true;
             _waitTimer += Time.deltaTime;
-            if (_waitTimer >= 1.8f)
+            if (_waitTimer >= reloadTime)
             {
                 magazine = magSize;
-                state = BotState.Patrol;
+                _waitTimer = 0f;
+                state = CanSeeTarget() ? BotState.Attack : BotState.Patrol;
+                if (state == BotState.Patrol) GoToNextPatrol();
             }
         }
 
         private void FireAtTarget()
         {
             Vector3 origin = eyes.position;
-            Vector3 dir = (target.position + Vector3.up * 1.4f - origin).normalized;
+            Vector3 aimPoint = target.position + Vector3.up * aimHeightOffset;
+            Vector3 dir = (aimPoint - origin).normalized;
+            if (aimSpreadDegrees > 0.01f)
+            {
+                float radius = Mathf.Tan(aimSpreadDegrees * Mathf.Deg2Rad);
+                Vector2 r = Random.insideUnitCircle * radius;
+                Vector3 right = Vector3.Cross(Vector3.up, dir).normalized;
+                Vector3 up = Vector3.Cross(dir, right).normalized;
+                dir = (dir + right * r.x + up * r.y).normalized;
+            }
             if (Physics.Raycast(origin, dir, out var hit, viewDistance, sightMask, QueryTriggerInteraction.Ignore))
             {
                 var hb = hit.collider.GetComponentInParent<Hitbox>();
@@ -180,13 +209,15 @@ namespace IronFront.AI
 
         private bool CanSeeTarget()
         {
-            if (target == null) return false;
-            Vector3 toTarget = target.position - eyes.position;
+            if (target == null || eyes == null) return false;
+            Vector3 aim = target.position + Vector3.up * aimHeightOffset;
+            Vector3 toTarget = aim - eyes.position;
             float dist = toTarget.magnitude;
-            if (dist > viewDistance) return false;
-            float angle = Vector3.Angle(eyes.forward, toTarget.normalized);
+            if (dist > viewDistance || dist < 0.05f) return false;
+            Vector3 dir = toTarget / dist;
+            float angle = Vector3.Angle(eyes.forward, dir);
             if (angle > viewAngle * 0.5f) return false;
-            if (Physics.Raycast(eyes.position, toTarget.normalized, out var hit, dist, sightMask, QueryTriggerInteraction.Ignore))
+            if (Physics.Raycast(eyes.position, dir, out var hit, dist + 0.15f, sightMask, QueryTriggerInteraction.Ignore))
             {
                 return hit.transform == target || hit.transform.IsChildOf(target);
             }
@@ -195,6 +226,7 @@ namespace IronFront.AI
 
         private void FaceTarget()
         {
+            if (target == null) return;
             Vector3 dir = target.position - transform.position;
             dir.y = 0f;
             if (dir.sqrMagnitude < 0.001f) return;

@@ -5,7 +5,7 @@ namespace IronFront.Core
 {
     public class SceneFlowService
     {
-        public string PendingMapId { get; set; } = GameIds.Maps.DustTown;
+        public string PendingMapId { get; set; } = GameIds.Maps.Sandstone;
         public string PendingModeId { get; set; } = GameIds.Modes.TrainingBots;
         public string PendingAgentId { get; set; } = GameIds.Agents.Viper;
 

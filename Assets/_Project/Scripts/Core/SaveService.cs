@@ -22,7 +22,7 @@ namespace IronFront.Core
         public float voiceVolume = 1f;
         public string selectedAgent = GameIds.Agents.Viper;
         public string selectedMode = GameIds.Modes.TrainingBots;
-        public string selectedMap = GameIds.Maps.DustTown;
+        public string selectedMap = GameIds.Maps.Sandstone;
         public string primaryWeapon = GameIds.Weapons.AKR;
         public string secondaryWeapon = GameIds.Weapons.USP;
         public string meleeWeapon = GameIds.Weapons.Karambit;

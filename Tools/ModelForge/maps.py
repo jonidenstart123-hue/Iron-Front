@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-IronFront ModelForge - 8 original arena maps (pure Python, stdlib only).
+IronFront ModelForge - 10 original arena maps + main-menu diorama stage (pure Python, stdlib only).
 
 Each map is authored as a 15x13 tile layout (4 m tiles -> 60 x 52 m playable
 footprint plus boundary walls).  Tile symbols:
@@ -10,9 +10,10 @@ footprint plus boundary walls).  Tile symbols:
 
 The generator builds one preview mesh (OBJ/MTL) and one runtime JSON per map:
   Assets/_Project/Resources/Maps/<Id>.json       (loaded by MapRuntimeBuilder.cs)
+  Assets/_Project/Resources/Maps/MenuDiorama.json (main-menu 3D stage backdrop, not in manifest)
   Assets/_Project/Models/Generated/Maps/<Id>/<Id>.obj|.mtl
   Assets/_Project/Models/Generated/Maps/maps_manifest.json
-  Docs/Previews/Maps/<Id>.png, contact_maps.png and map_plans_topdown.png (2x4 top-down QA plan sheet)
+  Docs/Previews/Maps/<Id>.png, contact_maps.png and map_plans_topdown.png (top-down QA plan sheet)
 
 Run:  python3 Tools/ModelForge/maps.py [--no-previews]
       python3 Tools/ModelForge/maps.py --check     (validate existing maps only)
@@ -30,6 +31,7 @@ if HERE not in sys.path:
 ROOT = os.path.dirname(os.path.dirname(HERE))
 
 import mesh
+import menu_diorama
 
 TILE = 4.0
 COLS = 15
@@ -45,6 +47,32 @@ SOLID = set("#=")
 # Layouts (top row = CT side / north / +Z, bottom row = T side / south / -Z)
 # ---------------------------------------------------------------------------
 LAYOUTS = {
+    "Sandstone": """CC.##.....##.CC
+C..#...c...#..C
+C..##..=..##..C
+#..#.......#..#
+#..l.c...c.l..#
+##.#..###..#.##
+...#.......#...
+BBc#..p.p..#cAA
+BB.#...=...#.AA
+BB...........AA
+#..#..l.l..#..#
+#.c.#.....#.c.#
+TT..##...##..TT""",
+    "Mirage": """#CC#.......#CC#
+#...#..c..#...#
+#..##..=..##.AA
+#..#.......#.AA
+.....c...c...AA
+##....###....##
+...#.......#...
+BB..#..=..#..c.
+BB.......c.....
+BB.#..p.p..#..#
+#..#..l.l..#..#
+#.c.#.....#.c.#
+TT..##...##..TT""",
     "DustTown": """CC..#.....#..CC
 CC.##.c.c.##.CC
 C..#.........#.
@@ -155,6 +183,34 @@ TT.##.....##.TT""",
 # Map definitions (original themes / palettes / lighting / layouts)
 # ---------------------------------------------------------------------------
 MAP_DEFS = [
+    dict(
+        id="Sandstone", display="Sandstone", ambience="amb_desert_wind", special="sandwall",
+        description="Sun-baked sandstone town: twin attack lanes around a market courtyard, arched adobe passages, balcony sightlines and two walled bomb sites.",
+        layout=LAYOUTS["Sandstone"], wall_height=3.3, perimeter_height=4.2,
+        floor_surface="Sand", wall_surface="Concrete", cover_surface="Wood", special_surface="Concrete",
+        palette=dict(floor=0xc9a06e, floor_alt=0xb98b59, floor_line=0x8a6238, wall=0xd2a86e, trim=0x9c7447,
+                     perimeter=0xbd9160, crate=0x8a6436, crate_trim=0x5d4326, barrel=0x6f7f5a, barrier=0xa98155,
+                     pillar=0xd9b179, accent=0xe0a94a, metal=0x8a857c, glass=0x5d8a8a, special=0xc79a62,
+                     special_trim=0xe3bf86, special_top=0x6f8c52, roof=0x7f5a3a),
+        env=dict(fogColor=[0.82, 0.68, 0.48], fogDensity=0.008, ambientColor=[0.56, 0.47, 0.36],
+                 sunColor=[1.0, 0.89, 0.70], sunEuler=[48.0, -30.0, 0.0], sunIntensity=1.30),
+        preview=dict(yaw=32.0, pitch=48.0, fovY=28.0, bgTint=[38, 28, 18], bgGlow=[122, 88, 48],
+                     key=[1.0, 0.92, 0.78], fill=[0.78, 0.68, 0.56], rim=[1.0, 0.80, 0.52]),
+    ),
+    dict(
+        id="Mirage", display="Mirage", ambience="amb_city_air", special="fountain",
+        description="Dense Middle-Eastern city blocks around a central fountain plaza: arched alleys, courtyard bomb sites, stacked balconies and flanking lanes on multiple levels.",
+        layout=LAYOUTS["Mirage"], wall_height=3.6, perimeter_height=4.4,
+        floor_surface="Concrete", wall_surface="Concrete", cover_surface="Wood", special_surface="Concrete",
+        palette=dict(floor=0xb99e7c, floor_alt=0xa98c6a, floor_line=0x7c6248, wall=0xd0b287, trim=0x8e6f52,
+                     perimeter=0xc0a077, crate=0x7a5d3c, crate_trim=0x4a3624, barrel=0x4d7f86, barrier=0x9f7c57,
+                     pillar=0xdcc196, accent=0x2fa6a0, metal=0x8f8d86, glass=0x3f7f8f, special=0xbf9a6b,
+                     special_trim=0xe6cba0, special_top=0x4d8a7a, roof=0x6e5848),
+        env=dict(fogColor=[0.78, 0.70, 0.58], fogDensity=0.007, ambientColor=[0.52, 0.47, 0.40],
+                 sunColor=[1.0, 0.92, 0.78], sunEuler=[54.0, 26.0, 0.0], sunIntensity=1.25),
+        preview=dict(yaw=-30.0, pitch=48.0, fovY=28.0, bgTint=[20, 24, 30], bgGlow=[66, 86, 86],
+                     key=[1.0, 0.94, 0.82], fill=[0.64, 0.76, 0.80], rim=[0.60, 0.90, 0.86]),
+    ),
     dict(
         id="DustTown", display="Dust Town", ambience="amb_desert_wind", special="adobe",
         description="Sun-baked desert town: narrow adobe lanes, a central market well and two walled bomb courtyards.",
@@ -389,7 +445,28 @@ def _add_floor_details(ctx):
     i = ctx.id
     W, D = ctx.W, ctx.D
     half_w, half_d = W * 0.5, D * 0.5
-    if i == "DustTown":
+    if i == "Sandstone":
+        _floor_rect(ctx, "Floor_MarketLane", -2.6, -half_d + 1.5, 2.6, half_d - 1.5, "floor_alt")
+        for k, x in enumerate((-1.9, 1.9)):
+            _floor_rect(ctx, "Floor_LaneEdge_%d" % k, x - 0.14, -half_d + 2.0, x + 0.14, half_d - 2.0, "floor_line")
+        for k, z in enumerate((-16.0, -4.0, 4.0, 16.0)):
+            _floor_rect(ctx, "Floor_CrossStreet_%d" % k, -half_w + 3.0, z - 0.9, half_w - 3.0, z + 0.9, "floor_alt")
+        _floor_rect(ctx, "Floor_CourtInlayOuter", -2.2, -1.8, 2.2, 1.8, "floor_line")
+        _floor_rect(ctx, "Floor_CourtInlayInner", -1.6, -1.2, 1.6, 1.2, "floor_alt")
+        for k in range(6):
+            _floor_rect(ctx, "Floor_TileBand_%d" % k, -7.0 + k * 2.8, -half_d + 2.5, -6.85 + k * 2.8, half_d - 2.5, "floor_line")
+    elif i == "Mirage":
+        _floor_rect(ctx, "Floor_Plaza", -8.0, -8.0, 8.0, 8.0, "floor_alt")
+        _floor_rect(ctx, "Floor_PlazaBorderN", -8.2, 7.8, 8.2, 8.2, "floor_line")
+        _floor_rect(ctx, "Floor_PlazaBorderS", -8.2, -8.2, 8.2, -7.8, "floor_line")
+        _floor_rect(ctx, "Floor_PlazaBorderW", -8.2, -8.2, -7.8, 8.2, "floor_line")
+        _floor_rect(ctx, "Floor_PlazaBorderE", 7.8, -8.2, 8.2, 8.2, "floor_line")
+        _floor_rect(ctx, "Floor_PlazaCrossNS", -2.8, -half_d + 1.5, 2.8, half_d - 1.5, "floor_alt")
+        _floor_rect(ctx, "Floor_PlazaCrossEW", -half_w + 1.5, -2.8, half_w - 1.5, 2.8, "floor_alt")
+        for k, z in enumerate((-18.0, -10.0, 10.0, 18.0)):
+            _floor_rect(ctx, "Floor_AlleyBand_%d" % k, -half_w + 2.5, z - 0.16, half_w - 2.5, z + 0.16, "floor_line")
+        _floor_rect(ctx, "Floor_FountainRing", -2.4, -2.4, 2.4, 2.4, "floor_line")
+    elif i == "DustTown":
         _floor_rect(ctx, "Floor_MarketLane", -2.2, -half_d + 2.0, 2.2, half_d - 2.0, "floor_alt")
         for k, x in enumerate((-1.2, 0.0, 1.2)):
             _floor_rect(ctx, "Floor_MarketPlank_%d" % k, x - 0.12, -16.0, x + 0.12, 16.0, "floor_line")
@@ -511,6 +588,19 @@ def _add_special_cover(ctx, r, c, x, z, kind):
             ctx.add_box("MachineFoot_%s_%d" % (tag, sx), (x + sx * 1.20, 0.10, z), (0.28, 0.20, 1.46), "special_trim", False)
         ctx.add_cyl("MachineStack_" + tag, x - 0.78, z - 0.15, 0.16, 0.70, "special_top", segments=10,
                     collider=False, base_y=2.02)
+    elif kind == "sandwall":
+        ctx.add_box("SandWall_" + tag, (x, 0.78, z), (3.20, 1.56, 1.00), "special", True)
+        ctx.add_box("SandWallPlinth_" + tag, (x, 0.10, z), (3.34, 0.20, 1.14), "trim", False)
+        ctx.add_box("SandWallCap_" + tag, (x, 1.64, z), (3.36, 0.18, 1.14), "special_trim", False)
+        ctx.add_box("SandWallNiche_" + tag, (x, 0.92, z + 0.51), (1.35, 0.66, 0.06), "special_trim", False)
+        ctx.add_box("SandWallNicheIn_" + tag, (x, 0.92, z + 0.545), (1.05, 0.44, 0.04), "roof", False)
+    elif kind == "fountain":
+        ctx.add_cyl("FountainBasin_" + tag, x, z, 1.55, 0.62, "special", segments=16, collider=True)
+        ctx.add_cyl("FountainRim_" + tag, x, z, 1.68, 0.16, "special_trim", segments=16, collider=False, base_y=0.58)
+        ctx.add_cyl("FountainColumn_" + tag, x, z, 0.34, 1.45, "special_trim", segments=12, collider=False, base_y=0.70)
+        ctx.add_cyl("FountainBowl_" + tag, x, z, 0.95, 0.22, "special", segments=14, collider=False, base_y=1.98)
+        ctx.add_cyl("FountainWater_" + tag, x, z, 0.78, 0.06, "accent", segments=14, collider=False, base_y=2.20)
+        ctx.add_cyl("FountainSpout_" + tag, x, z, 0.12, 0.55, "special_trim", segments=8, collider=False, base_y=2.24)
     elif kind == "adobe":
         ctx.add_box("AdobeWall_" + tag, (x, 0.66, z), (3.20, 1.32, 1.08), "special", True)
         ctx.add_box("AdobeCap_" + tag, (x, 1.38, z), (3.32, 0.16, 1.20), "special_trim", False)
@@ -737,7 +827,111 @@ def _decor_metro(ctx):
         ctx.add_box("TunnelDark_%d" % sz, (0.0, 2.45, zz + sz * 0.50), (12.9, 4.8, 0.30), "roof", False)
 
 
+def _decor_sandstone(ctx):
+    W, D = ctx.W, ctx.D
+    # corner adobe watch towers with timber beams, slit windows and palace roofs
+    for sx in (-1, 1):
+        for sz in (-1, 1):
+            x, z = sx * (W * 0.5 + 3.0), sz * (D * 0.5 + 2.6)
+            h = 7.0 if sz > 0 else 5.8
+            ctx.add_box("SandTower_%d_%d" % (sx, sz), (x, h * 0.5, z), (3.8, h, 3.8), "wall", False)
+            ctx.add_box("SandTowerBand_%d_%d" % (sx, sz), (x, h * 0.66, z), (4.05, 0.26, 4.05), "crate", False)
+            ctx.add_box("SandTowerCrown_%d_%d" % (sx, sz), (x, h + 0.20, z), (4.3, 0.40, 4.3), "trim", False)
+            for k, (ox, oz) in enumerate(((-1.6, -1.6), (1.6, -1.6), (-1.6, 1.6), (1.6, 1.6))):
+                ctx.add_box("SandTowerCrenel_%d_%d_%d" % (sx, sz, k), (x + ox, h + 0.62, z + oz), (0.85, 0.5, 0.85), "special", False)
+            ctx.add_cyl("SandTowerDome_%d_%d" % (sx, sz), x, z, 1.05, 0.95, "special_trim", segments=12, collider=False, base_y=h + 0.40)
+            ctx.add_cyl("SandTowerFinial_%d_%d" % (sx, sz), x, z, 0.10, 0.75, "accent", segments=6, collider=False, base_y=h + 1.35)
+            # slit windows on the outward faces
+            for row in range(2):
+                wy = h * 0.42 + row * 1.35
+                ctx.add_box("SandTowerWinA_%d_%d_%d" % (sx, sz, row), (x - sx * 1.93, wy, z), (0.08, 0.72, 0.34), "glass", False)
+                ctx.add_box("SandTowerWinB_%d_%d_%d" % (sx, sz, row), (x, wy, z - sz * 1.93), (0.34, 0.72, 0.08), "glass", False)
+    # minaret outside the north-east corner
+    mx, mz = W * 0.5 - 4.0, D * 0.5 + 3.0
+    ctx.add_box("SandMinaretBase", (mx, 4.0, mz), (2.2, 8.0, 2.2), "wall", False)
+    ctx.add_box("SandMinaretBalcony", (mx, 8.1, mz), (3.0, 0.26, 3.0), "crate", False)
+    ctx.add_box("SandMinaretRing", (mx, 8.35, mz), (2.4, 0.28, 2.4), "trim", False)
+    ctx.add_cyl("SandMinaretDome", mx, mz, 1.25, 1.35, "special_trim", segments=12, collider=False, base_y=8.45)
+    ctx.add_cyl("SandMinaretSpike", mx, mz, 0.10, 1.6, "accent", segments=6, collider=False, base_y=9.8)
+    for k, zz in enumerate((-8.0, 8.0)):
+        ctx.add_box("SandMinaretSlit_%d" % k, (mx - 1.12, 3.6 + k * 2.2, mz), (0.08, 0.85, 0.32), "glass", False)
+    # low ridge walls and palms outside east/west walls
+    for sx in (-1, 1):
+        for k, zz in enumerate((-15.0, 0.0, 15.0)):
+            ctx.add_box("SandRidge_%d_%d" % (sx, k), (sx * (W * 0.5 + 2.3), 1.6, zz), (2.4, 3.2, 10.5), "wall", False)
+            ctx.add_box("SandRidgeCap_%d_%d" % (sx, k), (sx * (W * 0.5 + 2.3), 3.28, zz), (2.62, 0.20, 10.7), "trim", False)
+    # striped market awnings over the north and south walls
+    for sz in (-1, 1):
+        z = sz * (D * 0.5 + 2.0)
+        ctx.add_box("SandAwningBeam_%d" % sz, (0, 4.5, z), (8.2, 0.22, 1.9), "crate", False)
+        for k, ox in enumerate((-3.0, -1.0, 1.0, 3.0)):
+            ctx.add_box("SandAwningStripe_%d_%d" % (sz, k), (ox, 4.66, z), (1.9, 0.08, 1.7), "accent" if k % 2 == 0 else "special_trim", False)
+
+
+def _decor_mirage(ctx):
+    W, D = ctx.W, ctx.D
+    # dense outer city blocks with balconies, shuttered windows, rooftop tanks and parapets
+    blocks = [
+        (-W * 0.5 - 3.6, D * 0.5 - 8.0, 8.4, 5.8, 11.0), (W * 0.5 + 3.6, D * 0.5 - 8.0, 8.8, 6.4, 10.0),
+        (-W * 0.5 - 3.4, 0.0, 7.6, 5.2, 12.5), (W * 0.5 + 3.4, 0.0, 7.2, 5.6, 12.0),
+        (-W * 0.5 - 3.8, -D * 0.5 + 6.0, 9.2, 6.2, 11.5), (W * 0.5 + 3.8, -D * 0.5 + 6.0, 8.6, 5.4, 12.5),
+        (-16.0, D * 0.5 + 3.2, 9.5, 4.8, 9.0), (20.0, D * 0.5 + 3.2, 8.5, 5.6, 8.0),
+        (-18.0, -D * 0.5 - 3.2, 10.5, 5.0, 8.6), (16.0, -D * 0.5 - 3.2, 9.0, 5.8, 9.5),
+    ]
+    for bi, (cx, cz, depth, height, width) in enumerate(blocks):
+        ctx.add_box("CityBlock_%d" % bi, (cx, height * 0.5, cz), (depth, height, width), "wall", False)
+        ctx.add_box("CityBlockBase_%d" % bi, (cx, 0.35, cz), (depth + 0.24, 0.7, width + 0.24), "trim", False)
+        ctx.add_box("CityBlockParapet_%d" % bi, (cx, height + 0.18, cz), (depth + 0.34, 0.36, width + 0.34), "special_trim", False)
+        ctx.add_box("CityBlockBand_%d" % bi, (cx, height * 0.62, cz), (depth + 0.12, 0.22, width + 0.12), "special", False)
+        # roof water tank on two legs
+        tx, tz = cx + (1.1 if cx < 0 else -1.1), cz + 1.0
+        ctx.add_cyl("RoofTank_%d" % bi, tx, tz, 0.85, 1.7, "metal", segments=10, collider=False, base_y=height + 0.55)
+        ctx.add_cyl("RoofTankCap_%d" % bi, tx, tz, 0.92, 0.18, "special_trim", segments=10, collider=False, base_y=height + 2.25)
+        ctx.add_box("RoofTankLeg_%d" % bi, (tx, height + 0.32, tz), (1.4, 0.28, 1.4), "trim", False)
+    # coordinated inner-facing facades: balconies + shuttered windows looking onto the play field
+    for sx in (-1, 1):
+        fx = sx * (W * 0.5 + 1.62)
+        for k, zz in enumerate((-16.0, -5.0, 6.0, 17.0)):
+            ctx.add_box("StreetBalcony_%d_%d" % (sx, k), (fx - sx * 1.15, 3.05, zz), (1.10, 0.16, 3.0), "crate", False)
+            ctx.add_box("StreetBalconyRail_%d_%d" % (sx, k), (fx - sx * 1.68, 3.45, zz), (0.08, 0.62, 3.0), "crate_trim", False)
+            for j in (-1.2, 0.0, 1.2):
+                ctx.add_box("StreetBalconyPost_%d_%d_%d" % (sx, k, int(j * 10)), (fx - sx * 1.65, 3.40, zz + j), (0.10, 0.62, 0.10), "crate_trim", False)
+            ctx.add_box("StreetWindow_%d_%d" % (sx, k), (fx - sx * 0.04, 2.25, zz), (0.08, 1.25, 1.25), "glass", False)
+            ctx.add_box("StreetShutterL_%d_%d" % (sx, k), (fx - sx * 0.08, 2.25, zz - 0.92), (0.07, 1.30, 0.56), "accent", False)
+            ctx.add_box("StreetShutterR_%d_%d" % (sx, k), (fx - sx * 0.08, 2.25, zz + 0.92), (0.07, 1.30, 0.56), "accent", False)
+            ctx.add_box("StreetWindowSill_%d_%d" % (sx, k), (fx - sx * 0.16, 1.58, zz), (0.26, 0.12, 1.60), "special_trim", False)
+    # grand arched gate frames outside north & south walls
+    for sz in (-1, 1):
+        zz = sz * (D * 0.5 + 2.4)
+        for sx in (-1, 1):
+            ctx.add_box("CityGatePier_%d_%d" % (sz, sx), (sx * 4.2, 3.2, zz), (1.7, 6.4, 2.0), "wall", False)
+            ctx.add_box("CityGatePierCap_%d_%d" % (sz, sx), (sx * 4.2, 6.55, zz), (1.95, 0.30, 2.25), "trim", False)
+            ctx.add_cyl("CityGateFinial_%d_%d" % (sz, sx), sx * 4.2, zz, 0.32, 0.75, "accent", segments=10, collider=False, base_y=6.7)
+        ctx.add_box("CityGateLintel_%d" % sz, (0, 6.0, zz), (10.2, 0.95, 2.0), "wall", False)
+        ctx.add_box("CityGateTrim_%d" % sz, (0, 5.5, zz - sz * 1.02), (8.6, 0.28, 0.10), "accent", False)
+        for k, ox in enumerate((-3.0, -1.5, 0.0, 1.5, 3.0)):
+            ctx.add_box("CityGateArch_%d_%d" % (sz, k), (ox, 5.02 - abs(ox) * 0.14, zz - sz * 0.2), (0.55, 0.95, 1.9), "special_trim", False)
+        ctx.add_cyl("CityGateDome_%d" % sz, 0, zz, 2.2, 1.4, "special_top", segments=14, collider=False, base_y=6.45)
+        ctx.add_cyl("CityGateDomeSpike_%d" % sz, 0, zz, 0.09, 1.1, "accent", segments=6, collider=False, base_y=7.8)
+    # corner minarets
+    for sx in (-1, 1):
+        for sz in (-1, 1):
+            mx, mz = sx * (W * 0.5 + 2.6), sz * (D * 0.5 + 2.8)
+            ctx.add_cyl("CityMinaret_%d_%d" % (sx, sz), mx, mz, 0.85, 10.5, "wall", segments=12, collider=False)
+            ctx.add_cyl("CityMinaretBand_%d_%d" % (sx, sz), mx, mz, 0.95, 0.35, "special_trim", segments=12, collider=False, base_y=6.4)
+            ctx.add_cyl("CityMinaretRing_%d_%d" % (sx, sz), mx, mz, 1.35, 0.30, "crate", segments=12, collider=False, base_y=9.2)
+            ctx.add_cyl("CityMinaretDome_%d_%d" % (sx, sz), mx, mz, 0.95, 1.0, "special_top", segments=12, collider=False, base_y=10.5)
+            ctx.add_cyl("CityMinaretTip_%d_%d" % (sx, sz), mx, mz, 0.07, 1.4, "accent", segments=6, collider=False, base_y=11.5)
+    # string of lanterns over E/W alleys (above head height, non-blocking)
+    for sx in (-1, 1):
+        for k, zz in enumerate((-10.0, 2.0, 14.0)):
+            ctx.add_box("AlleyString_%d_%d" % (sx, k), (sx * (W * 0.5 - 2.4), 4.55, zz), (3.2, 0.06, 0.06), "crate_trim", False)
+            for j, ox in enumerate((-1.0, 0.0, 1.0)):
+                ctx.add_box("AlleyLantern_%d_%d_%d" % (sx, k, j), (sx * (W * 0.5 - 2.4) + ox, 4.28, zz), (0.24, 0.36, 0.24), "accent", False)
+
+
 DECOR = {
+    "Sandstone": _decor_sandstone, "Mirage": _decor_mirage,
     "DustTown": _decor_dusttown, "Terminal": _decor_terminal, "Factory": _decor_factory,
     "Downtown": _decor_downtown, "Snowbase": _decor_snowbase, "Port": _decor_port,
     "Mansion": _decor_mansion, "Metro": _decor_metro,
@@ -759,7 +953,13 @@ def _add_site_pads(ctx):
 def _make_lights(ctx):
     # Map-wide reading lights: theme-specific warm/cool pools
     i = ctx.id
-    if i == "DustTown":
+    if i == "Sandstone":
+        for k, (x, z) in enumerate(((-10, 10), (10, -10), (0, 0), (10, 14), (-10, -14))):
+            ctx.add_light("SandLamp_%d" % k, (x, 3.1, z), (1.0, 0.80, 0.54), 17.0, 1.25)
+    elif i == "Mirage":
+        for k, (x, z) in enumerate(((-10, -12), (10, 12), (0, 0), (8, -16), (-8, 16))):
+            ctx.add_light("BazaarLamp_%d" % k, (x, 3.2, z), (1.0, 0.84, 0.62), 17.0, 1.2)
+    elif i == "DustTown":
         for k, (x, z) in enumerate(((-9, 9), (9, -9), (0, 0))):
             ctx.add_light("MarketLamp_%d" % k, (x, 3.0, z), (1.0, 0.82, 0.58), 16.0, 1.2)
     elif i == "Terminal":
@@ -839,6 +1039,38 @@ def _pick_ffa_spawns(rows, blocked=None):
 # ---------------------------------------------------------------------------
 # Build one map
 # ---------------------------------------------------------------------------
+def build_menu_diorama():
+    """Main-menu 3D backdrop exported only as Resources/Maps/MenuDiorama.json."""
+    defn = menu_diorama.DEF
+    ctx = MapCtx(defn)
+    ctx.mb.box((0, -0.25, 0), (ctx.W, 0.5, ctx.D), ctx.m("floor"))
+    menu_diorama.build(ctx)
+    data = dict(
+        id="MenuDiorama", displayName=defn["display"], description=defn["description"], theme="MenuDiorama",
+        tileSize=TILE, cols=COLS, rows=ROWS, width=ctx.W, depth=ctx.D,
+        ground=dict(material=ctx.m("floor"), surface=defn["floor_surface"]),
+        audio=dict(ambienceKey="", musicKey=""),
+        environment=dict(**defn["env"]),
+        materials=list(ctx.materials.values()),
+        boxes=ctx.boxes, cylinders=ctx.cylinders,
+        spawns=[], sites=[], lights=ctx.lights,
+    )
+    lo, hi = ctx.mb.bounds()
+    data["boundsMin"] = [round(v, 3) for v in lo]
+    data["boundsMax"] = [round(v, 3) for v in hi]
+    data["stats"] = dict(
+        boxes=len(ctx.boxes), cylinders=len(ctx.cylinders), lights=len(ctx.lights),
+        vertices=len(ctx.mb.verts), triangles=len(ctx.mb.faces), colliders=0,
+        spawnsCT=0, spawnsT=0, spawnsFFA=0,
+    )
+    env = data["environment"]
+    if not (env["fogColor"][0] > 0.7 and env["fogColor"][1] > 0.55 and env["fogColor"][2] < 0.6):
+        raise ValueError("MenuDiorama fogColor must stay warm sand (menu background tint)")
+    if len(ctx.boxes) < 100 or len(ctx.lights) < 4:
+        raise ValueError("MenuDiorama is unexpectedly sparse")
+    return ctx, data
+
+
 def build_map(defn):
     rows = defn["layout"].split("\n")
     if len(rows) != ROWS or any(len(r) != COLS for r in rows):
@@ -1000,7 +1232,7 @@ def render_previews(ctxs, manifest, log=print):
         items.append({"path": os.path.join(PREV_DIR, entry["id"] + ".png"), "label": entry["id"].upper(),
                       "sub": "%d TRIS  CT %d  T %d  A/B SITES" % (entry["tris"], st["spawnsCT"], st["spawnsT"])})
     sheet.compose_sheet(items, 4, os.path.join(PREV_DIR, "contact_maps.png"),
-                        title="IRONFRONT - 8 ORIGINAL ARENA MAPS",
+                        title="IRONFRONT - %d ORIGINAL ARENA MAPS" % len(manifest["maps"]),
                         subtitle="60 X 52 M PLAYABLE / 4 M TILES / SOFTWARE PREVIEW", pad=14, header=70, footer=10,
                         label_scale=2, sub_scale=1, accent=(238, 178, 86))
     # schematic top-down QA plan sheet (8 grids)
@@ -1079,12 +1311,13 @@ def _make_plan_sheet(log=print):
         tmp = os.path.join(PREV_DIR, "_plan_%s.png" % defn["id"])
         render.write_png(tmp, W, H, pixels)
         tiles.append(tmp)
-    # 2 columns x 4 rows manually blitted into one master sheet
+    # 2 columns, dynamic row count, manually blitted into one master sheet
     p0 = render.read_png(tiles[0])
     tw, th, _ = p0
     cols, pad, header, footer = 2, 14, 64, 12
+    plan_rows = (len(tiles) + cols - 1) // cols
     SW = cols * tw + (cols + 1) * pad
-    SH = header + 4 * th + 5 * pad + footer
+    SH = header + plan_rows * th + (plan_rows + 1) * pad + footer
     buf = bytearray(SW * SH * 3)
     for i in range(SW * SH):
         buf[i * 3], buf[i * 3 + 1], buf[i * 3 + 2] = 11, 14, 20
@@ -1124,11 +1357,19 @@ def build_all(log=print, previews=True):
         log("Map {:<9} boxes={:3d} cyl={:2d} tris={:4d} colliders={:3d} spawns CT/T/FFA={}/{}/{} lights={}".format(
             defn["id"], st["boxes"], st["cylinders"], st["triangles"], st["colliders"],
             st["spawnsCT"], st["spawnsT"], st["spawnsFFA"], st["lights"]))
+    dctx, ddata = build_menu_diorama()
+    with open(os.path.join(RUNTIME_DIR, "MenuDiorama.json"), "w", encoding="utf-8") as f:
+        json.dump(ddata, f, indent=1, ensure_ascii=False)
+    dst = ddata["stats"]
+    log("MenuDiorama   boxes={:3d} cyl={:2d} tris={:4d} lights={} (menu stage only)".format(
+        dst["boxes"], dst["cylinders"], dst["triangles"], dst["lights"]))
     manifest = dict(
         generator="IronFront ModelForge maps.py (pure Python procedural maps)",
-        license_note="All eight maps are original layout + geometry generated by this project's tooling.",
+        license_note="All ten arena maps and the menu diorama are original layout + geometry generated by this project's tooling.",
         tileSizeMeters=TILE, cols=COLS, rows=ROWS, playableSizeMeters=[COLS * TILE, ROWS * TILE],
         schemaNote="Runtime JSON is consumed by Assets/_Project/Scripts/Maps/MapRuntimeBuilder.cs (Unity JsonUtility friendly: lists/arrays only, no dictionaries).",
+        menuDiorama="Assets/_Project/Resources/Maps/MenuDiorama.json",
+        menuDioramaStats=dst,
         totals=dict(maps=len(entries), tris=sum(e["tris"] for e in entries), verts=sum(e["verts"] for e in entries),
                     boxes=sum(e["stats"]["boxes"] for e in entries), cylinders=sum(e["stats"]["cylinders"] for e in entries),
                     colliders=sum(e["stats"]["colliders"] for e in entries)),
@@ -1165,7 +1406,25 @@ def check_existing(log=print):
             if not os.path.exists(p):
                 log("MISSING", p)
                 ok = False
-    log("Maps check: %d maps, %s" % (len(manifest["maps"]), "OK" if ok else "PROBLEMS"))
+    dp = os.path.join(RUNTIME_DIR, "MenuDiorama.json")
+    if not os.path.exists(dp):
+        log("MISSING", dp)
+        ok = False
+    else:
+        dd = json.load(open(dp, encoding="utf-8"))
+        env = dd.get("environment") or {}
+        fc = env.get("fogColor") or []
+        gaps = [b.get("name") for b in dd.get("boxes", []) if b.get("collider")]
+        if len(fc) < 3 or not (fc[0] > 0.7 and fc[1] > 0.55 and fc[2] < 0.6):
+            log("INVALID MenuDiorama fogColor", fc)
+            ok = False
+        if gaps:
+            log("INVALID MenuDiorama must not create colliders", gaps[:3])
+            ok = False
+        if len(dd.get("boxes", [])) < 100 or len(dd.get("lights", [])) < 4:
+            log("INVALID MenuDiorama too sparse")
+            ok = False
+    log("Maps check: %d maps + menu diorama, %s" % (len(manifest["maps"]), "OK" if ok else "PROBLEMS"))
     return ok
 
 

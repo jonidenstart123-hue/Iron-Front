@@ -21,6 +21,8 @@ namespace IronFront.Core
             }
             _initialized = true;
             DontDestroyOnLoad(gameObject);
+            // Fresh event bus on every cold start (subscribers in the menu/match register themselves in OnEnable/Start).
+            GameEvents.ClearAll();
 
             var save = new SaveService();
             save.Load();
