@@ -435,7 +435,7 @@ namespace IronFront.UI
                 string mapId = FeaturedMaps[i];
                 var map = _config.GetMap(mapId);
                 string display = map != null ? map.DisplayName : mapId;
-                string desc = map != null ? map.Description : "";
+                string desc = map != null ? map.description : "";
                 var row = UiKit.AddRect(feat.transform, "Feature_" + mapId);
                 UiKit.TL(row, 12f, 46f + i * 138f, LeftW - 24f, 132f);
                 var rbg = row.gameObject.AddComponent<Image>();
@@ -875,12 +875,12 @@ namespace IronFront.UI
             if (_playModeName != null)
             {
                 _playModeName.text = mode != null ? mode.DisplayName.ToUpperInvariant() : _flow.PendingModeId;
-                _playModeDesc.text = mode != null ? mode.Description : "";
+                _playModeDesc.text = mode != null ? mode.description : "";
             }
             if (_playMapName != null)
             {
                 _playMapName.text = map != null ? map.DisplayName.ToUpperInvariant() : _flow.PendingMapId;
-                _playMapDesc.text = map != null ? map.Description : "";
+                _playMapDesc.text = map != null ? map.description : "";
                 string meta = "BOMB 5v5";
                 if (map != null) meta = (map.supportsBombMode ? "BOMB / DEFUSAL" : "ARENA") + $"  ·  {Mathf.RoundToInt(map.mapSizeMeters.x)}×{Mathf.RoundToInt(map.mapSizeMeters.y)} M";
                 _playMapMeta.text = meta;
@@ -891,7 +891,7 @@ namespace IronFront.UI
             if (_playAgentName != null)
             {
                 _playAgentName.text = agent != null ? agent.DisplayName.ToUpperInvariant() : _flow.PendingAgentId;
-                _playAgentDesc.text = agent != null ? agent.Description : "";
+                _playAgentDesc.text = agent != null ? agent.description : "";
                 bool ct = agent == null || agent.team == TeamId.CT;
                 _playAgentTeam.text = ct ? "COUNTER-TERRORIST" : "TERRORIST";
                 _playAgentTeam.color = ct ? UiKit.Blue : new Color(0.96f, 0.64f, 0.36f, 1f);

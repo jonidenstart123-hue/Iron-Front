@@ -100,7 +100,7 @@ namespace IronFront.UI
             if (_input == null) _input = PlayerInputMobile.Instance;
 
             bool dead = playerHealth.IsDead;
-            if (dead && !_dead) { _dead = true; _deathStart = Time.time; }
+            if (dead && !_dead) { _dead = true; _deathStart = Time.time; if (_input != null) _input.ClearAll(); }
             else if (!dead) _dead = false;
 
             bool respawnMode = mm == null || mm.modeData == null || mm.modeData.respawnEnabled;
@@ -116,7 +116,11 @@ namespace IronFront.UI
             }
 
             bool blocked = _paused || _ended || dead;
-            if (_input != null) _input.blocked = blocked;
+            if (_input != null)
+            {
+                _input.blocked = blocked;
+                if (blocked) _input.ConsumeLook(); // drops drag deltas that would otherwise snap the camera on respawn/resume
+            }
             if (_controls != null && _controls.gameObject.activeSelf == blocked)
                 _controls.gameObject.SetActive(!blocked);
             bool crossOn = !dead && !_paused && !_ended;

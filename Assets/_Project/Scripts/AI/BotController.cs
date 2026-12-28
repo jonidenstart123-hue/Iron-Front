@@ -188,7 +188,7 @@ namespace IronFront.AI
                 Vector3 up = Vector3.Cross(dir, right).normalized;
                 dir = (dir + right * r.x + up * r.y).normalized;
             }
-            if (Physics.Raycast(origin, dir, out var hit, viewDistance, sightMask, QueryTriggerInteraction.Ignore))
+            if (Physics.Raycast(origin, dir, out var hit, viewDistance, sightMask, QueryTriggerInteraction.Collide))
             {
                 var hb = hit.collider.GetComponentInParent<Hitbox>();
                 if (hb != null && hb.owner != null && hb.owner.GetComponent<Player.PlayerController>() != null)

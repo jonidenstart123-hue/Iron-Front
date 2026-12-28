@@ -130,6 +130,7 @@ namespace IronFront.Editor
             headHitbox.transform.localPosition = new Vector3(0f, 1.64f, 0f);
             var headCol = headHitbox.AddComponent<SphereCollider>();
             headCol.radius = 0.17f;
+            headCol.isTrigger = true; // trigger so it never blocks CharacterController movement; shots include triggers
             var headHb = headHitbox.AddComponent<IronFront.Health.Hitbox>();
             headHb.zone = HitZone.Head;
             headHb.owner = health;

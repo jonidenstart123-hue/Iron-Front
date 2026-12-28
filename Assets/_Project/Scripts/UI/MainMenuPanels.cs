@@ -163,7 +163,7 @@ namespace IronFront.UI
                     _inventoryAgentText.text =
                         $"<size=22><b>{a.DisplayName.ToUpperInvariant()}</b></size>\n" +
                         $"<color={teamCol}><b>{(ct ? "COUNTER-TERRORIST" : "TERRORIST")}</b></color>\n\n" +
-                        $"{a.Description}\n\n" +
+                        $"{a.description}\n\n" +
                         "<color=#98A2B3><size=12>Rigged GLB model with a procedural animation set.</size></color>";
                 }
             }

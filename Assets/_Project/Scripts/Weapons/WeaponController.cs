@@ -59,6 +59,7 @@ namespace IronFront.Weapons
         private int _impactCursor;
         private float _nextEmptyClick;
         private AudioService _audio;
+        private readonly RaycastHit[] _shotHits = new RaycastHit[16];
 
         [Header("ViewModel")]
         [Tooltip("Instantiate WeaponData.viewModelPrefab under weaponMount on equip.")]
@@ -319,7 +320,7 @@ namespace IronFront.Weapons
             dir.Normalize();
 
             var ray = new Ray(playerCamera.transform.position, dir);
-            if (Physics.Raycast(ray, out var hit, w.range, ~0, QueryTriggerInteraction.Ignore))
+            if (RaycastShot(ray.origin, ray.direction, w.range, out var hit))
             {
                 var hitbox = hit.collider.GetComponentInParent<Hitbox>();
                 if (hitbox != null)
@@ -349,13 +350,34 @@ namespace IronFront.Weapons
             ApplyRecoil(w);
         }
 
+        /// <summary>
+        /// Nearest hit along a shot ray, ignoring the shooter's own hitboxes (the camera sits inside
+        /// the local player's head sphere / CharacterController). The player's head hitbox is a trigger,
+        /// so triggers are included in the query.
+        /// </summary>
+        private bool RaycastShot(Vector3 origin, Vector3 dir, float range, out RaycastHit best)
+        {
+            best = default;
+            float bestDist = float.MaxValue;
+            int count = Physics.RaycastNonAlloc(origin, dir, _shotHits, range, ~0, QueryTriggerInteraction.Collide);
+            for (int i = 0; i < count; i++)
+            {
+                var h = _shotHits[i];
+                if (h.collider == null) continue;
+                var hb = h.collider.GetComponentInParent<Hitbox>();
+                if (hb != null && health != null && hb.owner == health) continue;
+                if (h.distance < bestDist) { bestDist = h.distance; best = h; }
+            }
+            return bestDist < float.MaxValue;
+        }
+
         private void TryMelee(WeaponRuntime active)
         {
             if (!active.CanFire(Time.time) && active.Data.fireRate > 0) return;
             active.NextFireTime = Time.time + active.Data.SecondsBetweenShots;
             if (active.Data.fireSfx != null) weaponAudio.PlayOneShot(active.Data.fireSfx);
             var ray = new Ray(playerCamera.transform.position, playerCamera.transform.forward);
-            if (Physics.Raycast(ray, out var hit, active.Data.range, ~0, QueryTriggerInteraction.Ignore))
+            if (RaycastShot(ray.origin, ray.direction, active.Data.range, out var hit))
             {
                 var hb = hit.collider.GetComponentInParent<Hitbox>();
                 if (hb != null)
